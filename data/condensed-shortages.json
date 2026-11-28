@@ -1,74 +1,31 @@
 {
-  "count": 384,
-  "refreshedAt": "2026-11-27T17:46:31.076Z",
+  "count": 385,
+  "refreshedAt": "2026-11-28T16:32:17.963Z",
   "source": "github-static-seed",
-  "addedDrugsCount": 9,
+  "addedDrugsCount": 1,
   "addedDrugs": [
     {
-      "drug": "ACETAMINOPHEN EXTRA STRENGTH",
+      "drug": "KIRSTY",
       "doses": [
-        "500MG"
+        "100UNIT"
       ],
-      "expectedBackInStockDate": "2027-02-05T05:00:00.000Z"
-    },
-    {
-      "drug": "DAPAGLIFLOZIN",
-      "doses": [
-        "10MG"
-      ],
-      "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
-    },
-    {
-      "drug": "DEPO-MEDROL",
-      "doses": [
-        "40MG"
-      ],
-      "expectedBackInStockDate": "2026-12-14T05:00:00.000Z"
-    },
-    {
-      "drug": "FENO-SUPER",
-      "doses": [
-        "100MG"
-      ],
-      "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
-    },
-    {
-      "drug": "FLOVENT HFA",
-      "doses": [
-        "125MCG"
-      ],
-      "expectedBackInStockDate": "2026-12-09T05:00:00.000Z"
-    },
-    {
-      "drug": "ISOVUE 300 INJECTION",
-      "doses": [
-        "61%"
-      ],
-      "expectedBackInStockDate": "2026-12-08T05:00:00.000Z"
-    },
-    {
-      "drug": "PROHANCE",
-      "doses": [
-        "279.3MG"
-      ],
-      "expectedBackInStockDate": "2026-12-08T05:00:00.000Z"
-    },
-    {
-      "drug": "RIVASTIGMINE",
-      "doses": [
-        "6MG"
-      ],
-      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
-    },
-    {
-      "drug": "ZIAGEN",
-      "doses": [
-        "20MG"
-      ],
-      "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-14T05:00:00.000Z"
     }
   ],
   "addedHistory": [
+    {
+      "refreshedAt": "2026-11-28T16:32:17.963Z",
+      "addedDrugsCount": 1,
+      "addedDrugs": [
+        {
+          "drug": "KIRSTY",
+          "doses": [
+            "100UNIT"
+          ],
+          "expectedBackInStockDate": "2027-01-14T05:00:00.000Z"
+        }
+      ]
+    },
     {
       "refreshedAt": "2026-11-27T17:46:31.076Z",
       "addedDrugsCount": 9,
@@ -701,50 +658,6 @@
           "expectedBackInStockDate": "2026-11-30T05:00:00.000Z"
         }
       ]
-    },
-    {
-      "refreshedAt": "2026-11-14T14:41:34.423Z",
-      "addedDrugsCount": 5,
-      "addedDrugs": [
-        {
-          "drug": "BENZOYL PEROXIDE / CLINDAMYCIN KIT",
-          "doses": [
-            "1%",
-            "5%"
-          ],
-          "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
-        },
-        {
-          "drug": "CLIMARA 75",
-          "doses": [
-            "75MCG"
-          ],
-          "expectedBackInStockDate": "2027-01-15T05:00:00.000Z"
-        },
-        {
-          "drug": "OXYCODONE/ACET",
-          "doses": [
-            "325MG",
-            "5MG"
-          ],
-          "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
-        },
-        {
-          "drug": "XARELTO",
-          "doses": [
-            "103.4MG"
-          ],
-          "expectedBackInStockDate": "2027-01-18T05:00:00.000Z"
-        },
-        {
-          "drug": "ZENHALE",
-          "doses": [
-            "200MCG",
-            "5MCG"
-          ],
-          "expectedBackInStockDate": "2026-11-20T05:00:00.000Z"
-        }
-      ]
     }
   ],
   "results": [
@@ -1349,7 +1262,8 @@
     {
       "drug": "COVERSYL",
       "doses": [
-        "4MG"
+        "4MG",
+        "8MG"
       ],
       "expectedBackInStockDate": "2026-12-02T05:00:00.000Z"
     },
@@ -2060,6 +1974,13 @@
       "expectedBackInStockDate": "2027-02-26T05:00:00.000Z"
     },
     {
+      "drug": "KIRSTY",
+      "doses": [
+        "100UNIT"
+      ],
+      "expectedBackInStockDate": "2027-01-14T05:00:00.000Z"
+    },
+    {
       "drug": "KIT FOR THE PREPARATION OF TECHNETIUM (99MTC) PYROPHOSPHATE INJECTION",
       "doses": [
         "12MG"
@@ -2750,7 +2671,7 @@
       "doses": [
         "75MG"
       ],
-      "expectedBackInStockDate": "2026-12-04T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
     },
     {
       "drug": "PRAZO",

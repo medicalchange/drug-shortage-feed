@@ -1,5 +1,47 @@
 [
   {
+    "id": "shortage:299450",
+    "reportId": 299450,
+    "type": "shortage",
+    "brandName": "KIRSTY",
+    "status": "active_confirmed",
+    "din": "02520974",
+    "strength": "100UNIT",
+    "expectedBackInStockDate": "2027-01-14T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-11-28T09:49:07.000Z",
+    "updateDate": "2026-11-28T09:49:07.000Z",
+    "postedDate": "2026-11-28T09:44:45.000Z"
+  },
+  {
+    "id": "shortage:296372",
+    "reportId": 296372,
+    "type": "shortage",
+    "brandName": "PRALUENT",
+    "status": "active_confirmed",
+    "din": "02453819",
+    "strength": "75MG",
+    "expectedBackInStockDate": "2027-01-29T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-11-28T02:30:58.000Z",
+    "updateDate": "2026-11-28T02:30:58.000Z",
+    "postedDate": "2026-10-23T23:26:00.000Z"
+  },
+  {
+    "id": "shortage:299439",
+    "reportId": 299439,
+    "type": "shortage",
+    "brandName": "COVERSYL",
+    "status": "active_confirmed",
+    "din": "02246624",
+    "strength": "8MG",
+    "expectedBackInStockDate": "2026-12-03T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-11-27T23:27:29.000Z",
+    "updateDate": "2026-11-27T23:27:29.000Z",
+    "postedDate": "2026-11-27T23:26:26.000Z"
+  },
+  {
     "id": "shortage:299434",
     "reportId": 299434,
     "type": "shortage",
@@ -5544,20 +5586,6 @@
     "postedDate": "2026-10-05T18:31:09.000Z"
   },
   {
-    "id": "shortage:294506",
-    "reportId": 294506,
-    "type": "shortage",
-    "brandName": "TAMIFLU",
-    "status": "active_confirmed",
-    "din": "02381842",
-    "strength": "6MG",
-    "expectedBackInStockDate": "2026-12-01T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-10-27T22:16:21.000Z",
-    "updateDate": "2026-10-27T22:16:21.000Z",
-    "postedDate": "2026-09-25T22:48:57.000Z"
-  },
-  {
     "id": "shortage:294156",
     "reportId": 294156,
     "type": "shortage",
@@ -5570,6 +5598,20 @@
     "updatedDate": "2026-10-27T22:16:21.000Z",
     "updateDate": "2026-10-27T22:16:21.000Z",
     "postedDate": "2026-09-23T17:08:13.000Z"
+  },
+  {
+    "id": "shortage:294506",
+    "reportId": 294506,
+    "type": "shortage",
+    "brandName": "TAMIFLU",
+    "status": "active_confirmed",
+    "din": "02381842",
+    "strength": "6MG",
+    "expectedBackInStockDate": "2026-12-01T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-10-27T22:16:21.000Z",
+    "updateDate": "2026-10-27T22:16:21.000Z",
+    "postedDate": "2026-09-25T22:48:57.000Z"
   },
   {
     "id": "shortage:295683",
@@ -5612,20 +5654,6 @@
     "updatedDate": "2026-10-27T22:16:07.000Z",
     "updateDate": "2026-10-27T22:16:07.000Z",
     "postedDate": "2026-05-06T19:39:42.000Z"
-  },
-  {
-    "id": "shortage:296372",
-    "reportId": 296372,
-    "type": "shortage",
-    "brandName": "PRALUENT",
-    "status": "active_confirmed",
-    "din": "02453819",
-    "strength": "75MG",
-    "expectedBackInStockDate": "2026-12-04T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-10-27T22:16:06.000Z",
-    "updateDate": "2026-10-27T22:16:06.000Z",
-    "postedDate": "2026-10-23T23:26:00.000Z"
   },
   {
     "id": "shortage:289646",
@@ -5684,20 +5712,6 @@
     "postedDate": "2026-10-06T00:05:56.000Z"
   },
   {
-    "id": "shortage:290049",
-    "reportId": 290049,
-    "type": "shortage",
-    "brandName": "MINT-VENLAFAXINE XR",
-    "status": "active_confirmed",
-    "din": "02522993",
-    "strength": "150MG",
-    "expectedBackInStockDate": "2027-01-31T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-10-27T22:15:52.000Z",
-    "updateDate": "2026-10-27T22:15:52.000Z",
-    "postedDate": "2026-07-28T22:00:20.000Z"
-  },
-  {
     "id": "shortage:290046",
     "reportId": 290046,
     "type": "shortage",
@@ -5710,6 +5724,20 @@
     "updatedDate": "2026-10-27T22:15:52.000Z",
     "updateDate": "2026-10-27T22:15:52.000Z",
     "postedDate": "2026-07-28T21:59:05.000Z"
+  },
+  {
+    "id": "shortage:290049",
+    "reportId": 290049,
+    "type": "shortage",
+    "brandName": "MINT-VENLAFAXINE XR",
+    "status": "active_confirmed",
+    "din": "02522993",
+    "strength": "150MG",
+    "expectedBackInStockDate": "2027-01-31T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-10-27T22:15:52.000Z",
+    "updateDate": "2026-10-27T22:15:52.000Z",
+    "postedDate": "2026-07-28T22:00:20.000Z"
   },
   {
     "id": "shortage:290043",
