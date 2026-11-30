@@ -1,10 +1,87 @@
 {
-  "count": 385,
-  "refreshedAt": "2026-11-29T16:39:53.239Z",
+  "count": 379,
+  "refreshedAt": "2026-11-30T20:42:54.630Z",
   "source": "github-static-seed",
-  "addedDrugsCount": 0,
-  "addedDrugs": [],
+  "addedDrugsCount": 5,
+  "addedDrugs": [
+    {
+      "drug": "CLOBETASOL CREAM",
+      "doses": [
+        "0.05%"
+      ],
+      "expectedBackInStockDate": "2027-02-09T05:00:00.000Z"
+    },
+    {
+      "drug": "ESTRADOT 25",
+      "doses": [
+        "25MCG"
+      ],
+      "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
+    },
+    {
+      "drug": "ESTRADOT 37.5",
+      "doses": [
+        "37.5MCG"
+      ],
+      "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
+    },
+    {
+      "drug": "LOXAPAC IM",
+      "doses": [
+        "50MG"
+      ],
+      "expectedBackInStockDate": "2026-12-04T05:00:00.000Z"
+    },
+    {
+      "drug": "VAGIFEM 10",
+      "doses": [
+        "10MCG"
+      ],
+      "expectedBackInStockDate": "2026-12-04T05:00:00.000Z"
+    }
+  ],
   "addedHistory": [
+    {
+      "refreshedAt": "2026-11-30T20:42:54.630Z",
+      "addedDrugsCount": 5,
+      "addedDrugs": [
+        {
+          "drug": "CLOBETASOL CREAM",
+          "doses": [
+            "0.05%"
+          ],
+          "expectedBackInStockDate": "2027-02-09T05:00:00.000Z"
+        },
+        {
+          "drug": "ESTRADOT 25",
+          "doses": [
+            "25MCG"
+          ],
+          "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
+        },
+        {
+          "drug": "ESTRADOT 37.5",
+          "doses": [
+            "37.5MCG"
+          ],
+          "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
+        },
+        {
+          "drug": "LOXAPAC IM",
+          "doses": [
+            "50MG"
+          ],
+          "expectedBackInStockDate": "2026-12-04T05:00:00.000Z"
+        },
+        {
+          "drug": "VAGIFEM 10",
+          "doses": [
+            "10MCG"
+          ],
+          "expectedBackInStockDate": "2026-12-04T05:00:00.000Z"
+        }
+      ]
+    },
     {
       "refreshedAt": "2026-11-29T16:39:53.239Z",
       "addedDrugsCount": 0,
@@ -534,107 +611,6 @@
           "expectedBackInStockDate": "2027-01-12T05:00:00.000Z"
         }
       ]
-    },
-    {
-      "refreshedAt": "2026-11-16T17:46:00.557Z",
-      "addedDrugsCount": 13,
-      "addedDrugs": [
-        {
-          "drug": "CHLORPROMAZINE",
-          "doses": [
-            "100MG"
-          ],
-          "expectedBackInStockDate": "2026-11-30T05:00:00.000Z"
-        },
-        {
-          "drug": "CISATRACURIUM BESYLATE INJECTION USP MULTIDOSE",
-          "doses": [
-            "2MG"
-          ],
-          "expectedBackInStockDate": "2027-01-15T05:00:00.000Z"
-        },
-        {
-          "drug": "DOXYCYCLINE",
-          "doses": [
-            "100MG"
-          ],
-          "expectedBackInStockDate": "2026-11-30T05:00:00.000Z"
-        },
-        {
-          "drug": "LENOLTEC NO. 1",
-          "doses": [
-            "15MG",
-            "300MG",
-            "8MG"
-          ],
-          "expectedBackInStockDate": "2026-12-10T05:00:00.000Z"
-        },
-        {
-          "drug": "NABILONE",
-          "doses": [
-            "0.5MG"
-          ],
-          "expectedBackInStockDate": "2026-12-10T05:00:00.000Z"
-        },
-        {
-          "drug": "OLANZAPINE",
-          "doses": [
-            "10MG"
-          ],
-          "expectedBackInStockDate": "2026-12-20T05:00:00.000Z"
-        },
-        {
-          "drug": "PRAZOSIN",
-          "doses": [
-            "1MG"
-          ],
-          "expectedBackInStockDate": "2026-12-20T05:00:00.000Z"
-        },
-        {
-          "drug": "QUETIAPINE",
-          "doses": [
-            "100MG"
-          ],
-          "expectedBackInStockDate": "2026-12-20T05:00:00.000Z"
-        },
-        {
-          "drug": "SPIRONOLACTONE",
-          "doses": [
-            "100MG",
-            "25MG"
-          ],
-          "expectedBackInStockDate": "2026-11-30T05:00:00.000Z"
-        },
-        {
-          "drug": "SUMATRIPTAN DF",
-          "doses": [
-            "100MG",
-            "50MG"
-          ],
-          "expectedBackInStockDate": "2026-11-30T05:00:00.000Z"
-        },
-        {
-          "drug": "TOUJEO SOLOSTAR",
-          "doses": [
-            "300UNIT"
-          ],
-          "expectedBackInStockDate": "2027-05-31T04:00:00.000Z"
-        },
-        {
-          "drug": "TRAZODONE",
-          "doses": [
-            "150MG"
-          ],
-          "expectedBackInStockDate": "2026-12-10T05:00:00.000Z"
-        },
-        {
-          "drug": "TRURAPI",
-          "doses": [
-            "100UNIT"
-          ],
-          "expectedBackInStockDate": "2027-05-31T04:00:00.000Z"
-        }
-      ]
     }
   ],
   "results": [
@@ -697,13 +673,6 @@
       "expectedBackInStockDate": "2027-03-27T04:00:00.000Z"
     },
     {
-      "drug": "ACETYLCYSTEINE SOLUTION",
-      "doses": [
-        "200MG"
-      ],
-      "expectedBackInStockDate": "2026-11-27T05:00:00.000Z"
-    },
-    {
       "drug": "ACYCLOVIR",
       "doses": [
         "200MG",
@@ -724,15 +693,6 @@
         "100UNIT"
       ],
       "expectedBackInStockDate": "2027-05-31T04:00:00.000Z"
-    },
-    {
-      "drug": "AFATINIB",
-      "doses": [
-        "20MG",
-        "30MG",
-        "40MG"
-      ],
-      "expectedBackInStockDate": "2026-12-04T05:00:00.000Z"
     },
     {
       "drug": "ALENDRONATE",
@@ -769,7 +729,7 @@
         "10MG",
         "5MG"
       ],
-      "expectedBackInStockDate": "2026-11-30T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-14T05:00:00.000Z"
     },
     {
       "drug": "AMLODIPINE-ATORVASTATIN",
@@ -817,16 +777,6 @@
         "100UNIT"
       ],
       "expectedBackInStockDate": "2027-05-31T04:00:00.000Z"
-    },
-    {
-      "drug": "ARIDOL",
-      "doses": [
-        "10MG",
-        "20MG",
-        "40MG",
-        "5MG"
-      ],
-      "expectedBackInStockDate": "2026-11-30T05:00:00.000Z"
     },
     {
       "drug": "ARTISS",
@@ -1085,13 +1035,6 @@
       "expectedBackInStockDate": "2026-12-11T05:00:00.000Z"
     },
     {
-      "drug": "CHLORPROMAZINE",
-      "doses": [
-        "100MG"
-      ],
-      "expectedBackInStockDate": "2026-11-30T05:00:00.000Z"
-    },
-    {
       "drug": "CHLORTHALIDONE",
       "doses": [
         "12.5MG"
@@ -1151,6 +1094,13 @@
         "75MCG"
       ],
       "expectedBackInStockDate": "2027-01-15T05:00:00.000Z"
+    },
+    {
+      "drug": "CLOBETASOL CREAM",
+      "doses": [
+        "0.05%"
+      ],
+      "expectedBackInStockDate": "2027-02-09T05:00:00.000Z"
     },
     {
       "drug": "CLOBETASOL SCALP APPLICATION",
@@ -1486,7 +1436,7 @@
       "doses": [
         "100MG"
       ],
-      "expectedBackInStockDate": "2026-11-30T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-30T05:00:00.000Z"
     },
     {
       "drug": "DRAX EXAMETAZIME",
@@ -1572,7 +1522,7 @@
       "doses": [
         "200MG"
       ],
-      "expectedBackInStockDate": "2026-11-27T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-07T05:00:00.000Z"
     },
     {
       "drug": "ENZALUTAMIDE",
@@ -1594,13 +1544,6 @@
         "25MG"
       ],
       "expectedBackInStockDate": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "drug": "ERELZI",
-      "doses": [
-        "25MG"
-      ],
-      "expectedBackInStockDate": "2027-02-12T05:00:00.000Z"
     },
     {
       "drug": "ERFA HYDROQUINONE",
@@ -1638,7 +1581,7 @@
         "10MG",
         "20MG"
       ],
-      "expectedBackInStockDate": "2026-12-20T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
     },
     {
       "drug": "ESOMEPRAZOLE",
@@ -1655,6 +1598,20 @@
         "40MG"
       ],
       "expectedBackInStockDate": "2027-10-27T04:00:00.000Z"
+    },
+    {
+      "drug": "ESTRADOT 25",
+      "doses": [
+        "25MCG"
+      ],
+      "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
+    },
+    {
+      "drug": "ESTRADOT 37.5",
+      "doses": [
+        "37.5MCG"
+      ],
+      "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
     },
     {
       "drug": "ESTRADOT 75",
@@ -1798,7 +1755,7 @@
         "100MG",
         "300MG"
       ],
-      "expectedBackInStockDate": "2026-11-30T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-10T05:00:00.000Z"
     },
     {
       "drug": "GATIFLOXACIN",
@@ -1845,11 +1802,9 @@
     {
       "drug": "HALOPERIDOL",
       "doses": [
-        "10MG",
-        "1MG",
-        "2MG"
+        "10MG"
       ],
-      "expectedBackInStockDate": "2026-11-30T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-30T05:00:00.000Z"
     },
     {
       "drug": "HISTATROL",
@@ -1894,7 +1849,7 @@
         "25MG",
         "50MG"
       ],
-      "expectedBackInStockDate": "2026-11-30T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-30T05:00:00.000Z"
     },
     {
       "drug": "INSPRA",
@@ -2009,7 +1964,7 @@
         "10MG",
         "20MG"
       ],
-      "expectedBackInStockDate": "2026-12-10T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-11T05:00:00.000Z"
     },
     {
       "drug": "LENOLTEC NO. 1",
@@ -2027,7 +1982,7 @@
         "300MG",
         "30MG"
       ],
-      "expectedBackInStockDate": "2026-11-30T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-20T05:00:00.000Z"
     },
     {
       "drug": "LENOLTEC NO. 4",
@@ -2130,6 +2085,13 @@
       "expectedBackInStockDate": "2027-06-21T04:00:00.000Z"
     },
     {
+      "drug": "LOXAPAC IM",
+      "doses": [
+        "50MG"
+      ],
+      "expectedBackInStockDate": "2026-12-04T05:00:00.000Z"
+    },
+    {
       "drug": "LURASIDONE",
       "doses": [
         "40MG"
@@ -2187,7 +2149,7 @@
       "doses": [
         "500MG"
       ],
-      "expectedBackInStockDate": "2026-11-27T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-04T05:00:00.000Z"
     },
     {
       "drug": "METHADONE",
@@ -2226,13 +2188,6 @@
       "expectedBackInStockDate": "2027-01-18T05:00:00.000Z"
     },
     {
-      "drug": "MIOSTAT OPHTHALMIC LIQ 0.01%",
-      "doses": [
-        ".01%"
-      ],
-      "expectedBackInStockDate": "2026-11-30T05:00:00.000Z"
-    },
-    {
       "drug": "MONOPROST",
       "doses": [
         "50MCG"
@@ -2258,7 +2213,7 @@
       "doses": [
         "0.5MG"
       ],
-      "expectedBackInStockDate": "2026-12-10T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-03-10T05:00:00.000Z"
     },
     {
       "drug": "NAPROXEN / ESOMEPRAZOLE",
@@ -2274,7 +2229,7 @@
       "doses": [
         "500MG"
       ],
-      "expectedBackInStockDate": "2026-12-30T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
     },
     {
       "drug": "NAPROXEN EC TABLETS",
@@ -2343,18 +2298,11 @@
       "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
     },
     {
-      "drug": "NOVO-GESIC",
-      "doses": [
-        "325MG"
-      ],
-      "expectedBackInStockDate": "2026-11-30T05:00:00.000Z"
-    },
-    {
       "drug": "NOVO-GESIC FORTE",
       "doses": [
         "500MG"
       ],
-      "expectedBackInStockDate": "2026-11-30T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-30T05:00:00.000Z"
     },
     {
       "drug": "NRA-CITALOPRAM",
@@ -2393,7 +2341,7 @@
       "doses": [
         "800MG"
       ],
-      "expectedBackInStockDate": "2026-11-30T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
     },
     {
       "drug": "OCTREOTIDE ACETATE OMEGA",
@@ -2415,7 +2363,7 @@
       "doses": [
         "10MG"
       ],
-      "expectedBackInStockDate": "2026-12-20T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-30T05:00:00.000Z"
     },
     {
       "drug": "OLANZAPINE FC",
@@ -2604,14 +2552,14 @@
         "2MG",
         "8MG"
       ],
-      "expectedBackInStockDate": "2026-11-30T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-13T05:00:00.000Z"
     },
     {
       "drug": "PERINDOPRIL ERBUMINE",
       "doses": [
         "4MG"
       ],
-      "expectedBackInStockDate": "2026-11-27T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-11-30T05:00:00.000Z"
     },
     {
       "drug": "PHENYLEPHRINE HYDROCHLORIDE INJECTION USP 1%",
@@ -2628,14 +2576,6 @@
       "expectedBackInStockDate": "2027-01-31T05:00:00.000Z"
     },
     {
-      "drug": "PIPERACILLIN AND TAZOBACTAM FOR INJECTION",
-      "doses": [
-        "0.5G",
-        "4G"
-      ],
-      "expectedBackInStockDate": "2026-12-04T05:00:00.000Z"
-    },
-    {
       "drug": "POTASSIUM CHLORIDE FOR INJECTION CONCENTRATE",
       "doses": [
         "200mEq",
@@ -2646,6 +2586,8 @@
     {
       "drug": "PRALUENT",
       "doses": [
+        "150MG",
+        "300MG",
         "75MG"
       ],
       "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
@@ -2657,13 +2599,6 @@
         "5MG"
       ],
       "expectedBackInStockDate": "2026-12-11T05:00:00.000Z"
-    },
-    {
-      "drug": "PRAZOSIN",
-      "doses": [
-        "1MG"
-      ],
-      "expectedBackInStockDate": "2026-12-20T05:00:00.000Z"
     },
     {
       "drug": "PREGABALIN",
@@ -2780,7 +2715,7 @@
         "10MG",
         "20MG"
       ],
-      "expectedBackInStockDate": "2026-12-20T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-30T05:00:00.000Z"
     },
     {
       "drug": "PROTAMINE SULFATE INJECTION, USP",
@@ -3015,14 +2950,7 @@
         "100MG",
         "25MG"
       ],
-      "expectedBackInStockDate": "2026-11-30T05:00:00.000Z"
-    },
-    {
-      "drug": "STANNOUS MAA KIT",
-      "doses": [
-        "2.1MG"
-      ],
-      "expectedBackInStockDate": "2026-11-30T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-10T05:00:00.000Z"
     },
     {
       "drug": "STANNOUS MDP KIT",
@@ -3030,13 +2958,6 @@
         "15MG"
       ],
       "expectedBackInStockDate": "2027-04-01T04:00:00.000Z"
-    },
-    {
-      "drug": "STANNOUS PYP KIT",
-      "doses": [
-        "20MG"
-      ],
-      "expectedBackInStockDate": "2026-11-30T05:00:00.000Z"
     },
     {
       "drug": "STERILE LIGHT MINERAL OIL 100%",
@@ -3079,7 +3000,7 @@
         "100MG",
         "50MG"
       ],
-      "expectedBackInStockDate": "2026-11-30T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-20T05:00:00.000Z"
     },
     {
       "drug": "SUMATRIPTAN DF",
@@ -3087,7 +3008,7 @@
         "100MG",
         "50MG"
       ],
-      "expectedBackInStockDate": "2026-11-30T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-30T05:00:00.000Z"
     },
     {
       "drug": "SUNITINIB",
@@ -3096,7 +3017,7 @@
         "25MG",
         "50MG"
       ],
-      "expectedBackInStockDate": "2026-11-29T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-03-05T05:00:00.000Z"
     },
     {
       "drug": "SYNTHROID",
@@ -3385,6 +3306,13 @@
       "expectedBackInStockDate": "2026-10-31T04:00:00.000Z"
     },
     {
+      "drug": "VAGIFEM 10",
+      "doses": [
+        "10MCG"
+      ],
+      "expectedBackInStockDate": "2026-12-04T05:00:00.000Z"
+    },
+    {
       "drug": "VALACYCLOVIR",
       "doses": [
         "1000MG",
@@ -3504,7 +3432,7 @@
       "doses": [
         "1MG"
       ],
-      "expectedBackInStockDate": "2026-11-30T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-20T05:00:00.000Z"
     },
     {
       "drug": "ZADITOR",
