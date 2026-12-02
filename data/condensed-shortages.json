@@ -1,46 +1,123 @@
 {
-  "count": 379,
-  "refreshedAt": "2026-11-30T20:42:54.630Z",
+  "count": 382,
+  "refreshedAt": "2026-12-02T05:17:25.602Z",
   "source": "github-static-seed",
-  "addedDrugsCount": 5,
+  "addedDrugsCount": 7,
   "addedDrugs": [
     {
-      "drug": "CLOBETASOL CREAM",
+      "drug": "CELEBREX",
       "doses": [
-        "0.05%"
+        "100MG"
       ],
-      "expectedBackInStockDate": "2027-02-09T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-16T05:00:00.000Z"
     },
     {
-      "drug": "ESTRADOT 25",
+      "drug": "ISOVUE 200 INJECTION",
       "doses": [
-        "25MCG"
+        "41%"
       ],
-      "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-03-31T04:00:00.000Z"
     },
     {
-      "drug": "ESTRADOT 37.5",
+      "drug": "LORAZEPAM",
       "doses": [
-        "37.5MCG"
+        "0.5MG"
       ],
-      "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-08T05:00:00.000Z"
     },
     {
-      "drug": "LOXAPAC IM",
+      "drug": "LYRICA",
       "doses": [
-        "50MG"
+        "150MG"
       ],
-      "expectedBackInStockDate": "2026-12-04T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-26T05:00:00.000Z"
     },
     {
-      "drug": "VAGIFEM 10",
+      "drug": "MILEY 21",
       "doses": [
-        "10MCG"
+        "0.03MG",
+        "0.15MG"
       ],
-      "expectedBackInStockDate": "2026-12-04T05:00:00.000Z"
+      "expectedBackInStockDate": "2028-03-30T04:00:00.000Z"
+    },
+    {
+      "drug": "MILEY 28",
+      "doses": [
+        "0.03MG",
+        "0.15MG"
+      ],
+      "expectedBackInStockDate": "2028-03-30T04:00:00.000Z"
+    },
+    {
+      "drug": "PRIORIX-TETRA",
+      "doses": [
+        "1000CCID50",
+        "1995.2623PFU",
+        "25118.9CCID50"
+      ],
+      "expectedBackInStockDate": "2026-12-15T05:00:00.000Z"
     }
   ],
   "addedHistory": [
+    {
+      "refreshedAt": "2026-12-02T05:17:25.602Z",
+      "addedDrugsCount": 7,
+      "addedDrugs": [
+        {
+          "drug": "CELEBREX",
+          "doses": [
+            "100MG"
+          ],
+          "expectedBackInStockDate": "2026-12-16T05:00:00.000Z"
+        },
+        {
+          "drug": "ISOVUE 200 INJECTION",
+          "doses": [
+            "41%"
+          ],
+          "expectedBackInStockDate": "2027-03-31T04:00:00.000Z"
+        },
+        {
+          "drug": "LORAZEPAM",
+          "doses": [
+            "0.5MG"
+          ],
+          "expectedBackInStockDate": "2026-12-08T05:00:00.000Z"
+        },
+        {
+          "drug": "LYRICA",
+          "doses": [
+            "150MG"
+          ],
+          "expectedBackInStockDate": "2027-01-26T05:00:00.000Z"
+        },
+        {
+          "drug": "MILEY 21",
+          "doses": [
+            "0.03MG",
+            "0.15MG"
+          ],
+          "expectedBackInStockDate": "2028-03-30T04:00:00.000Z"
+        },
+        {
+          "drug": "MILEY 28",
+          "doses": [
+            "0.03MG",
+            "0.15MG"
+          ],
+          "expectedBackInStockDate": "2028-03-30T04:00:00.000Z"
+        },
+        {
+          "drug": "PRIORIX-TETRA",
+          "doses": [
+            "1000CCID50",
+            "1995.2623PFU",
+            "25118.9CCID50"
+          ],
+          "expectedBackInStockDate": "2026-12-15T05:00:00.000Z"
+        }
+      ]
+    },
     {
       "refreshedAt": "2026-11-30T20:42:54.630Z",
       "addedDrugsCount": 5,
@@ -569,48 +646,6 @@
           "expectedBackInStockDate": "2027-01-15T05:00:00.000Z"
         }
       ]
-    },
-    {
-      "refreshedAt": "2026-11-17T17:16:56.799Z",
-      "addedDrugsCount": 5,
-      "addedDrugs": [
-        {
-          "drug": "CANDESARTAN",
-          "doses": [
-            "4MG"
-          ],
-          "expectedBackInStockDate": "2026-11-27T05:00:00.000Z"
-        },
-        {
-          "drug": "CANDESARTAN/HCTZ",
-          "doses": [
-            "12.5MG",
-            "32MG"
-          ],
-          "expectedBackInStockDate": "2026-12-04T05:00:00.000Z"
-        },
-        {
-          "drug": "INDAPAMIDE",
-          "doses": [
-            "1.25MG"
-          ],
-          "expectedBackInStockDate": "2026-12-01T05:00:00.000Z"
-        },
-        {
-          "drug": "METFORMIN FC",
-          "doses": [
-            "500MG"
-          ],
-          "expectedBackInStockDate": "2026-11-20T05:00:00.000Z"
-        },
-        {
-          "drug": "VIAGRA",
-          "doses": [
-            "100MG"
-          ],
-          "expectedBackInStockDate": "2027-01-12T05:00:00.000Z"
-        }
-      ]
     }
   ],
   "results": [
@@ -678,7 +713,7 @@
         "200MG",
         "400MG"
       ],
-      "expectedBackInStockDate": "2026-12-08T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-22T05:00:00.000Z"
     },
     {
       "drug": "ADMELOG",
@@ -972,7 +1007,7 @@
         "10MG",
         "40MG"
       ],
-      "expectedBackInStockDate": "2027-01-26T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-12T05:00:00.000Z"
     },
     {
       "drug": "CALCIUM CHLORIDE INJECTION USP",
@@ -1018,6 +1053,13 @@
         "50MG"
       ],
       "expectedBackInStockDate": "2027-10-30T04:00:00.000Z"
+    },
+    {
+      "drug": "CELEBREX",
+      "doses": [
+        "100MG"
+      ],
+      "expectedBackInStockDate": "2026-12-16T05:00:00.000Z"
     },
     {
       "drug": "CESAMET",
@@ -1195,15 +1237,6 @@
       "expectedBackInStockDate": "2026-12-02T05:00:00.000Z"
     },
     {
-      "drug": "CREON MINIMICROSPHERES 25",
-      "doses": [
-        "1600UNIT",
-        "25000UNIT",
-        "25500UNIT"
-      ],
-      "expectedBackInStockDate": "2026-12-22T05:00:00.000Z"
-    },
-    {
       "drug": "CYCLOBENZAPRINE - TAB 10MG",
       "doses": [
         "10MG"
@@ -1316,7 +1349,7 @@
       "doses": [
         "500MG"
       ],
-      "expectedBackInStockDate": "2026-11-30T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-05-31T04:00:00.000Z"
     },
     {
       "drug": "DIACOMIT",
@@ -1494,7 +1527,7 @@
       "doses": [
         "600MG"
       ],
-      "expectedBackInStockDate": "2027-07-13T04:00:00.000Z"
+      "expectedBackInStockDate": "2027-09-14T04:00:00.000Z"
     },
     {
       "drug": "ELETRIPTAN",
@@ -1509,13 +1542,6 @@
         "5MG"
       ],
       "expectedBackInStockDate": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "drug": "ENGERIX-B",
-      "doses": [
-        "20MCG"
-      ],
-      "expectedBackInStockDate": "2026-12-11T05:00:00.000Z"
     },
     {
       "drug": "ENTACAPONE",
@@ -1589,7 +1615,7 @@
         "20MG",
         "40MG"
       ],
-      "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-05-01T04:00:00.000Z"
     },
     {
       "drug": "ESOMEPRAZOLE DR",
@@ -1877,6 +1903,13 @@
       "expectedBackInStockDate": "2026-12-22T05:00:00.000Z"
     },
     {
+      "drug": "ISOVUE 200 INJECTION",
+      "doses": [
+        "41%"
+      ],
+      "expectedBackInStockDate": "2027-03-31T04:00:00.000Z"
+    },
+    {
       "drug": "ISOVUE 300 INJECTION",
       "doses": [
         "61%"
@@ -2068,6 +2101,13 @@
       "expectedBackInStockDate": "2027-02-17T05:00:00.000Z"
     },
     {
+      "drug": "LORAZEPAM",
+      "doses": [
+        "0.5MG"
+      ],
+      "expectedBackInStockDate": "2026-12-08T05:00:00.000Z"
+    },
+    {
       "drug": "LOSARTAN",
       "doses": [
         "100MG",
@@ -2099,6 +2139,13 @@
       "expectedBackInStockDate": "2026-12-24T05:00:00.000Z"
     },
     {
+      "drug": "LYRICA",
+      "doses": [
+        "150MG"
+      ],
+      "expectedBackInStockDate": "2027-01-26T05:00:00.000Z"
+    },
+    {
       "drug": "MAR-DILTIAZEM CD",
       "doses": [
         "180MG",
@@ -2113,7 +2160,7 @@
         "1MG",
         "2MG"
       ],
-      "expectedBackInStockDate": "2027-01-26T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-02-02T05:00:00.000Z"
     },
     {
       "drug": "MEDROL",
@@ -2181,6 +2228,22 @@
       "expectedBackInStockDate": "2026-12-04T05:00:00.000Z"
     },
     {
+      "drug": "MILEY 21",
+      "doses": [
+        "0.03MG",
+        "0.15MG"
+      ],
+      "expectedBackInStockDate": "2028-03-30T04:00:00.000Z"
+    },
+    {
+      "drug": "MILEY 28",
+      "doses": [
+        "0.03MG",
+        "0.15MG"
+      ],
+      "expectedBackInStockDate": "2028-03-30T04:00:00.000Z"
+    },
+    {
       "drug": "MIOCHOL-E",
       "doses": [
         "20MG"
@@ -2245,22 +2308,16 @@
         "375MG",
         "500MG"
       ],
-      "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
-    },
-    {
-      "drug": "NEORAL",
-      "doses": [
-        "10MG"
-      ],
-      "expectedBackInStockDate": "2026-11-30T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-07-13T04:00:00.000Z"
     },
     {
       "drug": "NEURONTIN",
       "doses": [
         "400MG",
+        "600MG",
         "800MG"
       ],
-      "expectedBackInStockDate": "2027-01-26T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-02-02T05:00:00.000Z"
     },
     {
       "drug": "NEXVIAZYME",
@@ -2519,13 +2576,6 @@
       "expectedBackInStockDate": "2027-01-15T05:00:00.000Z"
     },
     {
-      "drug": "PAXIL CR",
-      "doses": [
-        "12.5MG"
-      ],
-      "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
-    },
-    {
       "drug": "PAXIL TAB 20MG",
       "doses": [
         "20MG"
@@ -2664,6 +2714,15 @@
       "expectedBackInStockDate": "2027-03-31T04:00:00.000Z"
     },
     {
+      "drug": "PRIORIX-TETRA",
+      "doses": [
+        "1000CCID50",
+        "1995.2623PFU",
+        "25118.9CCID50"
+      ],
+      "expectedBackInStockDate": "2026-12-15T05:00:00.000Z"
+    },
+    {
       "drug": "PRO-DILTIAZEM CD",
       "doses": [
         "120MG",
@@ -2700,7 +2759,7 @@
       "doses": [
         "279.3MG"
       ],
-      "expectedBackInStockDate": "2026-12-08T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
     },
     {
       "drug": "PROPOFOL INJECTION",
@@ -2800,14 +2859,14 @@
       "doses": [
         "20MG"
       ],
-      "expectedBackInStockDate": "2027-01-12T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-22T05:00:00.000Z"
     },
     {
       "drug": "RILUZOLE",
       "doses": [
         "50MG"
       ],
-      "expectedBackInStockDate": "2027-03-09T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-08-10T04:00:00.000Z"
     },
     {
       "drug": "RISPERIDONE",
@@ -2904,7 +2963,7 @@
         "3MG",
         "6MG"
       ],
-      "expectedBackInStockDate": "2026-11-15T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
     },
     {
       "drug": "SIMVASTATIN",
@@ -2985,7 +3044,7 @@
       "doses": [
         "50MCG"
       ],
-      "expectedBackInStockDate": "2026-12-04T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-31T05:00:00.000Z"
     },
     {
       "drug": "SULFASALAZINE",
@@ -3022,16 +3081,16 @@
     {
       "drug": "SYNTHROID",
       "doses": [
-        "112MCG",
-        "200MCG",
-        "75MCG"
+        "100MCG",
+        "200MCG"
       ],
-      "expectedBackInStockDate": "2026-11-25T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-04T05:00:00.000Z"
     },
     {
       "drug": "TADALAFIL",
       "doses": [
         "10MG",
+        "2.5MG",
         "20MG",
         "5MG"
       ],
@@ -3286,10 +3345,10 @@
     {
       "drug": "TWYNSTA",
       "doses": [
-        "40MG",
-        "5MG"
+        "5MG",
+        "80MG"
       ],
-      "expectedBackInStockDate": "2027-02-01T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-14T05:00:00.000Z"
     },
     {
       "drug": "ULTRATAG RBC",
@@ -3318,7 +3377,7 @@
         "1000MG",
         "500MG"
       ],
-      "expectedBackInStockDate": "2027-01-12T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-07-13T04:00:00.000Z"
     },
     {
       "drug": "VALGANCICLOVIR",
@@ -3418,7 +3477,7 @@
         "50MCG",
         "5MG"
       ],
-      "expectedBackInStockDate": "2026-12-29T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-12T05:00:00.000Z"
     },
     {
       "drug": "XARELTO",
@@ -3456,7 +3515,7 @@
         "60MG",
         "80MG"
       ],
-      "expectedBackInStockDate": "2027-01-26T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-02-02T05:00:00.000Z"
     },
     {
       "drug": "ZIAGEN",
@@ -3483,9 +3542,10 @@
       "drug": "ZOLOFT",
       "doses": [
         "100MG",
-        "25MG"
+        "25MG",
+        "50MG"
       ],
-      "expectedBackInStockDate": "2027-01-26T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-02-02T05:00:00.000Z"
     },
     {
       "drug": "ZOLPIDEM ODT",
