@@ -1,5 +1,145 @@
 [
   {
+    "id": "shortage:299614",
+    "reportId": 299614,
+    "type": "shortage",
+    "brandName": "DEXILANT",
+    "status": "active_confirmed",
+    "din": "02354950",
+    "strength": "30MG",
+    "expectedBackInStockDate": "2026-12-22T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-03T11:00:06.000Z",
+    "updateDate": "2026-12-03T11:00:06.000Z",
+    "postedDate": "2026-12-01T10:11:10.000Z"
+  },
+  {
+    "id": "shortage:299840",
+    "reportId": 299840,
+    "type": "shortage",
+    "brandName": "ADVAIR 250 DISKUS",
+    "status": "active_confirmed",
+    "din": "02240836",
+    "strength": "50MCG\n250MCG",
+    "expectedBackInStockDate": "2026-12-18T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-03T08:05:54.000Z",
+    "updateDate": "2026-12-03T08:05:54.000Z",
+    "postedDate": "2026-12-03T08:04:44.000Z"
+  },
+  {
+    "id": "shortage:285738",
+    "reportId": 285738,
+    "type": "shortage",
+    "brandName": "PRIORIX-TETRA",
+    "status": "active_confirmed",
+    "din": "02297884",
+    "strength": "25118.9CCID50\n1000CCID50\n1995.2623PFU\n1000CCID50",
+    "expectedBackInStockDate": "2026-12-11T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-03T07:51:38.000Z",
+    "updateDate": "2026-12-03T07:51:38.000Z",
+    "postedDate": "2026-05-22T18:56:55.000Z"
+  },
+  {
+    "id": "shortage:299825",
+    "reportId": 299825,
+    "type": "shortage",
+    "brandName": "PREVACID",
+    "status": "active_confirmed",
+    "din": "02165503",
+    "strength": "15MG",
+    "expectedBackInStockDate": "2027-06-08T04:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-03T00:08:01.000Z",
+    "updateDate": "2026-12-03T00:08:01.000Z",
+    "postedDate": "2026-12-03T00:00:33.000Z"
+  },
+  {
+    "id": "shortage:265976",
+    "reportId": 265976,
+    "type": "shortage",
+    "brandName": "VISUDYNE",
+    "status": "active_confirmed",
+    "din": "02242367",
+    "strength": "15MG",
+    "expectedBackInStockDate": "2027-06-30T04:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-02T22:54:16.000Z",
+    "updateDate": "2026-12-02T22:54:16.000Z",
+    "postedDate": "2025-08-27T19:13:37.000Z"
+  },
+  {
+    "id": "shortage:297927",
+    "reportId": 297927,
+    "type": "shortage",
+    "brandName": "COSOPT PRESERVATIVE-FREE",
+    "status": "active_confirmed",
+    "din": "02258692",
+    "strength": "5MG\n20MG",
+    "expectedBackInStockDate": "2026-12-04T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-02T21:58:05.000Z",
+    "updateDate": "2026-12-02T21:58:05.000Z",
+    "postedDate": "2026-11-09T18:20:36.000Z"
+  },
+  {
+    "id": "shortage:299815",
+    "reportId": 299815,
+    "type": "shortage",
+    "brandName": "PREGABALIN",
+    "status": "active_confirmed",
+    "din": "02405555",
+    "strength": "75MG",
+    "expectedBackInStockDate": "2027-01-19T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-02T21:22:19.000Z",
+    "updateDate": "2026-12-02T21:22:19.000Z",
+    "postedDate": "2026-12-02T21:22:08.000Z"
+  },
+  {
+    "id": "shortage:290636",
+    "reportId": 290636,
+    "type": "shortage",
+    "brandName": "MOXIFLOXACIN",
+    "status": "active_confirmed",
+    "din": "02529076",
+    "strength": "0.5%",
+    "expectedBackInStockDate": "2027-02-12T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-02T21:12:11.000Z",
+    "updateDate": "2026-12-02T21:12:11.000Z",
+    "postedDate": "2026-08-05T17:13:37.000Z"
+  },
+  {
+    "id": "shortage:298578",
+    "reportId": 298578,
+    "type": "shortage",
+    "brandName": "CANDESARTAN/HCTZ",
+    "status": "active_confirmed",
+    "din": "02536064",
+    "strength": "12.5MG\n32MG",
+    "expectedBackInStockDate": "2026-12-11T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-02T18:11:19.000Z",
+    "updateDate": "2026-12-02T18:11:19.000Z",
+    "postedDate": "2026-11-16T23:54:14.000Z"
+  },
+  {
+    "id": "shortage:296153",
+    "reportId": 296153,
+    "type": "shortage",
+    "brandName": "MYLAN-ATOVAQUONE/PROGUANIL",
+    "status": "active_confirmed",
+    "din": "02402165",
+    "strength": "250MG\n100MG",
+    "expectedBackInStockDate": "2027-07-13T04:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-02T11:00:08.000Z",
+    "updateDate": "2026-12-02T11:00:08.000Z",
+    "postedDate": "2026-10-20T18:41:16.000Z"
+  },
+  {
     "id": "shortage:297453",
     "reportId": 297453,
     "type": "shortage",
@@ -658,20 +798,6 @@
     "postedDate": "2026-06-26T16:58:32.000Z"
   },
   {
-    "id": "shortage:285738",
-    "reportId": 285738,
-    "type": "shortage",
-    "brandName": "PRIORIX-TETRA",
-    "status": "active_confirmed",
-    "din": "02297884",
-    "strength": "25118.9CCID50\n1000CCID50\n1995.2623PFU\n1000CCID50",
-    "expectedBackInStockDate": "2026-12-15T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-01T11:00:09.000Z",
-    "updateDate": "2026-12-01T11:00:09.000Z",
-    "postedDate": "2026-05-22T18:56:55.000Z"
-  },
-  {
     "id": "shortage:299289",
     "reportId": 299289,
     "type": "shortage",
@@ -740,20 +866,6 @@
     "updatedDate": "2026-12-01T01:39:26.000Z",
     "updateDate": "2026-12-01T01:39:26.000Z",
     "postedDate": "2026-11-28T02:34:46.000Z"
-  },
-  {
-    "id": "shortage:299579",
-    "reportId": 299579,
-    "type": "shortage",
-    "brandName": "VAGIFEM 10",
-    "status": "active_confirmed",
-    "din": "02325462",
-    "strength": "10MCG",
-    "expectedBackInStockDate": "2026-12-04T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-01T01:15:41.000Z",
-    "updateDate": "2026-12-01T01:15:41.000Z",
-    "postedDate": "2026-12-01T01:06:58.000Z"
   },
   {
     "id": "shortage:297948",
@@ -1652,20 +1764,6 @@
     "postedDate": "2026-11-13T02:18:38.000Z"
   },
   {
-    "id": "shortage:294908",
-    "reportId": 294908,
-    "type": "shortage",
-    "brandName": "GEMCITABINE INJECTION",
-    "status": "active_confirmed",
-    "din": "02402831",
-    "strength": "38MG",
-    "expectedBackInStockDate": "2028-12-31T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-27T11:00:05.000Z",
-    "updateDate": "2026-11-27T11:00:05.000Z",
-    "postedDate": "2026-10-01T23:28:15.000Z"
-  },
-  {
     "id": "shortage:298820",
     "reportId": 298820,
     "type": "shortage",
@@ -2000,20 +2098,6 @@
     "updatedDate": "2026-11-25T21:29:30.000Z",
     "updateDate": "2026-11-25T21:29:30.000Z",
     "postedDate": "2025-08-12T21:18:42.000Z"
-  },
-  {
-    "id": "shortage:299220",
-    "reportId": 299220,
-    "type": "shortage",
-    "brandName": "TPN ELECTROLYTES",
-    "status": "active_confirmed",
-    "din": "00590215",
-    "strength": "25.4MG\n74.55MG\n16.05MG\n16.55MG\n121MG",
-    "expectedBackInStockDate": "2026-12-04T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-25T20:59:37.000Z",
-    "updateDate": "2026-11-25T20:59:37.000Z",
-    "postedDate": "2026-11-25T20:58:59.000Z"
   },
   {
     "id": "shortage:295528",
@@ -3150,20 +3234,6 @@
     "postedDate": "2026-11-11T19:09:56.000Z"
   },
   {
-    "id": "shortage:295196",
-    "reportId": 295196,
-    "type": "shortage",
-    "brandName": "DILTIAZEM CD",
-    "status": "active_confirmed",
-    "din": "02400456",
-    "strength": "240MG",
-    "expectedBackInStockDate": "2026-12-04T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-18T20:54:36.000Z",
-    "updateDate": "2026-11-18T20:54:36.000Z",
-    "postedDate": "2026-10-05T18:06:30.000Z"
-  },
-  {
     "id": "shortage:298804",
     "reportId": 298804,
     "type": "shortage",
@@ -3458,20 +3528,6 @@
     "postedDate": "2026-11-13T23:16:08.000Z"
   },
   {
-    "id": "shortage:298593",
-    "reportId": 298593,
-    "type": "shortage",
-    "brandName": "LOSARTAN",
-    "status": "active_confirmed",
-    "din": "02388871",
-    "strength": "50MG",
-    "expectedBackInStockDate": "2027-01-08T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-17T00:20:26.000Z",
-    "updateDate": "2026-11-17T00:20:26.000Z",
-    "postedDate": "2026-11-17T00:20:19.000Z"
-  },
-  {
     "id": "shortage:298590",
     "reportId": 298590,
     "type": "shortage",
@@ -3512,20 +3568,6 @@
     "updatedDate": "2026-11-16T23:55:48.000Z",
     "updateDate": "2026-11-16T23:55:48.000Z",
     "postedDate": "2026-11-16T23:55:40.000Z"
-  },
-  {
-    "id": "shortage:298578",
-    "reportId": 298578,
-    "type": "shortage",
-    "brandName": "CANDESARTAN/HCTZ",
-    "status": "active_confirmed",
-    "din": "02536064",
-    "strength": "12.5MG\n32MG",
-    "expectedBackInStockDate": "2026-12-04T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-16T23:54:22.000Z",
-    "updateDate": "2026-11-16T23:54:22.000Z",
-    "postedDate": "2026-11-16T23:54:14.000Z"
   },
   {
     "id": "shortage:235930",
@@ -4340,20 +4382,6 @@
     "postedDate": "2026-07-13T18:17:38.000Z"
   },
   {
-    "id": "shortage:295199",
-    "reportId": 295199,
-    "type": "shortage",
-    "brandName": "DUTASTERIDE",
-    "status": "active_confirmed",
-    "din": "02443058",
-    "strength": "0.5MG",
-    "expectedBackInStockDate": "2026-12-04T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-11T18:56:02.000Z",
-    "updateDate": "2026-11-11T18:56:02.000Z",
-    "postedDate": "2026-10-05T18:07:32.000Z"
-  },
-  {
     "id": "shortage:298121",
     "reportId": 298121,
     "type": "shortage",
@@ -4464,20 +4492,6 @@
     "updatedDate": "2026-11-09T18:47:53.000Z",
     "updateDate": "2026-11-09T18:47:53.000Z",
     "postedDate": "2026-11-09T18:47:33.000Z"
-  },
-  {
-    "id": "shortage:297927",
-    "reportId": 297927,
-    "type": "shortage",
-    "brandName": "COSOPT PRESERVATIVE-FREE",
-    "status": "active_confirmed",
-    "din": "02258692",
-    "strength": "5MG\n20MG",
-    "expectedBackInStockDate": "2026-11-30T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-09T18:21:11.000Z",
-    "updateDate": "2026-11-09T18:21:11.000Z",
-    "postedDate": "2026-11-09T18:20:36.000Z"
   },
   {
     "id": "shortage:297922",
@@ -5446,20 +5460,6 @@
     "postedDate": "2026-10-05T16:29:37.000Z"
   },
   {
-    "id": "shortage:296420",
-    "reportId": 296420,
-    "type": "shortage",
-    "brandName": "ACCEL-ONDANSETRON ODT",
-    "status": "active_confirmed",
-    "din": "02535327",
-    "strength": "8MG",
-    "expectedBackInStockDate": "2026-11-15T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-01T10:00:02.000Z",
-    "updateDate": "2026-11-01T10:00:02.000Z",
-    "postedDate": "2026-10-26T18:00:02.000Z"
-  },
-  {
     "id": "shortage:296417",
     "reportId": 296417,
     "type": "shortage",
@@ -5472,6 +5472,20 @@
     "updatedDate": "2026-11-01T10:00:02.000Z",
     "updateDate": "2026-11-01T10:00:02.000Z",
     "postedDate": "2026-10-26T17:58:16.000Z"
+  },
+  {
+    "id": "shortage:296420",
+    "reportId": 296420,
+    "type": "shortage",
+    "brandName": "ACCEL-ONDANSETRON ODT",
+    "status": "active_confirmed",
+    "din": "02535327",
+    "strength": "8MG",
+    "expectedBackInStockDate": "2026-11-15T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-11-01T10:00:02.000Z",
+    "updateDate": "2026-11-01T10:00:02.000Z",
+    "postedDate": "2026-10-26T18:00:02.000Z"
   },
   {
     "id": "shortage:297361",
@@ -5894,20 +5908,6 @@
     "postedDate": "2026-10-05T18:31:09.000Z"
   },
   {
-    "id": "shortage:294506",
-    "reportId": 294506,
-    "type": "shortage",
-    "brandName": "TAMIFLU",
-    "status": "active_confirmed",
-    "din": "02381842",
-    "strength": "6MG",
-    "expectedBackInStockDate": "2026-12-01T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-10-27T22:16:21.000Z",
-    "updateDate": "2026-10-27T22:16:21.000Z",
-    "postedDate": "2026-09-25T22:48:57.000Z"
-  },
-  {
     "id": "shortage:294156",
     "reportId": 294156,
     "type": "shortage",
@@ -5920,6 +5920,20 @@
     "updatedDate": "2026-10-27T22:16:21.000Z",
     "updateDate": "2026-10-27T22:16:21.000Z",
     "postedDate": "2026-09-23T17:08:13.000Z"
+  },
+  {
+    "id": "shortage:294506",
+    "reportId": 294506,
+    "type": "shortage",
+    "brandName": "TAMIFLU",
+    "status": "active_confirmed",
+    "din": "02381842",
+    "strength": "6MG",
+    "expectedBackInStockDate": "2026-12-01T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-10-27T22:16:21.000Z",
+    "updateDate": "2026-10-27T22:16:21.000Z",
+    "postedDate": "2026-09-25T22:48:57.000Z"
   },
   {
     "id": "shortage:295683",
@@ -5992,20 +6006,6 @@
     "postedDate": "2026-10-06T00:05:56.000Z"
   },
   {
-    "id": "shortage:290049",
-    "reportId": 290049,
-    "type": "shortage",
-    "brandName": "MINT-VENLAFAXINE XR",
-    "status": "active_confirmed",
-    "din": "02522993",
-    "strength": "150MG",
-    "expectedBackInStockDate": "2027-01-31T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-10-27T22:15:52.000Z",
-    "updateDate": "2026-10-27T22:15:52.000Z",
-    "postedDate": "2026-07-28T22:00:20.000Z"
-  },
-  {
     "id": "shortage:290046",
     "reportId": 290046,
     "type": "shortage",
@@ -6018,6 +6018,20 @@
     "updatedDate": "2026-10-27T22:15:52.000Z",
     "updateDate": "2026-10-27T22:15:52.000Z",
     "postedDate": "2026-07-28T21:59:05.000Z"
+  },
+  {
+    "id": "shortage:290049",
+    "reportId": 290049,
+    "type": "shortage",
+    "brandName": "MINT-VENLAFAXINE XR",
+    "status": "active_confirmed",
+    "din": "02522993",
+    "strength": "150MG",
+    "expectedBackInStockDate": "2027-01-31T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-10-27T22:15:52.000Z",
+    "updateDate": "2026-10-27T22:15:52.000Z",
+    "postedDate": "2026-07-28T22:00:20.000Z"
   },
   {
     "id": "shortage:290043",
@@ -6118,20 +6132,6 @@
     "postedDate": "2026-09-03T00:09:36.000Z"
   },
   {
-    "id": "shortage:295205",
-    "reportId": 295205,
-    "type": "shortage",
-    "brandName": "FLUCONAZOLE",
-    "status": "active_confirmed",
-    "din": "02517418",
-    "strength": "100MG",
-    "expectedBackInStockDate": "2027-01-29T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-10-27T22:15:28.000Z",
-    "updateDate": "2026-10-27T22:15:28.000Z",
-    "postedDate": "2026-10-05T18:18:06.000Z"
-  },
-  {
     "id": "shortage:296044",
     "reportId": 296044,
     "type": "shortage",
@@ -6144,6 +6144,20 @@
     "updatedDate": "2026-10-27T22:15:28.000Z",
     "updateDate": "2026-10-27T22:15:28.000Z",
     "postedDate": "2026-10-19T17:43:31.000Z"
+  },
+  {
+    "id": "shortage:295205",
+    "reportId": 295205,
+    "type": "shortage",
+    "brandName": "FLUCONAZOLE",
+    "status": "active_confirmed",
+    "din": "02517418",
+    "strength": "100MG",
+    "expectedBackInStockDate": "2027-01-29T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-10-27T22:15:28.000Z",
+    "updateDate": "2026-10-27T22:15:28.000Z",
+    "postedDate": "2026-10-05T18:18:06.000Z"
   },
   {
     "id": "shortage:296115",
@@ -6900,20 +6914,6 @@
     "updatedDate": "2026-10-01T23:19:16.000Z",
     "updateDate": "2026-10-01T23:19:16.000Z",
     "postedDate": "2026-08-07T20:21:00.000Z"
-  },
-  {
-    "id": "shortage:265976",
-    "reportId": 265976,
-    "type": "shortage",
-    "brandName": "VISUDYNE",
-    "status": "active_confirmed",
-    "din": "02242367",
-    "strength": "15MG",
-    "expectedBackInStockDate": "2026-12-31T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-10-01T21:31:02.000Z",
-    "updateDate": "2026-10-01T21:31:02.000Z",
-    "postedDate": "2025-08-27T19:13:37.000Z"
   },
   {
     "id": "shortage:284570",

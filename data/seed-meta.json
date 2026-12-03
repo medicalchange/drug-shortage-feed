@@ -1,63 +1,76 @@
 {
-  "refreshedAt": "2026-12-02T05:17:25.602Z",
+  "refreshedAt": "2026-12-03T09:41:48.659Z",
   "count": 620,
-  "addedDrugsCount": 7,
+  "addedDrugsCount": 4,
   "addedDrugs": [
     {
-      "drug": "CELEBREX",
+      "drug": "ADVAIR 250 DISKUS",
       "doses": [
-        "100MG"
+        "250MCG",
+        "50MCG"
       ],
-      "expectedBackInStockDate": "2026-12-16T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
     },
     {
-      "drug": "ISOVUE 200 INJECTION",
+      "drug": "ATOVAQUONE/PROGUANIL",
       "doses": [
-        "41%"
+        "100MG",
+        "250MG"
       ],
-      "expectedBackInStockDate": "2027-03-31T04:00:00.000Z"
+      "expectedBackInStockDate": "2027-07-13T04:00:00.000Z"
     },
     {
-      "drug": "LORAZEPAM",
+      "drug": "DEXILANT",
       "doses": [
-        "0.5MG"
+        "30MG"
       ],
-      "expectedBackInStockDate": "2026-12-08T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-22T05:00:00.000Z"
     },
     {
-      "drug": "LYRICA",
+      "drug": "PREVACID",
       "doses": [
-        "150MG"
+        "15MG"
       ],
-      "expectedBackInStockDate": "2027-01-26T05:00:00.000Z"
-    },
-    {
-      "drug": "MILEY 21",
-      "doses": [
-        "0.03MG",
-        "0.15MG"
-      ],
-      "expectedBackInStockDate": "2028-03-30T04:00:00.000Z"
-    },
-    {
-      "drug": "MILEY 28",
-      "doses": [
-        "0.03MG",
-        "0.15MG"
-      ],
-      "expectedBackInStockDate": "2028-03-30T04:00:00.000Z"
-    },
-    {
-      "drug": "PRIORIX-TETRA",
-      "doses": [
-        "1000CCID50",
-        "1995.2623PFU",
-        "25118.9CCID50"
-      ],
-      "expectedBackInStockDate": "2026-12-15T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-06-08T04:00:00.000Z"
     }
   ],
   "addedHistory": [
+    {
+      "refreshedAt": "2026-12-03T09:41:48.659Z",
+      "addedDrugsCount": 4,
+      "addedDrugs": [
+        {
+          "drug": "ADVAIR 250 DISKUS",
+          "doses": [
+            "250MCG",
+            "50MCG"
+          ],
+          "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
+        },
+        {
+          "drug": "ATOVAQUONE/PROGUANIL",
+          "doses": [
+            "100MG",
+            "250MG"
+          ],
+          "expectedBackInStockDate": "2027-07-13T04:00:00.000Z"
+        },
+        {
+          "drug": "DEXILANT",
+          "doses": [
+            "30MG"
+          ],
+          "expectedBackInStockDate": "2026-12-22T05:00:00.000Z"
+        },
+        {
+          "drug": "PREVACID",
+          "doses": [
+            "15MG"
+          ],
+          "expectedBackInStockDate": "2027-06-08T04:00:00.000Z"
+        }
+      ]
+    },
     {
       "refreshedAt": "2026-12-02T05:17:25.602Z",
       "addedDrugsCount": 7,
@@ -579,70 +592,6 @@
             "25MG"
           ],
           "expectedBackInStockDate": "2027-02-09T05:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "refreshedAt": "2026-11-18T16:52:22.557Z",
-      "addedDrugsCount": 8,
-      "addedDrugs": [
-        {
-          "drug": "ADMELOG SOLOSTAR",
-          "doses": [
-            "100UNIT"
-          ],
-          "expectedBackInStockDate": "2027-05-31T04:00:00.000Z"
-        },
-        {
-          "drug": "AZITHROMYCIN Z",
-          "doses": [
-            "250MG"
-          ],
-          "expectedBackInStockDate": "2026-12-11T05:00:00.000Z"
-        },
-        {
-          "drug": "BENDAMUSTINE",
-          "doses": [
-            "100MG",
-            "25MG"
-          ],
-          "expectedBackInStockDate": "2027-12-31T05:00:00.000Z"
-        },
-        {
-          "drug": "DIVALPROEX",
-          "doses": [
-            "500MG"
-          ],
-          "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
-        },
-        {
-          "drug": "DORZO-TIMOP",
-          "doses": [
-            "20MG",
-            "5MG"
-          ],
-          "expectedBackInStockDate": "2026-12-04T05:00:00.000Z"
-        },
-        {
-          "drug": "GLICLAZIDE MR",
-          "doses": [
-            "60MG"
-          ],
-          "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
-        },
-        {
-          "drug": "LUVOX",
-          "doses": [
-            "50MG"
-          ],
-          "expectedBackInStockDate": "2026-11-27T05:00:00.000Z"
-        },
-        {
-          "drug": "PARIET, ENTERIC-COATED TABLET 20MG",
-          "doses": [
-            "20MG"
-          ],
-          "expectedBackInStockDate": "2027-01-15T05:00:00.000Z"
         }
       ]
     }
