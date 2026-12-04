@@ -1,40 +1,172 @@
 {
-  "refreshedAt": "2026-12-03T09:41:48.659Z",
-  "count": 620,
-  "addedDrugsCount": 4,
+  "refreshedAt": "2026-12-04T16:35:08.942Z",
+  "count": 624,
+  "addedDrugsCount": 11,
   "addedDrugs": [
     {
-      "drug": "ADVAIR 250 DISKUS",
+      "drug": "AVENTYL",
       "doses": [
-        "250MCG",
-        "50MCG"
+        "10MG"
+      ],
+      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
+    },
+    {
+      "drug": "CEFADROXIL",
+      "doses": [
+        "500MG"
+      ],
+      "expectedBackInStockDate": "2027-02-19T05:00:00.000Z"
+    },
+    {
+      "drug": "ERELZI",
+      "doses": [
+        "25MG"
+      ],
+      "expectedBackInStockDate": "2027-02-12T05:00:00.000Z"
+    },
+    {
+      "drug": "LISDEXAMFETAMINE CAPSULES",
+      "doses": [
+        "10MG"
       ],
       "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
     },
     {
-      "drug": "ATOVAQUONE/PROGUANIL",
+      "drug": "MYOZYME",
       "doses": [
-        "100MG",
-        "250MG"
+        "50MG"
       ],
-      "expectedBackInStockDate": "2027-07-13T04:00:00.000Z"
+      "expectedBackInStockDate": "2027-02-28T05:00:00.000Z"
     },
     {
-      "drug": "DEXILANT",
+      "drug": "NAPROXEN",
       "doses": [
-        "30MG"
+        "500MG"
       ],
-      "expectedBackInStockDate": "2026-12-22T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
     },
     {
-      "drug": "PREVACID",
+      "drug": "PERINDOPRIL/AMLODIPINE",
       "doses": [
-        "15MG"
+        "5MG",
+        "7MG"
       ],
-      "expectedBackInStockDate": "2027-06-08T04:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
+    },
+    {
+      "drug": "PRAVASTATIN",
+      "doses": [
+        "20MG"
+      ],
+      "expectedBackInStockDate": "2026-12-11T05:00:00.000Z"
+    },
+    {
+      "drug": "PREMARIN INTRAVENOUS",
+      "doses": [
+        "25MG"
+      ],
+      "expectedBackInStockDate": "2027-05-28T04:00:00.000Z"
+    },
+    {
+      "drug": "STRAMUCIN",
+      "doses": [
+        "2%"
+      ],
+      "expectedBackInStockDate": "2026-12-20T05:00:00.000Z"
+    },
+    {
+      "drug": "TETRABENAZINE",
+      "doses": [
+        "25MG"
+      ],
+      "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
     }
   ],
   "addedHistory": [
+    {
+      "refreshedAt": "2026-12-04T16:35:08.942Z",
+      "addedDrugsCount": 11,
+      "addedDrugs": [
+        {
+          "drug": "AVENTYL",
+          "doses": [
+            "10MG"
+          ],
+          "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
+        },
+        {
+          "drug": "CEFADROXIL",
+          "doses": [
+            "500MG"
+          ],
+          "expectedBackInStockDate": "2027-02-19T05:00:00.000Z"
+        },
+        {
+          "drug": "ERELZI",
+          "doses": [
+            "25MG"
+          ],
+          "expectedBackInStockDate": "2027-02-12T05:00:00.000Z"
+        },
+        {
+          "drug": "LISDEXAMFETAMINE CAPSULES",
+          "doses": [
+            "10MG"
+          ],
+          "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
+        },
+        {
+          "drug": "MYOZYME",
+          "doses": [
+            "50MG"
+          ],
+          "expectedBackInStockDate": "2027-02-28T05:00:00.000Z"
+        },
+        {
+          "drug": "NAPROXEN",
+          "doses": [
+            "500MG"
+          ],
+          "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
+        },
+        {
+          "drug": "PERINDOPRIL/AMLODIPINE",
+          "doses": [
+            "5MG",
+            "7MG"
+          ],
+          "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
+        },
+        {
+          "drug": "PRAVASTATIN",
+          "doses": [
+            "20MG"
+          ],
+          "expectedBackInStockDate": "2026-12-11T05:00:00.000Z"
+        },
+        {
+          "drug": "PREMARIN INTRAVENOUS",
+          "doses": [
+            "25MG"
+          ],
+          "expectedBackInStockDate": "2027-05-28T04:00:00.000Z"
+        },
+        {
+          "drug": "STRAMUCIN",
+          "doses": [
+            "2%"
+          ],
+          "expectedBackInStockDate": "2026-12-20T05:00:00.000Z"
+        },
+        {
+          "drug": "TETRABENAZINE",
+          "doses": [
+            "25MG"
+          ],
+          "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
+        }
+      ]
+    },
     {
       "refreshedAt": "2026-12-03T09:41:48.659Z",
       "addedDrugsCount": 4,
@@ -565,33 +697,6 @@
             "5MG"
           ],
           "expectedBackInStockDate": "2026-12-12T05:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "refreshedAt": "2026-11-19T16:59:10.831Z",
-      "addedDrugsCount": 3,
-      "addedDrugs": [
-        {
-          "drug": "AMIODARONE",
-          "doses": [
-            "200MG"
-          ],
-          "expectedBackInStockDate": "2026-12-03T05:00:00.000Z"
-        },
-        {
-          "drug": "COVERSYL",
-          "doses": [
-            "4MG"
-          ],
-          "expectedBackInStockDate": "2026-12-02T05:00:00.000Z"
-        },
-        {
-          "drug": "INSPRA",
-          "doses": [
-            "25MG"
-          ],
-          "expectedBackInStockDate": "2027-02-09T05:00:00.000Z"
         }
       ]
     }
