@@ -1,5 +1,75 @@
 [
   {
+    "id": "shortage:295742",
+    "reportId": 295742,
+    "type": "shortage",
+    "brandName": "NEURONTIN",
+    "status": "active_confirmed",
+    "din": "02084279",
+    "strength": "300MG",
+    "expectedBackInStockDate": "2027-02-02T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-05T11:00:08.000Z",
+    "updateDate": "2026-12-05T11:00:08.000Z",
+    "postedDate": "2026-10-14T18:47:30.000Z"
+  },
+  {
+    "id": "shortage:299241",
+    "reportId": 299241,
+    "type": "shortage",
+    "brandName": "SUCCINYLCHOLINE CHLORIDE INJECTION USP",
+    "status": "active_confirmed",
+    "din": "02422336",
+    "strength": "20MG",
+    "expectedBackInStockDate": "2027-03-31T04:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-05T00:56:45.000Z",
+    "updateDate": "2026-12-05T00:56:45.000Z",
+    "postedDate": "2026-11-26T03:22:59.000Z"
+  },
+  {
+    "id": "shortage:247669",
+    "reportId": 247669,
+    "type": "shortage",
+    "brandName": "FUROSEMIDE INJECTION USP",
+    "status": "active_confirmed",
+    "din": "02384094",
+    "strength": "20MG",
+    "expectedBackInStockDate": "2027-01-15T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-05T00:56:14.000Z",
+    "updateDate": "2026-12-05T00:56:14.000Z",
+    "postedDate": "2025-01-14T21:50:27.000Z"
+  },
+  {
+    "id": "shortage:299439",
+    "reportId": 299439,
+    "type": "shortage",
+    "brandName": "COVERSYL",
+    "status": "active_confirmed",
+    "din": "02246624",
+    "strength": "8MG",
+    "expectedBackInStockDate": "2026-12-07T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-04T22:49:40.000Z",
+    "updateDate": "2026-12-04T22:49:40.000Z",
+    "postedDate": "2026-11-27T23:26:26.000Z"
+  },
+  {
+    "id": "shortage:298856",
+    "reportId": 298856,
+    "type": "shortage",
+    "brandName": "COVERSYL",
+    "status": "active_confirmed",
+    "din": "02123282",
+    "strength": "4MG",
+    "expectedBackInStockDate": "2026-12-07T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-04T22:49:22.000Z",
+    "updateDate": "2026-12-04T22:49:22.000Z",
+    "postedDate": "2026-11-19T01:55:22.000Z"
+  },
+  {
     "id": "shortage:282428",
     "reportId": 282428,
     "type": "shortage",
@@ -1960,20 +2030,6 @@
     "postedDate": "2026-10-23T23:26:00.000Z"
   },
   {
-    "id": "shortage:299439",
-    "reportId": 299439,
-    "type": "shortage",
-    "brandName": "COVERSYL",
-    "status": "active_confirmed",
-    "din": "02246624",
-    "strength": "8MG",
-    "expectedBackInStockDate": "2026-12-03T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-27T23:27:29.000Z",
-    "updateDate": "2026-11-27T23:27:29.000Z",
-    "postedDate": "2026-11-27T23:26:26.000Z"
-  },
-  {
     "id": "shortage:299434",
     "reportId": 299434,
     "type": "shortage",
@@ -2436,34 +2492,6 @@
     "postedDate": "2026-10-13T17:13:34.000Z"
   },
   {
-    "id": "shortage:299241",
-    "reportId": 299241,
-    "type": "shortage",
-    "brandName": "SUCCINYLCHOLINE CHLORIDE INJECTION USP",
-    "status": "active_confirmed",
-    "din": "02422336",
-    "strength": "20MG",
-    "expectedBackInStockDate": "2027-03-31T04:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-26T11:00:08.000Z",
-    "updateDate": "2026-11-26T11:00:08.000Z",
-    "postedDate": "2026-11-26T03:22:59.000Z"
-  },
-  {
-    "id": "shortage:247669",
-    "reportId": 247669,
-    "type": "shortage",
-    "brandName": "FUROSEMIDE INJECTION USP",
-    "status": "active_confirmed",
-    "din": "02384094",
-    "strength": "20MG",
-    "expectedBackInStockDate": "2027-01-15T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-26T03:21:29.000Z",
-    "updateDate": "2026-11-26T03:21:29.000Z",
-    "postedDate": "2025-01-14T21:50:27.000Z"
-  },
-  {
     "id": "shortage:283116",
     "reportId": 283116,
     "type": "shortage",
@@ -2884,20 +2912,6 @@
     "postedDate": "2025-08-11T19:53:09.000Z"
   },
   {
-    "id": "shortage:299077",
-    "reportId": 299077,
-    "type": "shortage",
-    "brandName": "JAMP-VITAMIN D",
-    "status": "active_confirmed",
-    "din": "02449110",
-    "strength": "50000UNIT",
-    "expectedBackInStockDate": "2027-04-30T04:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-24T04:20:03.000Z",
-    "updateDate": "2026-11-24T04:20:03.000Z",
-    "postedDate": "2026-11-24T04:19:25.000Z"
-  },
-  {
     "id": "shortage:299074",
     "reportId": 299074,
     "type": "shortage",
@@ -3036,20 +3050,6 @@
     "updatedDate": "2026-11-24T03:33:52.000Z",
     "updateDate": "2026-11-24T03:33:52.000Z",
     "postedDate": "2026-11-24T03:31:06.000Z"
-  },
-  {
-    "id": "shortage:299037",
-    "reportId": 299037,
-    "type": "shortage",
-    "brandName": "DORZOLAMIDE-TIMOLOL",
-    "status": "active_confirmed",
-    "din": "02522020",
-    "strength": "5MG\n20MG",
-    "expectedBackInStockDate": "2026-12-18T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-24T03:29:23.000Z",
-    "updateDate": "2026-11-24T03:29:23.000Z",
-    "postedDate": "2026-11-24T03:28:51.000Z"
   },
   {
     "id": "shortage:294243",
@@ -3484,20 +3484,6 @@
     "updatedDate": "2026-11-19T19:03:19.000Z",
     "updateDate": "2026-11-19T19:03:19.000Z",
     "postedDate": "2026-07-22T21:34:22.000Z"
-  },
-  {
-    "id": "shortage:298856",
-    "reportId": 298856,
-    "type": "shortage",
-    "brandName": "COVERSYL",
-    "status": "active_confirmed",
-    "din": "02123282",
-    "strength": "4MG",
-    "expectedBackInStockDate": "2026-12-02T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-19T02:04:22.000Z",
-    "updateDate": "2026-11-19T02:04:22.000Z",
-    "postedDate": "2026-11-19T01:55:22.000Z"
   },
   {
     "id": "shortage:295101",
@@ -5306,20 +5292,6 @@
     "postedDate": "2026-11-03T21:45:11.000Z"
   },
   {
-    "id": "shortage:297503",
-    "reportId": 297503,
-    "type": "shortage",
-    "brandName": "JAMP KETOROLAC",
-    "status": "active_confirmed",
-    "din": "02510855",
-    "strength": "10MG",
-    "expectedBackInStockDate": "2026-11-27T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-03T03:38:33.000Z",
-    "updateDate": "2026-11-03T03:38:33.000Z",
-    "postedDate": "2026-11-03T03:37:12.000Z"
-  },
-  {
     "id": "shortage:283705",
     "reportId": 283705,
     "type": "shortage",
@@ -5654,20 +5626,6 @@
     "updatedDate": "2026-10-31T00:36:53.000Z",
     "updateDate": "2026-10-31T00:36:53.000Z",
     "postedDate": "2026-10-31T00:35:44.000Z"
-  },
-  {
-    "id": "shortage:294005",
-    "reportId": 294005,
-    "type": "shortage",
-    "brandName": "JAMP-SIMVASTATIN",
-    "status": "active_confirmed",
-    "din": "02375621",
-    "strength": "40MG",
-    "expectedBackInStockDate": "2026-11-27T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-10-30T20:47:09.000Z",
-    "updateDate": "2026-10-30T20:47:09.000Z",
-    "postedDate": "2026-09-22T17:03:42.000Z"
   },
   {
     "id": "shortage:294026",
