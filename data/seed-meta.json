@@ -1,9 +1,14 @@
 {
-  "refreshedAt": "2026-12-05T16:44:32.076Z",
+  "refreshedAt": "2026-12-06T16:45:10.909Z",
   "count": 621,
   "addedDrugsCount": 0,
   "addedDrugs": [],
   "addedHistory": [
+    {
+      "refreshedAt": "2026-12-06T16:45:10.909Z",
+      "addedDrugsCount": 0,
+      "addedDrugs": []
+    },
     {
       "refreshedAt": "2026-12-05T16:44:32.076Z",
       "addedDrugsCount": 0,
@@ -556,19 +561,6 @@
       "refreshedAt": "2026-11-22T15:50:33.447Z",
       "addedDrugsCount": 0,
       "addedDrugs": []
-    },
-    {
-      "refreshedAt": "2026-11-21T15:51:18.604Z",
-      "addedDrugsCount": 1,
-      "addedDrugs": [
-        {
-          "drug": "TEMODAL",
-          "doses": [
-            "140MG"
-          ],
-          "expectedBackInStockDate": "2026-12-04T05:00:00.000Z"
-        }
-      ]
     }
   ]
 }
