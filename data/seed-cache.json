@@ -1,5 +1,117 @@
 [
   {
+    "id": "shortage:300219",
+    "reportId": 300219,
+    "type": "shortage",
+    "brandName": "AVALIDE",
+    "status": "active_confirmed",
+    "din": "02241818",
+    "strength": "12.5MG\n150MG",
+    "expectedBackInStockDate": "2027-05-31T04:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-08T23:40:17.000Z",
+    "updateDate": "2026-12-08T23:40:17.000Z",
+    "postedDate": "2026-12-08T23:36:17.000Z"
+  },
+  {
+    "id": "shortage:300214",
+    "reportId": 300214,
+    "type": "shortage",
+    "brandName": "IRBESARTAN",
+    "status": "active_confirmed",
+    "din": "02372371",
+    "strength": "150MG",
+    "expectedBackInStockDate": "2027-01-29T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-08T23:21:43.000Z",
+    "updateDate": "2026-12-08T23:21:43.000Z",
+    "postedDate": "2026-12-08T23:21:30.000Z"
+  },
+  {
+    "id": "shortage:298907",
+    "reportId": 298907,
+    "type": "shortage",
+    "brandName": "DEXTROSE INJECTION",
+    "status": "active_confirmed",
+    "din": "02517132",
+    "strength": "50%",
+    "expectedBackInStockDate": "2027-01-31T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-08T20:16:29.000Z",
+    "updateDate": "2026-12-08T20:16:29.000Z",
+    "postedDate": "2026-11-20T21:30:02.000Z"
+  },
+  {
+    "id": "shortage:298617",
+    "reportId": 298617,
+    "type": "shortage",
+    "brandName": "SANDOZ ENTACAPONE",
+    "status": "active_confirmed",
+    "din": "02380005",
+    "strength": "200MG",
+    "expectedBackInStockDate": "2026-12-11T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-08T19:21:46.000Z",
+    "updateDate": "2026-12-08T19:21:46.000Z",
+    "postedDate": "2026-11-17T18:52:54.000Z"
+  },
+  {
+    "id": "shortage:300204",
+    "reportId": 300204,
+    "type": "shortage",
+    "brandName": "VITAMIN B12",
+    "status": "active_confirmed",
+    "din": "00521515",
+    "strength": "1000MCG",
+    "expectedBackInStockDate": "2027-02-12T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-08T19:21:06.000Z",
+    "updateDate": "2026-12-08T19:21:06.000Z",
+    "postedDate": "2026-12-08T19:20:52.000Z"
+  },
+  {
+    "id": "shortage:300201",
+    "reportId": 300201,
+    "type": "shortage",
+    "brandName": "SANDOZ RABEPRAZOLE",
+    "status": "active_confirmed",
+    "din": "02314177",
+    "strength": "10MG",
+    "expectedBackInStockDate": "2027-01-29T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-08T19:18:34.000Z",
+    "updateDate": "2026-12-08T19:18:34.000Z",
+    "postedDate": "2026-12-08T19:18:13.000Z"
+  },
+  {
+    "id": "shortage:300198",
+    "reportId": 300198,
+    "type": "shortage",
+    "brandName": "SANDOZ METFORMIN FC",
+    "status": "active_confirmed",
+    "din": "02246821",
+    "strength": "850MG",
+    "expectedBackInStockDate": "2026-12-18T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-08T19:15:34.000Z",
+    "updateDate": "2026-12-08T19:15:34.000Z",
+    "postedDate": "2026-12-08T19:15:16.000Z"
+  },
+  {
+    "id": "shortage:296219",
+    "reportId": 296219,
+    "type": "shortage",
+    "brandName": "TEMODAL",
+    "status": "active_confirmed",
+    "din": "02241095",
+    "strength": "100MG",
+    "expectedBackInStockDate": "2026-12-16T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-08T18:58:11.000Z",
+    "updateDate": "2026-12-08T18:58:11.000Z",
+    "postedDate": "2026-10-22T18:33:18.000Z"
+  },
+  {
     "id": "shortage:294525",
     "reportId": 294525,
     "type": "shortage",
@@ -1946,20 +2058,6 @@
     "postedDate": "2026-10-26T16:43:41.000Z"
   },
   {
-    "id": "shortage:298617",
-    "reportId": 298617,
-    "type": "shortage",
-    "brandName": "SANDOZ ENTACAPONE",
-    "status": "active_confirmed",
-    "din": "02380005",
-    "strength": "200MG",
-    "expectedBackInStockDate": "2026-12-07T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-30T20:33:44.000Z",
-    "updateDate": "2026-11-30T20:33:44.000Z",
-    "postedDate": "2026-11-17T18:52:54.000Z"
-  },
-  {
     "id": "shortage:286626",
     "reportId": 286626,
     "type": "shortage",
@@ -3610,20 +3708,6 @@
     "updatedDate": "2026-11-21T01:29:29.000Z",
     "updateDate": "2026-11-21T01:29:29.000Z",
     "postedDate": "2026-06-17T14:49:25.000Z"
-  },
-  {
-    "id": "shortage:298907",
-    "reportId": 298907,
-    "type": "shortage",
-    "brandName": "DEXTROSE INJECTION",
-    "status": "active_confirmed",
-    "din": "02517132",
-    "strength": "50%",
-    "expectedBackInStockDate": "2027-01-31T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-20T21:31:34.000Z",
-    "updateDate": "2026-11-20T21:31:34.000Z",
-    "postedDate": "2026-11-20T21:30:02.000Z"
   },
   {
     "id": "shortage:298902",
@@ -5796,20 +5880,6 @@
     "postedDate": "2026-10-26T18:00:02.000Z"
   },
   {
-    "id": "shortage:297361",
-    "reportId": 297361,
-    "type": "shortage",
-    "brandName": "AVALIDE",
-    "status": "active_confirmed",
-    "din": "02241818",
-    "strength": "12.5MG\n150MG",
-    "expectedBackInStockDate": "2026-12-18T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-10-31T00:36:53.000Z",
-    "updateDate": "2026-10-31T00:36:53.000Z",
-    "postedDate": "2026-10-31T00:35:44.000Z"
-  },
-  {
     "id": "shortage:294026",
     "reportId": 294026,
     "type": "shortage",
@@ -6314,20 +6384,6 @@
     "postedDate": "2026-07-28T21:57:08.000Z"
   },
   {
-    "id": "shortage:290037",
-    "reportId": 290037,
-    "type": "shortage",
-    "brandName": "MINT-ENTACAPONE",
-    "status": "active_confirmed",
-    "din": "02535939",
-    "strength": "200MG",
-    "expectedBackInStockDate": "2027-01-31T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-10-27T22:15:50.000Z",
-    "updateDate": "2026-10-27T22:15:50.000Z",
-    "postedDate": "2026-07-28T21:51:43.000Z"
-  },
-  {
     "id": "shortage:290040",
     "reportId": 290040,
     "type": "shortage",
@@ -6340,6 +6396,20 @@
     "updatedDate": "2026-10-27T22:15:50.000Z",
     "updateDate": "2026-10-27T22:15:50.000Z",
     "postedDate": "2026-07-28T21:53:29.000Z"
+  },
+  {
+    "id": "shortage:290037",
+    "reportId": 290037,
+    "type": "shortage",
+    "brandName": "MINT-ENTACAPONE",
+    "status": "active_confirmed",
+    "din": "02535939",
+    "strength": "200MG",
+    "expectedBackInStockDate": "2027-01-31T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-10-27T22:15:50.000Z",
+    "updateDate": "2026-10-27T22:15:50.000Z",
+    "postedDate": "2026-07-28T21:51:43.000Z"
   },
   {
     "id": "shortage:289967",
