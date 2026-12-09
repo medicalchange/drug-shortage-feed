@@ -1,31 +1,44 @@
 {
-  "refreshedAt": "2026-12-08T19:57:33.514Z",
+  "refreshedAt": "2026-12-09T22:59:36.876Z",
   "count": 629,
-  "addedDrugsCount": 3,
+  "addedDrugsCount": 2,
   "addedDrugs": [
     {
-      "drug": "IRBESARTAN",
+      "drug": "CHOLETEC",
       "doses": [
-        "150MG"
+        "45MG"
       ],
-      "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-02-22T05:00:00.000Z"
     },
     {
-      "drug": "TEMODAL",
+      "drug": "VIMPAT",
       "doses": [
-        "100MG"
+        "10MG"
       ],
-      "expectedBackInStockDate": "2026-12-16T05:00:00.000Z"
-    },
-    {
-      "drug": "VITAMIN B12",
-      "doses": [
-        "1000MCG"
-      ],
-      "expectedBackInStockDate": "2027-02-12T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
     }
   ],
   "addedHistory": [
+    {
+      "refreshedAt": "2026-12-09T22:59:36.876Z",
+      "addedDrugsCount": 2,
+      "addedDrugs": [
+        {
+          "drug": "CHOLETEC",
+          "doses": [
+            "45MG"
+          ],
+          "expectedBackInStockDate": "2027-02-22T05:00:00.000Z"
+        },
+        {
+          "drug": "VIMPAT",
+          "doses": [
+            "10MG"
+          ],
+          "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
+        }
+      ]
+    },
     {
       "refreshedAt": "2026-12-08T19:57:33.514Z",
       "addedDrugsCount": 3,
@@ -513,98 +526,6 @@
             "74.55MG"
           ],
           "expectedBackInStockDate": "2026-12-04T05:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "refreshedAt": "2026-11-24T19:16:04.299Z",
-      "addedDrugsCount": 12,
-      "addedDrugs": [
-        {
-          "drug": "DIPHENHYDRAMINE HYDROCHLORIDE INJECTION, USP",
-          "doses": [
-            "50MG"
-          ],
-          "expectedBackInStockDate": "2027-01-15T05:00:00.000Z"
-        },
-        {
-          "drug": "DORZOLAMIDE-TIMOLOL",
-          "doses": [
-            "20MG",
-            "5MG"
-          ],
-          "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
-        },
-        {
-          "drug": "FULVESTRANT INJECTABLE",
-          "doses": [
-            "250MG"
-          ],
-          "expectedBackInStockDate": "2026-12-11T05:00:00.000Z"
-        },
-        {
-          "drug": "KETOTIFEN OPHTHALMIC",
-          "doses": [
-            "0.25MG"
-          ],
-          "expectedBackInStockDate": "2027-02-26T05:00:00.000Z"
-        },
-        {
-          "drug": "OLANZAPINE FC",
-          "doses": [
-            "7.5MG"
-          ],
-          "expectedBackInStockDate": "2027-02-05T05:00:00.000Z"
-        },
-        {
-          "drug": "OXCARBAZEPINE",
-          "doses": [
-            "150MG"
-          ],
-          "expectedBackInStockDate": "2026-12-04T05:00:00.000Z"
-        },
-        {
-          "drug": "PANTOPRAZOLE SODIUM",
-          "doses": [
-            "40MG"
-          ],
-          "expectedBackInStockDate": "2026-12-11T05:00:00.000Z"
-        },
-        {
-          "drug": "PROTAMINE SULFATE INJECTION, USP",
-          "doses": [
-            "10MG"
-          ],
-          "expectedBackInStockDate": "2027-01-15T05:00:00.000Z"
-        },
-        {
-          "drug": "RIVASTIGMINE CAPSULES",
-          "doses": [
-            "6MG"
-          ],
-          "expectedBackInStockDate": "2027-01-15T05:00:00.000Z"
-        },
-        {
-          "drug": "SOLIFENACIN SUCCINATE",
-          "doses": [
-            "5MG"
-          ],
-          "expectedBackInStockDate": "2026-12-28T05:00:00.000Z"
-        },
-        {
-          "drug": "SULFASALAZINE",
-          "doses": [
-            "500MG"
-          ],
-          "expectedBackInStockDate": "2027-02-05T05:00:00.000Z"
-        },
-        {
-          "drug": "XALACOM",
-          "doses": [
-            "50MCG",
-            "5MG"
-          ],
-          "expectedBackInStockDate": "2026-12-29T05:00:00.000Z"
         }
       ]
     }
