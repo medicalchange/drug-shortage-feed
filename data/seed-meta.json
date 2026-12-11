@@ -1,24 +1,114 @@
 {
-  "refreshedAt": "2026-12-09T22:59:36.876Z",
-  "count": 629,
-  "addedDrugsCount": 2,
+  "refreshedAt": "2026-12-11T00:57:32.166Z",
+  "count": 633,
+  "addedDrugsCount": 7,
   "addedDrugs": [
     {
-      "drug": "CHOLETEC",
+      "drug": "CABAZITAXEL FOR INJECTION",
       "doses": [
-        "45MG"
+        "60MG"
       ],
-      "expectedBackInStockDate": "2027-02-22T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-30T05:00:00.000Z"
     },
     {
-      "drug": "VIMPAT",
+      "drug": "DEXMEDETOMIDINE HYDROCHLORIDE FOR INJECTION, USP",
+      "doses": [
+        "100MCG"
+      ],
+      "expectedBackInStockDate": "2027-01-31T05:00:00.000Z"
+    },
+    {
+      "drug": "DIASTAT",
       "doses": [
         "10MG"
       ],
-      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
+    },
+    {
+      "drug": "ELREXFIO",
+      "doses": [
+        "44MG"
+      ],
+      "expectedBackInStockDate": "2027-02-12T05:00:00.000Z"
+    },
+    {
+      "drug": "HYOSCINE BUTYLBROMIDE INJECTION BP",
+      "doses": [
+        "20MG"
+      ],
+      "expectedBackInStockDate": "2027-05-31T04:00:00.000Z"
+    },
+    {
+      "drug": "NRA-CITALOPRAM",
+      "doses": [
+        "40MG"
+      ],
+      "expectedBackInStockDate": "2027-01-30T05:00:00.000Z"
+    },
+    {
+      "drug": "QUINSAIR",
+      "doses": [
+        "240MG"
+      ],
+      "expectedBackInStockDate": "2027-01-04T05:00:00.000Z"
     }
   ],
   "addedHistory": [
+    {
+      "refreshedAt": "2026-12-11T00:57:32.166Z",
+      "addedDrugsCount": 7,
+      "addedDrugs": [
+        {
+          "drug": "CABAZITAXEL FOR INJECTION",
+          "doses": [
+            "60MG"
+          ],
+          "expectedBackInStockDate": "2026-12-30T05:00:00.000Z"
+        },
+        {
+          "drug": "DEXMEDETOMIDINE HYDROCHLORIDE FOR INJECTION, USP",
+          "doses": [
+            "100MCG"
+          ],
+          "expectedBackInStockDate": "2027-01-31T05:00:00.000Z"
+        },
+        {
+          "drug": "DIASTAT",
+          "doses": [
+            "10MG"
+          ],
+          "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
+        },
+        {
+          "drug": "ELREXFIO",
+          "doses": [
+            "44MG"
+          ],
+          "expectedBackInStockDate": "2027-02-12T05:00:00.000Z"
+        },
+        {
+          "drug": "HYOSCINE BUTYLBROMIDE INJECTION BP",
+          "doses": [
+            "20MG"
+          ],
+          "expectedBackInStockDate": "2027-05-31T04:00:00.000Z"
+        },
+        {
+          "drug": "NRA-CITALOPRAM",
+          "doses": [
+            "40MG"
+          ],
+          "expectedBackInStockDate": "2027-01-30T05:00:00.000Z"
+        },
+        {
+          "drug": "QUINSAIR",
+          "doses": [
+            "240MG"
+          ],
+          "expectedBackInStockDate": "2027-01-04T05:00:00.000Z"
+        }
+      ]
+    },
     {
       "refreshedAt": "2026-12-09T22:59:36.876Z",
       "addedDrugsCount": 2,
@@ -472,60 +562,6 @@
             "550MG"
           ],
           "expectedBackInStockDate": "2026-12-09T05:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "refreshedAt": "2026-11-25T18:20:14.941Z",
-      "addedDrugsCount": 6,
-      "addedDrugs": [
-        {
-          "drug": "AXID",
-          "doses": [
-            "150MG"
-          ],
-          "expectedBackInStockDate": "2026-12-08T05:00:00.000Z"
-        },
-        {
-          "drug": "CLOBETASOL SCALP APPLICATION",
-          "doses": [
-            "0.05%"
-          ],
-          "expectedBackInStockDate": "2027-03-09T05:00:00.000Z"
-        },
-        {
-          "drug": "CREON MINIMICROSPHERES 25",
-          "doses": [
-            "1600UNIT",
-            "25000UNIT",
-            "25500UNIT"
-          ],
-          "expectedBackInStockDate": "2026-12-22T05:00:00.000Z"
-        },
-        {
-          "drug": "PYRAZINAMIDE",
-          "doses": [
-            "500MG"
-          ],
-          "expectedBackInStockDate": "2026-12-02T05:00:00.000Z"
-        },
-        {
-          "drug": "STERILE WATER FOR INJECTION USP",
-          "doses": [
-            "100%"
-          ],
-          "expectedBackInStockDate": "2026-12-11T05:00:00.000Z"
-        },
-        {
-          "drug": "TPN ELECTROLYTES",
-          "doses": [
-            "121MG",
-            "16.05MG",
-            "16.55MG",
-            "25.4MG",
-            "74.55MG"
-          ],
-          "expectedBackInStockDate": "2026-12-04T05:00:00.000Z"
         }
       ]
     }

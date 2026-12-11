@@ -1,5 +1,243 @@
 [
   {
+    "id": "shortage:296934",
+    "reportId": 296934,
+    "type": "shortage",
+    "brandName": "CABAZITAXEL FOR INJECTION",
+    "status": "active_confirmed",
+    "din": "02553791",
+    "strength": "60MG",
+    "expectedBackInStockDate": "2026-12-30T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-11T03:21:24.000Z",
+    "updateDate": "2026-12-11T03:21:24.000Z",
+    "postedDate": "2026-10-27T23:45:12.000Z"
+  },
+  {
+    "id": "shortage:300446",
+    "reportId": 300446,
+    "type": "shortage",
+    "brandName": "DIASTAT",
+    "status": "active_confirmed",
+    "din": "02519070",
+    "strength": "10MG",
+    "expectedBackInStockDate": "2026-12-18T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-11T01:31:31.000Z",
+    "updateDate": "2026-12-11T01:31:31.000Z",
+    "postedDate": "2026-12-11T01:30:50.000Z"
+  },
+  {
+    "id": "shortage:292976",
+    "reportId": 292976,
+    "type": "shortage",
+    "brandName": "NITROJECT",
+    "status": "active_confirmed",
+    "din": "00778869",
+    "strength": "50MG",
+    "expectedBackInStockDate": "2027-01-15T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-11T00:52:32.000Z",
+    "updateDate": "2026-12-11T00:52:32.000Z",
+    "postedDate": "2026-09-09T18:01:47.000Z"
+  },
+  {
+    "id": "shortage:300411",
+    "reportId": 300411,
+    "type": "shortage",
+    "brandName": "DEXMEDETOMIDINE HYDROCHLORIDE FOR INJECTION, USP",
+    "status": "active_confirmed",
+    "din": "02467976",
+    "strength": "100MCG",
+    "expectedBackInStockDate": "2027-01-31T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-11T00:51:04.000Z",
+    "updateDate": "2026-12-11T00:51:04.000Z",
+    "postedDate": "2026-12-11T00:17:26.000Z"
+  },
+  {
+    "id": "shortage:299215",
+    "reportId": 299215,
+    "type": "shortage",
+    "brandName": "STERILE WATER FOR INJECTION USP",
+    "status": "active_confirmed",
+    "din": "00402257",
+    "strength": "100%",
+    "expectedBackInStockDate": "2026-12-18T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-11T00:48:56.000Z",
+    "updateDate": "2026-12-11T00:48:56.000Z",
+    "postedDate": "2026-11-25T20:13:20.000Z"
+  },
+  {
+    "id": "shortage:284619",
+    "reportId": 284619,
+    "type": "shortage",
+    "brandName": "SCOPOLAMINE HYDROBROMIDE INJECTION",
+    "status": "active_confirmed",
+    "din": "02242810",
+    "strength": "0.4MG",
+    "expectedBackInStockDate": "2027-01-11T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-11T00:48:26.000Z",
+    "updateDate": "2026-12-11T00:48:26.000Z",
+    "postedDate": "2026-05-06T19:29:48.000Z"
+  },
+  {
+    "id": "shortage:289713",
+    "reportId": 289713,
+    "type": "shortage",
+    "brandName": "POTASSIUM CHLORIDE FOR INJECTION CONCENTRATE",
+    "status": "active_confirmed",
+    "din": "02480034",
+    "strength": "200mEq",
+    "expectedBackInStockDate": "2026-12-31T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-11T00:47:14.000Z",
+    "updateDate": "2026-12-11T00:47:14.000Z",
+    "postedDate": "2026-07-22T23:26:32.000Z"
+  },
+  {
+    "id": "shortage:299895",
+    "reportId": 299895,
+    "type": "shortage",
+    "brandName": "HYOSCINE BUTYLBROMIDE INJECTION BP",
+    "status": "active_confirmed",
+    "din": "02508419",
+    "strength": "20MG",
+    "expectedBackInStockDate": "2027-05-31T04:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-11T00:45:35.000Z",
+    "updateDate": "2026-12-11T00:45:35.000Z",
+    "postedDate": "2026-12-04T01:35:18.000Z"
+  },
+  {
+    "id": "shortage:298161",
+    "reportId": 298161,
+    "type": "shortage",
+    "brandName": "GLYCOPYRROLATE INJECTION",
+    "status": "active_confirmed",
+    "din": "02382857",
+    "strength": "0.2MG",
+    "expectedBackInStockDate": "2027-03-31T04:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-11T00:38:39.000Z",
+    "updateDate": "2026-12-11T00:38:39.000Z",
+    "postedDate": "2026-11-11T19:51:41.000Z"
+  },
+  {
+    "id": "shortage:299857",
+    "reportId": 299857,
+    "type": "shortage",
+    "brandName": "STRAMUCIN",
+    "status": "active_confirmed",
+    "din": "02483459",
+    "strength": "2%",
+    "expectedBackInStockDate": "2027-01-07T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-11T00:24:52.000Z",
+    "updateDate": "2026-12-11T00:24:52.000Z",
+    "postedDate": "2026-12-03T21:45:23.000Z"
+  },
+  {
+    "id": "shortage:299571",
+    "reportId": 299571,
+    "type": "shortage",
+    "brandName": "QUINSAIR",
+    "status": "active_confirmed",
+    "din": "02442302",
+    "strength": "240MG",
+    "expectedBackInStockDate": "2027-01-04T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-10T21:36:53.000Z",
+    "updateDate": "2026-12-10T21:36:53.000Z",
+    "postedDate": "2026-11-30T21:42:01.000Z"
+  },
+  {
+    "id": "shortage:299241",
+    "reportId": 299241,
+    "type": "shortage",
+    "brandName": "SUCCINYLCHOLINE CHLORIDE INJECTION USP",
+    "status": "active_confirmed",
+    "din": "02422336",
+    "strength": "20MG",
+    "expectedBackInStockDate": "2027-05-31T04:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-10T19:07:03.000Z",
+    "updateDate": "2026-12-10T19:07:03.000Z",
+    "postedDate": "2026-11-26T03:22:59.000Z"
+  },
+  {
+    "id": "shortage:298584",
+    "reportId": 298584,
+    "type": "shortage",
+    "brandName": "FINASTERIDE",
+    "status": "active_confirmed",
+    "din": "02445077",
+    "strength": "5MG",
+    "expectedBackInStockDate": "2027-01-08T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-10T17:52:09.000Z",
+    "updateDate": "2026-12-10T17:52:09.000Z",
+    "postedDate": "2026-11-16T23:56:39.000Z"
+  },
+  {
+    "id": "shortage:271125",
+    "reportId": 271125,
+    "type": "shortage",
+    "brandName": "NRA-CITALOPRAM",
+    "status": "active_confirmed",
+    "din": "02477653",
+    "strength": "40MG",
+    "expectedBackInStockDate": "2027-01-30T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-10T11:00:08.000Z",
+    "updateDate": "2026-12-10T11:00:08.000Z",
+    "postedDate": "2025-11-06T21:54:14.000Z"
+  },
+  {
+    "id": "shortage:299301",
+    "reportId": 299301,
+    "type": "shortage",
+    "brandName": "FLOVENT HFA",
+    "status": "active_confirmed",
+    "din": "02244292",
+    "strength": "125MCG",
+    "expectedBackInStockDate": "2026-12-23T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-10T07:37:26.000Z",
+    "updateDate": "2026-12-10T07:37:26.000Z",
+    "postedDate": "2026-11-27T02:47:10.000Z"
+  },
+  {
+    "id": "shortage:278501",
+    "reportId": 278501,
+    "type": "shortage",
+    "brandName": "PAXIL TAB 20MG",
+    "status": "active_confirmed",
+    "din": "01940481",
+    "strength": "20MG",
+    "expectedBackInStockDate": "2027-01-15T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-10T07:33:47.000Z",
+    "updateDate": "2026-12-10T07:33:47.000Z",
+    "postedDate": "2026-02-20T20:43:53.000Z"
+  },
+  {
+    "id": "shortage:300388",
+    "reportId": 300388,
+    "type": "shortage",
+    "brandName": "ELREXFIO",
+    "status": "active_confirmed",
+    "din": "02543559",
+    "strength": "44MG",
+    "expectedBackInStockDate": "2027-02-12T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-10T06:43:53.000Z",
+    "updateDate": "2026-12-10T06:43:53.000Z",
+    "postedDate": "2026-12-10T06:38:16.000Z"
+  },
+  {
     "id": "shortage:299771",
     "reportId": 299771,
     "type": "shortage",
@@ -138,20 +376,6 @@
     "updatedDate": "2026-12-09T20:45:15.000Z",
     "updateDate": "2026-12-09T20:45:15.000Z",
     "postedDate": "2026-11-09T18:20:36.000Z"
-  },
-  {
-    "id": "shortage:298584",
-    "reportId": 298584,
-    "type": "shortage",
-    "brandName": "FINASTERIDE",
-    "status": "active_confirmed",
-    "din": "02445077",
-    "strength": "5MG",
-    "expectedBackInStockDate": "2027-01-08T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-09T19:21:01.000Z",
-    "updateDate": "2026-12-09T19:21:01.000Z",
-    "postedDate": "2026-11-16T23:56:39.000Z"
   },
   {
     "id": "shortage:298578",
@@ -714,20 +938,6 @@
     "postedDate": "2026-06-16T00:40:02.000Z"
   },
   {
-    "id": "shortage:286592",
-    "reportId": 286592,
-    "type": "shortage",
-    "brandName": "COTAZYM ECS 20",
-    "status": "active_confirmed",
-    "din": "00821373",
-    "strength": "25000UNIT\r\n100000UNIT\r\n100000UNIT",
-    "expectedBackInStockDate": "2027-05-31T04:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-07T19:45:54.000Z",
-    "updateDate": "2026-12-07T19:45:54.000Z",
-    "postedDate": "2026-06-06T00:53:40.000Z"
-  },
-  {
     "id": "shortage:286595",
     "reportId": 286595,
     "type": "shortage",
@@ -740,6 +950,20 @@
     "updatedDate": "2026-12-07T19:45:54.000Z",
     "updateDate": "2026-12-07T19:45:54.000Z",
     "postedDate": "2026-06-06T00:56:41.000Z"
+  },
+  {
+    "id": "shortage:286592",
+    "reportId": 286592,
+    "type": "shortage",
+    "brandName": "COTAZYM ECS 20",
+    "status": "active_confirmed",
+    "din": "00821373",
+    "strength": "25000UNIT\r\n100000UNIT\r\n100000UNIT",
+    "expectedBackInStockDate": "2027-05-31T04:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-07T19:45:54.000Z",
+    "updateDate": "2026-12-07T19:45:54.000Z",
+    "postedDate": "2026-06-06T00:53:40.000Z"
   },
   {
     "id": "shortage:294297",
@@ -952,20 +1176,6 @@
     "postedDate": "2026-11-09T18:47:33.000Z"
   },
   {
-    "id": "shortage:299241",
-    "reportId": 299241,
-    "type": "shortage",
-    "brandName": "SUCCINYLCHOLINE CHLORIDE INJECTION USP",
-    "status": "active_confirmed",
-    "din": "02422336",
-    "strength": "20MG",
-    "expectedBackInStockDate": "2027-03-31T04:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-05T00:56:45.000Z",
-    "updateDate": "2026-12-05T00:56:45.000Z",
-    "postedDate": "2026-11-26T03:22:59.000Z"
-  },
-  {
     "id": "shortage:247669",
     "reportId": 247669,
     "type": "shortage",
@@ -978,20 +1188,6 @@
     "updatedDate": "2026-12-05T00:56:14.000Z",
     "updateDate": "2026-12-05T00:56:14.000Z",
     "postedDate": "2025-01-14T21:50:27.000Z"
-  },
-  {
-    "id": "shortage:299439",
-    "reportId": 299439,
-    "type": "shortage",
-    "brandName": "COVERSYL",
-    "status": "active_confirmed",
-    "din": "02246624",
-    "strength": "8MG",
-    "expectedBackInStockDate": "2026-12-07T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-04T22:49:40.000Z",
-    "updateDate": "2026-12-04T22:49:40.000Z",
-    "postedDate": "2026-11-27T23:26:26.000Z"
   },
   {
     "id": "shortage:282428",
@@ -1512,20 +1708,6 @@
     "postedDate": "2026-12-03T21:49:47.000Z"
   },
   {
-    "id": "shortage:299857",
-    "reportId": 299857,
-    "type": "shortage",
-    "brandName": "STRAMUCIN",
-    "status": "active_confirmed",
-    "din": "02483459",
-    "strength": "2%",
-    "expectedBackInStockDate": "2026-12-20T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-03T21:45:45.000Z",
-    "updateDate": "2026-12-03T21:45:45.000Z",
-    "postedDate": "2026-12-03T21:45:23.000Z"
-  },
-  {
     "id": "shortage:299614",
     "reportId": 299614,
     "type": "shortage",
@@ -1552,20 +1734,6 @@
     "updatedDate": "2026-12-03T08:05:54.000Z",
     "updateDate": "2026-12-03T08:05:54.000Z",
     "postedDate": "2026-12-03T08:04:44.000Z"
-  },
-  {
-    "id": "shortage:285738",
-    "reportId": 285738,
-    "type": "shortage",
-    "brandName": "PRIORIX-TETRA",
-    "status": "active_confirmed",
-    "din": "02297884",
-    "strength": "25118.9CCID50\n1000CCID50\n1995.2623PFU\n1000CCID50",
-    "expectedBackInStockDate": "2026-12-11T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-03T07:51:38.000Z",
-    "updateDate": "2026-12-03T07:51:38.000Z",
-    "postedDate": "2026-05-22T18:56:55.000Z"
   },
   {
     "id": "shortage:299825",
@@ -2730,20 +2898,6 @@
     "postedDate": "2026-08-22T01:34:53.000Z"
   },
   {
-    "id": "shortage:299301",
-    "reportId": 299301,
-    "type": "shortage",
-    "brandName": "FLOVENT HFA",
-    "status": "active_confirmed",
-    "din": "02244292",
-    "strength": "125MCG",
-    "expectedBackInStockDate": "2026-12-09T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-27T21:00:47.000Z",
-    "updateDate": "2026-11-27T21:00:47.000Z",
-    "postedDate": "2026-11-27T02:47:10.000Z"
-  },
-  {
     "id": "shortage:290493",
     "reportId": 290493,
     "type": "shortage",
@@ -3122,20 +3276,6 @@
     "postedDate": "2026-10-09T19:37:51.000Z"
   },
   {
-    "id": "shortage:299215",
-    "reportId": 299215,
-    "type": "shortage",
-    "brandName": "STERILE WATER FOR INJECTION USP",
-    "status": "active_confirmed",
-    "din": "00402257",
-    "strength": "100%",
-    "expectedBackInStockDate": "2026-12-11T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-25T20:13:44.000Z",
-    "updateDate": "2026-11-25T20:13:44.000Z",
-    "postedDate": "2026-11-25T20:13:20.000Z"
-  },
-  {
     "id": "shortage:289721",
     "reportId": 289721,
     "type": "shortage",
@@ -3148,20 +3288,6 @@
     "updatedDate": "2026-11-25T20:10:05.000Z",
     "updateDate": "2026-11-25T20:10:05.000Z",
     "postedDate": "2026-07-22T23:36:44.000Z"
-  },
-  {
-    "id": "shortage:289713",
-    "reportId": 289713,
-    "type": "shortage",
-    "brandName": "POTASSIUM CHLORIDE FOR INJECTION CONCENTRATE",
-    "status": "active_confirmed",
-    "din": "02480034",
-    "strength": "200mEq",
-    "expectedBackInStockDate": "2026-12-31T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-25T20:06:12.000Z",
-    "updateDate": "2026-11-25T20:06:12.000Z",
-    "postedDate": "2026-07-22T23:26:32.000Z"
   },
   {
     "id": "shortage:289708",
@@ -3932,20 +4058,6 @@
     "updatedDate": "2026-11-19T22:02:22.000Z",
     "updateDate": "2026-11-19T22:02:22.000Z",
     "postedDate": "2026-11-19T21:58:37.000Z"
-  },
-  {
-    "id": "shortage:298161",
-    "reportId": 298161,
-    "type": "shortage",
-    "brandName": "GLYCOPYRROLATE INJECTION",
-    "status": "active_confirmed",
-    "din": "02382857",
-    "strength": "0.2MG",
-    "expectedBackInStockDate": "2027-01-31T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-19T19:08:07.000Z",
-    "updateDate": "2026-11-19T19:08:07.000Z",
-    "postedDate": "2026-11-11T19:51:41.000Z"
   },
   {
     "id": "shortage:272781",
@@ -4872,20 +4984,6 @@
     "postedDate": "2026-11-12T18:55:50.000Z"
   },
   {
-    "id": "shortage:284619",
-    "reportId": 284619,
-    "type": "shortage",
-    "brandName": "SCOPOLAMINE HYDROBROMIDE INJECTION",
-    "status": "active_confirmed",
-    "din": "02242810",
-    "strength": "0.4MG",
-    "expectedBackInStockDate": "2027-01-31T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-11T20:05:48.000Z",
-    "updateDate": "2026-11-11T20:05:48.000Z",
-    "postedDate": "2026-05-06T19:29:48.000Z"
-  },
-  {
     "id": "shortage:298151",
     "reportId": 298151,
     "type": "shortage",
@@ -5432,20 +5530,6 @@
     "postedDate": "2026-11-05T18:52:00.000Z"
   },
   {
-    "id": "shortage:292976",
-    "reportId": 292976,
-    "type": "shortage",
-    "brandName": "NITROJECT",
-    "status": "active_confirmed",
-    "din": "00778869",
-    "strength": "50MG",
-    "expectedBackInStockDate": "2026-12-31T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-05T18:42:36.000Z",
-    "updateDate": "2026-11-05T18:42:36.000Z",
-    "postedDate": "2026-09-09T18:01:47.000Z"
-  },
-  {
     "id": "shortage:284604",
     "reportId": 284604,
     "type": "shortage",
@@ -5458,20 +5542,6 @@
     "updatedDate": "2026-11-05T18:35:24.000Z",
     "updateDate": "2026-11-05T18:35:24.000Z",
     "postedDate": "2026-05-06T18:52:59.000Z"
-  },
-  {
-    "id": "shortage:288796",
-    "reportId": 288796,
-    "type": "shortage",
-    "brandName": "FAMOTIDINE OMEGA  -(WITH PRESERVATIVE,BENZYL ALCOHOL)",
-    "status": "active_confirmed",
-    "din": "02247745",
-    "strength": "10MG",
-    "expectedBackInStockDate": "2026-12-10T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-05T18:29:25.000Z",
-    "updateDate": "2026-11-05T18:29:25.000Z",
-    "postedDate": "2026-07-08T21:43:59.000Z"
   },
   {
     "id": "shortage:297436",
@@ -5950,20 +6020,6 @@
     "postedDate": "2026-10-05T16:29:37.000Z"
   },
   {
-    "id": "shortage:296417",
-    "reportId": 296417,
-    "type": "shortage",
-    "brandName": "ACCEL-ONDANSETRON ODT",
-    "status": "active_confirmed",
-    "din": "02535319",
-    "strength": "4MG",
-    "expectedBackInStockDate": "2026-11-15T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-01T10:00:02.000Z",
-    "updateDate": "2026-11-01T10:00:02.000Z",
-    "postedDate": "2026-10-26T17:58:16.000Z"
-  },
-  {
     "id": "shortage:296420",
     "reportId": 296420,
     "type": "shortage",
@@ -5976,6 +6032,20 @@
     "updatedDate": "2026-11-01T10:00:02.000Z",
     "updateDate": "2026-11-01T10:00:02.000Z",
     "postedDate": "2026-10-26T18:00:02.000Z"
+  },
+  {
+    "id": "shortage:296417",
+    "reportId": 296417,
+    "type": "shortage",
+    "brandName": "ACCEL-ONDANSETRON ODT",
+    "status": "active_confirmed",
+    "din": "02535319",
+    "strength": "4MG",
+    "expectedBackInStockDate": "2026-11-15T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-11-01T10:00:02.000Z",
+    "updateDate": "2026-11-01T10:00:02.000Z",
+    "postedDate": "2026-10-26T17:58:16.000Z"
   },
   {
     "id": "shortage:294026",
@@ -6412,20 +6482,6 @@
     "postedDate": "2026-04-22T18:36:58.000Z"
   },
   {
-    "id": "shortage:290049",
-    "reportId": 290049,
-    "type": "shortage",
-    "brandName": "MINT-VENLAFAXINE XR",
-    "status": "active_confirmed",
-    "din": "02522993",
-    "strength": "150MG",
-    "expectedBackInStockDate": "2027-01-31T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-10-27T22:15:52.000Z",
-    "updateDate": "2026-10-27T22:15:52.000Z",
-    "postedDate": "2026-07-28T22:00:20.000Z"
-  },
-  {
     "id": "shortage:290046",
     "reportId": 290046,
     "type": "shortage",
@@ -6438,6 +6494,20 @@
     "updatedDate": "2026-10-27T22:15:52.000Z",
     "updateDate": "2026-10-27T22:15:52.000Z",
     "postedDate": "2026-07-28T21:59:05.000Z"
+  },
+  {
+    "id": "shortage:290049",
+    "reportId": 290049,
+    "type": "shortage",
+    "brandName": "MINT-VENLAFAXINE XR",
+    "status": "active_confirmed",
+    "din": "02522993",
+    "strength": "150MG",
+    "expectedBackInStockDate": "2027-01-31T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-10-27T22:15:52.000Z",
+    "updateDate": "2026-10-27T22:15:52.000Z",
+    "postedDate": "2026-07-28T22:00:20.000Z"
   },
   {
     "id": "shortage:290043",
@@ -6454,20 +6524,6 @@
     "postedDate": "2026-07-28T21:57:08.000Z"
   },
   {
-    "id": "shortage:290040",
-    "reportId": 290040,
-    "type": "shortage",
-    "brandName": "MINT-MEMANTINE",
-    "status": "active_confirmed",
-    "din": "02531887",
-    "strength": "10MG",
-    "expectedBackInStockDate": "2027-01-31T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-10-27T22:15:50.000Z",
-    "updateDate": "2026-10-27T22:15:50.000Z",
-    "postedDate": "2026-07-28T21:53:29.000Z"
-  },
-  {
     "id": "shortage:290037",
     "reportId": 290037,
     "type": "shortage",
@@ -6480,6 +6536,20 @@
     "updatedDate": "2026-10-27T22:15:50.000Z",
     "updateDate": "2026-10-27T22:15:50.000Z",
     "postedDate": "2026-07-28T21:51:43.000Z"
+  },
+  {
+    "id": "shortage:290040",
+    "reportId": 290040,
+    "type": "shortage",
+    "brandName": "MINT-MEMANTINE",
+    "status": "active_confirmed",
+    "din": "02531887",
+    "strength": "10MG",
+    "expectedBackInStockDate": "2027-01-31T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-10-27T22:15:50.000Z",
+    "updateDate": "2026-10-27T22:15:50.000Z",
+    "postedDate": "2026-07-28T21:53:29.000Z"
   },
   {
     "id": "shortage:289967",
@@ -8244,20 +8314,6 @@
     "updatedDate": "2026-06-25T00:00:56.000Z",
     "updateDate": "2026-06-25T00:00:56.000Z",
     "postedDate": "2025-10-03T18:02:08.000Z"
-  },
-  {
-    "id": "shortage:278501",
-    "reportId": 278501,
-    "type": "shortage",
-    "brandName": "PAXIL TAB 20MG",
-    "status": "active_confirmed",
-    "din": "01940481",
-    "strength": "20MG",
-    "expectedBackInStockDate": "2026-12-18T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-06-23T15:57:04.000Z",
-    "updateDate": "2026-06-23T15:57:04.000Z",
-    "postedDate": "2026-02-20T20:43:53.000Z"
   },
   {
     "id": "shortage:217366",
