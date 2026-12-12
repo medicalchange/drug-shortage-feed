@@ -1,60 +1,147 @@
 {
-  "count": 398,
-  "refreshedAt": "2026-12-11T00:57:32.166Z",
+  "count": 400,
+  "refreshedAt": "2026-12-12T01:02:17.741Z",
   "source": "github-static-seed",
-  "addedDrugsCount": 7,
+  "addedDrugsCount": 9,
   "addedDrugs": [
     {
-      "drug": "CABAZITAXEL FOR INJECTION",
+      "drug": "ACETAMINOPHEN TABLETS USP 325 MG",
       "doses": [
-        "60MG"
+        "325MG"
       ],
-      "expectedBackInStockDate": "2026-12-30T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-02-26T05:00:00.000Z"
     },
     {
-      "drug": "DEXMEDETOMIDINE HYDROCHLORIDE FOR INJECTION, USP",
+      "drug": "ALENDRONATE/VITAMIN D3",
       "doses": [
-        "100MCG"
+        "2800UNIT",
+        "70MG"
       ],
-      "expectedBackInStockDate": "2027-01-31T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-03-05T05:00:00.000Z"
     },
     {
-      "drug": "DIASTAT",
+      "drug": "AMLODIPINE-ATORVASTATIN",
       "doses": [
         "10MG"
       ],
       "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
     },
     {
-      "drug": "ELREXFIO",
+      "drug": "EUGIA-ROCURONIUM BROMIDE INJECTION",
       "doses": [
-        "44MG"
+        "10MG"
       ],
-      "expectedBackInStockDate": "2027-02-12T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
     },
     {
-      "drug": "HYOSCINE BUTYLBROMIDE INJECTION BP",
+      "drug": "IMITREX",
       "doses": [
-        "20MG"
+        "5MG"
       ],
-      "expectedBackInStockDate": "2027-05-31T04:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-15T05:00:00.000Z"
     },
     {
-      "drug": "NRA-CITALOPRAM",
+      "drug": "MELOXICAM",
+      "doses": [
+        "1.5G"
+      ],
+      "expectedBackInStockDate": "2027-03-19T04:00:00.000Z"
+    },
+    {
+      "drug": "SINGULAIR",
+      "doses": [
+        "10MG"
+      ],
+      "expectedBackInStockDate": "2026-12-23T05:00:00.000Z"
+    },
+    {
+      "drug": "SITAGLIPTIN/METFORMIN XR",
+      "doses": [
+        "1000MG",
+        "100MG"
+      ],
+      "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
+    },
+    {
+      "drug": "TELMISARTAN",
       "doses": [
         "40MG"
       ],
-      "expectedBackInStockDate": "2027-01-30T05:00:00.000Z"
-    },
-    {
-      "drug": "QUINSAIR",
-      "doses": [
-        "240MG"
-      ],
-      "expectedBackInStockDate": "2027-01-04T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
     }
   ],
   "addedHistory": [
+    {
+      "refreshedAt": "2026-12-12T01:02:17.741Z",
+      "addedDrugsCount": 9,
+      "addedDrugs": [
+        {
+          "drug": "ACETAMINOPHEN TABLETS USP 325 MG",
+          "doses": [
+            "325MG"
+          ],
+          "expectedBackInStockDate": "2027-02-26T05:00:00.000Z"
+        },
+        {
+          "drug": "ALENDRONATE/VITAMIN D3",
+          "doses": [
+            "2800UNIT",
+            "70MG"
+          ],
+          "expectedBackInStockDate": "2027-03-05T05:00:00.000Z"
+        },
+        {
+          "drug": "AMLODIPINE-ATORVASTATIN",
+          "doses": [
+            "10MG"
+          ],
+          "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
+        },
+        {
+          "drug": "EUGIA-ROCURONIUM BROMIDE INJECTION",
+          "doses": [
+            "10MG"
+          ],
+          "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
+        },
+        {
+          "drug": "IMITREX",
+          "doses": [
+            "5MG"
+          ],
+          "expectedBackInStockDate": "2027-01-15T05:00:00.000Z"
+        },
+        {
+          "drug": "MELOXICAM",
+          "doses": [
+            "1.5G"
+          ],
+          "expectedBackInStockDate": "2027-03-19T04:00:00.000Z"
+        },
+        {
+          "drug": "SINGULAIR",
+          "doses": [
+            "10MG"
+          ],
+          "expectedBackInStockDate": "2026-12-23T05:00:00.000Z"
+        },
+        {
+          "drug": "SITAGLIPTIN/METFORMIN XR",
+          "doses": [
+            "1000MG",
+            "100MG"
+          ],
+          "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
+        },
+        {
+          "drug": "TELMISARTAN",
+          "doses": [
+            "40MG"
+          ],
+          "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
+        }
+      ]
+    },
     {
       "refreshedAt": "2026-12-11T00:57:32.166Z",
       "addedDrugsCount": 7,
@@ -538,33 +625,6 @@
           "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
         }
       ]
-    },
-    {
-      "refreshedAt": "2026-11-26T18:01:34.843Z",
-      "addedDrugsCount": 3,
-      "addedDrugs": [
-        {
-          "drug": "LEVOFLOXACIN IN 5% DEXTROSE INJECTION",
-          "doses": [
-            "5MG"
-          ],
-          "expectedBackInStockDate": "2027-01-31T05:00:00.000Z"
-        },
-        {
-          "drug": "SUCCINYLCHOLINE CHLORIDE INJECTION USP",
-          "doses": [
-            "20MG"
-          ],
-          "expectedBackInStockDate": "2027-03-31T04:00:00.000Z"
-        },
-        {
-          "drug": "VISIPAQUE 270",
-          "doses": [
-            "550MG"
-          ],
-          "expectedBackInStockDate": "2026-12-09T05:00:00.000Z"
-        }
-      ]
     }
   ],
   "results": [
@@ -613,6 +673,13 @@
       "expectedBackInStockDate": "2027-02-05T05:00:00.000Z"
     },
     {
+      "drug": "ACETAMINOPHEN TABLETS USP 325 MG",
+      "doses": [
+        "325MG"
+      ],
+      "expectedBackInStockDate": "2027-02-26T05:00:00.000Z"
+    },
+    {
       "drug": "ACETAMINOPHEN TABLETS USP 500 MG",
       "doses": [
         "500MG"
@@ -657,6 +724,14 @@
       "expectedBackInStockDate": "2026-06-30T04:00:00.000Z"
     },
     {
+      "drug": "ALENDRONATE/VITAMIN D3",
+      "doses": [
+        "2800UNIT",
+        "70MG"
+      ],
+      "expectedBackInStockDate": "2027-03-05T05:00:00.000Z"
+    },
+    {
       "drug": "ALFACALCIDOL",
       "doses": [
         "0.25MCG"
@@ -692,6 +767,13 @@
         "5MG"
       ],
       "expectedBackInStockDate": "2026-12-14T05:00:00.000Z"
+    },
+    {
+      "drug": "AMLODIPINE-ATORVASTATIN",
+      "doses": [
+        "10MG"
+      ],
+      "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
     },
     {
       "drug": "AMLODIPINE/ATORVASTATIN",
@@ -768,7 +850,7 @@
         "40MG",
         "80MG"
       ],
-      "expectedBackInStockDate": "2027-04-09T04:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
     },
     {
       "drug": "ATOVAQUONE/PROGUANIL",
@@ -789,23 +871,10 @@
     {
       "drug": "AVENTYL",
       "doses": [
-        "10MG"
+        "10MG",
+        "25MG"
       ],
       "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
-    },
-    {
-      "drug": "AXID",
-      "doses": [
-        "150MG"
-      ],
-      "expectedBackInStockDate": "2026-12-08T05:00:00.000Z"
-    },
-    {
-      "drug": "AZITHROMYCIN Z",
-      "doses": [
-        "250MG"
-      ],
-      "expectedBackInStockDate": "2026-12-11T05:00:00.000Z"
     },
     {
       "drug": "BENDAMUSTINE",
@@ -889,7 +958,7 @@
       "doses": [
         "0.15%"
       ],
-      "expectedBackInStockDate": "2027-02-19T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-02-12T05:00:00.000Z"
     },
     {
       "drug": "BRIMONIDINE-TIMOP",
@@ -963,7 +1032,7 @@
         "100MG",
         "300MG"
       ],
-      "expectedBackInStockDate": "2026-12-04T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-14T05:00:00.000Z"
     },
     {
       "drug": "CANDESARTAN",
@@ -1052,7 +1121,7 @@
         "60MG",
         "90MG"
       ],
-      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-12-31T05:00:00.000Z"
     },
     {
       "drug": "CIPRO ORAL SUSPENSION",
@@ -1118,21 +1187,21 @@
       "doses": [
         "0.05%"
       ],
-      "expectedBackInStockDate": "2027-02-26T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-03-26T04:00:00.000Z"
     },
     {
       "drug": "CLOXACILLIN",
       "doses": [
         "500MG"
       ],
-      "expectedBackInStockDate": "2026-12-11T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-03-26T04:00:00.000Z"
     },
     {
       "drug": "COLESEVELAM",
       "doses": [
         "625MG"
       ],
-      "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
     },
     {
       "drug": "COLISTIMETHATE FOR INJECTION USP",
@@ -1147,7 +1216,7 @@
         "0.2%",
         "0.5%"
       ],
-      "expectedBackInStockDate": "2026-12-11T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
     },
     {
       "drug": "CORZYNA",
@@ -1232,7 +1301,7 @@
       "doses": [
         "10MG"
       ],
-      "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
     },
     {
       "drug": "DAPAGLIFLOZIN-METFORMIN",
@@ -1246,9 +1315,10 @@
     {
       "drug": "DARIFENACIN",
       "doses": [
-        "15MG"
+        "15MG",
+        "7.5MG"
       ],
-      "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
     },
     {
       "drug": "DARUNAVIR",
@@ -1386,7 +1456,7 @@
         "120MG",
         "300MG"
       ],
-      "expectedBackInStockDate": "2026-11-06T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-11-10T05:00:00.000Z"
     },
     {
       "drug": "DILTIAZEM HYDROCHLORIDE INJECTION",
@@ -1412,6 +1482,7 @@
     {
       "drug": "DIVALPROEX",
       "doses": [
+        "250MG",
         "500MG"
       ],
       "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
@@ -1482,19 +1553,12 @@
       "expectedBackInStockDate": "2027-04-30T04:00:00.000Z"
     },
     {
-      "drug": "DUTASTERIDE",
-      "doses": [
-        "0.5MG"
-      ],
-      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
-    },
-    {
       "drug": "EDOXABAN",
       "doses": [
         "30MG",
         "60MG"
       ],
-      "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-02-26T05:00:00.000Z"
     },
     {
       "drug": "EFAVIRENZ",
@@ -1580,7 +1644,7 @@
       "doses": [
         "5MG"
       ],
-      "expectedBackInStockDate": "2026-12-14T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-18T05:00:00.000Z"
     },
     {
       "drug": "ESCITALOPRAM",
@@ -1628,6 +1692,13 @@
       "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
     },
     {
+      "drug": "EUGIA-ROCURONIUM BROMIDE INJECTION",
+      "doses": [
+        "10MG"
+      ],
+      "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
+    },
+    {
       "drug": "EVEROLIMUS",
       "doses": [
         "2.5MG"
@@ -1660,7 +1731,7 @@
       "doses": [
         "100MG"
       ],
-      "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-02-05T05:00:00.000Z"
     },
     {
       "drug": "FENTANYL CITRATE INJECTION SDZ",
@@ -1742,13 +1813,6 @@
       "expectedBackInStockDate": "2027-02-05T05:00:00.000Z"
     },
     {
-      "drug": "FULVESTRANT INJECTABLE",
-      "doses": [
-        "250MG"
-      ],
-      "expectedBackInStockDate": "2026-12-11T05:00:00.000Z"
-    },
-    {
       "drug": "FUROSEMIDE INJECTION USP",
       "doses": [
         "20MG"
@@ -1759,7 +1823,8 @@
       "drug": "GABAPENTIN",
       "doses": [
         "100MG",
-        "300MG"
+        "300MG",
+        "600MG"
       ],
       "expectedBackInStockDate": "2026-12-10T05:00:00.000Z"
     },
@@ -1768,7 +1833,7 @@
       "doses": [
         "0.3%"
       ],
-      "expectedBackInStockDate": "2026-12-30T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-02-26T05:00:00.000Z"
     },
     {
       "drug": "GEFITINIB",
@@ -1796,7 +1861,7 @@
       "doses": [
         "60MG"
       ],
-      "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-15T05:00:00.000Z"
     },
     {
       "drug": "GLYCOPYRROLATE INJECTION",
@@ -1825,7 +1890,7 @@
       "doses": [
         "50MG"
       ],
-      "expectedBackInStockDate": "2026-11-30T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-31T05:00:00.000Z"
     },
     {
       "drug": "HYOSCINE BUTYLBROMIDE INJECTION BP",
@@ -1848,6 +1913,13 @@
         "400MG"
       ],
       "expectedBackInStockDate": "2026-03-31T04:00:00.000Z"
+    },
+    {
+      "drug": "IMITREX",
+      "doses": [
+        "5MG"
+      ],
+      "expectedBackInStockDate": "2027-01-15T05:00:00.000Z"
     },
     {
       "drug": "INDAPAMIDE",
@@ -1922,7 +1994,7 @@
       "doses": [
         "0.5%"
       ],
-      "expectedBackInStockDate": "2027-02-12T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-02-19T05:00:00.000Z"
     },
     {
       "drug": "KETOTIFEN OPHTHALMIC",
@@ -2046,7 +2118,7 @@
         "200MG",
         "50MG"
       ],
-      "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
     },
     {
       "drug": "LEVOFLOXACIN IN 5% DEXTROSE INJECTION",
@@ -2171,11 +2243,11 @@
       "expectedBackInStockDate": "2027-02-09T05:00:00.000Z"
     },
     {
-      "drug": "MEDROXY",
+      "drug": "MELOXICAM",
       "doses": [
-        "5MG"
+        "1.5G"
       ],
-      "expectedBackInStockDate": "2026-12-11T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-03-19T04:00:00.000Z"
     },
     {
       "drug": "MEMANTINE",
@@ -2191,13 +2263,6 @@
         "850MG"
       ],
       "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "drug": "METHADONE",
-      "doses": [
-        "5MG"
-      ],
-      "expectedBackInStockDate": "2026-12-11T05:00:00.000Z"
     },
     {
       "drug": "METHOTREXATE INJECTION",
@@ -2242,14 +2307,14 @@
       "doses": [
         "20MG"
       ],
-      "expectedBackInStockDate": "2027-01-18T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-04-30T04:00:00.000Z"
     },
     {
       "drug": "MONOPROST",
       "doses": [
         "50MCG"
       ],
-      "expectedBackInStockDate": "2026-12-15T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
     },
     {
       "drug": "MONTELUKAST",
@@ -2300,14 +2365,14 @@
       "doses": [
         "500MG"
       ],
-      "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
     },
     {
       "drug": "NAPROXEN EC TABLETS",
       "doses": [
         "250MG"
       ],
-      "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
     },
     {
       "drug": "NAPROXEN/ESOMEPRAZOLE MR",
@@ -2494,7 +2559,7 @@
         "4MG",
         "8MG"
       ],
-      "expectedBackInStockDate": "2027-03-31T04:00:00.000Z"
+      "expectedBackInStockDate": "2027-10-22T04:00:00.000Z"
     },
     {
       "drug": "OSELTAMIVIR",
@@ -2522,7 +2587,7 @@
       "doses": [
         "150MG"
       ],
-      "expectedBackInStockDate": "2026-12-04T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-04-27T04:00:00.000Z"
     },
     {
       "drug": "OXYCOCET",
@@ -2560,7 +2625,7 @@
       "doses": [
         "40MG"
       ],
-      "expectedBackInStockDate": "2026-12-11T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
     },
     {
       "drug": "PANTOPRAZOLE T",
@@ -2644,7 +2709,6 @@
     {
       "drug": "POTASSIUM CHLORIDE FOR INJECTION CONCENTRATE",
       "doses": [
-        "200mEq",
         "20mEq"
       ],
       "expectedBackInStockDate": "2026-12-31T05:00:00.000Z"
@@ -2664,11 +2728,12 @@
         "20MG",
         "40MG"
       ],
-      "expectedBackInStockDate": "2026-12-11T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
     },
     {
       "drug": "PRAZO",
       "doses": [
+        "1MG",
         "2MG"
       ],
       "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
@@ -2946,14 +3011,15 @@
       "doses": [
         "6MG"
       ],
-      "expectedBackInStockDate": "2027-01-15T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
     },
     {
       "drug": "RIZATRIPTAN",
       "doses": [
-        "10MG"
+        "10MG",
+        "5MG"
       ],
-      "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
     },
     {
       "drug": "RIZATRIPTAN ODT",
@@ -2980,7 +3046,8 @@
     {
       "drug": "SAXAGLIPTIN",
       "doses": [
-        "2.5MG"
+        "2.5MG",
+        "5MG"
       ],
       "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
     },
@@ -3009,6 +3076,21 @@
       "expectedBackInStockDate": "2026-12-25T05:00:00.000Z"
     },
     {
+      "drug": "SINGULAIR",
+      "doses": [
+        "10MG"
+      ],
+      "expectedBackInStockDate": "2026-12-23T05:00:00.000Z"
+    },
+    {
+      "drug": "SITAGLIPTIN/METFORMIN XR",
+      "doses": [
+        "1000MG",
+        "100MG"
+      ],
+      "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
+    },
+    {
       "drug": "SODIUM POLYSTYRENE SULFONATE",
       "doses": [
         "1G"
@@ -3020,7 +3102,7 @@
       "doses": [
         "5MG"
       ],
-      "expectedBackInStockDate": "2026-12-28T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
     },
     {
       "drug": "SOTALOL - 160 MG",
@@ -3160,12 +3242,11 @@
       "expectedBackInStockDate": "2027-01-31T05:00:00.000Z"
     },
     {
-      "drug": "TELMISARTAN-HCT",
+      "drug": "TELMISARTAN",
       "doses": [
-        "25MG",
-        "80MG"
+        "40MG"
       ],
-      "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
     },
     {
       "drug": "TEMODAL",
@@ -3232,7 +3313,7 @@
       "doses": [
         "0.5%"
       ],
-      "expectedBackInStockDate": "2026-11-27T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-03-26T04:00:00.000Z"
     },
     {
       "drug": "TIMOLOL MALEATE-EX",
@@ -3296,7 +3377,7 @@
       "doses": [
         "50MG"
       ],
-      "expectedBackInStockDate": "2026-12-04T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-28T05:00:00.000Z"
     },
     {
       "drug": "TOUJEO DOUBLESTAR",
@@ -3355,7 +3436,7 @@
       "doses": [
         "0.2MG"
       ],
-      "expectedBackInStockDate": "2026-12-16T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-02-15T05:00:00.000Z"
     },
     {
       "drug": "TROSPIUM",
@@ -3400,7 +3481,7 @@
         "1000MG",
         "500MG"
       ],
-      "expectedBackInStockDate": "2027-02-12T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-02-19T05:00:00.000Z"
     },
     {
       "drug": "VALGANCICLOVIR",
@@ -3414,14 +3495,14 @@
       "doses": [
         "250MG"
       ],
-      "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
     },
     {
       "drug": "VALPROIC ACID ORAL SOLUTION",
       "doses": [
         "250MG"
       ],
-      "expectedBackInStockDate": "2026-12-31T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-31T05:00:00.000Z"
     },
     {
       "drug": "VALSARTAN HCT",
@@ -3471,7 +3552,7 @@
       "doses": [
         "550MG"
       ],
-      "expectedBackInStockDate": "2026-12-09T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-14T05:00:00.000Z"
     },
     {
       "drug": "VISUDYNE",
@@ -3575,7 +3656,7 @@
       "doses": [
         "5MG"
       ],
-      "expectedBackInStockDate": "2027-02-12T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-04-30T04:00:00.000Z"
     }
   ]
 }
