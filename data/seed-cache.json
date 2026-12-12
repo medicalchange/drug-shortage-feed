@@ -1,5 +1,19 @@
 [
   {
+    "id": "shortage:282362",
+    "reportId": 282362,
+    "type": "shortage",
+    "brandName": "ERFA HYDROQUINONE",
+    "status": "active_confirmed",
+    "din": "02491702",
+    "strength": "4%",
+    "expectedBackInStockDate": "2026-12-28T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-12T23:49:46.000Z",
+    "updateDate": "2026-12-12T23:49:46.000Z",
+    "postedDate": "2026-04-08T01:49:25.000Z"
+  },
+  {
     "id": "shortage:288564",
     "reportId": 288564,
     "type": "shortage",
@@ -1904,20 +1918,6 @@
     "postedDate": "2026-06-16T00:40:02.000Z"
   },
   {
-    "id": "shortage:286595",
-    "reportId": 286595,
-    "type": "shortage",
-    "brandName": "COTAZYM ECS 8",
-    "status": "active_confirmed",
-    "din": "00502790",
-    "strength": "10800UNIT\r\n45000UNIT\r\n42000UNIT",
-    "expectedBackInStockDate": "2027-05-31T04:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-07T19:45:54.000Z",
-    "updateDate": "2026-12-07T19:45:54.000Z",
-    "postedDate": "2026-06-06T00:56:41.000Z"
-  },
-  {
     "id": "shortage:286592",
     "reportId": 286592,
     "type": "shortage",
@@ -1930,6 +1930,20 @@
     "updatedDate": "2026-12-07T19:45:54.000Z",
     "updateDate": "2026-12-07T19:45:54.000Z",
     "postedDate": "2026-06-06T00:53:40.000Z"
+  },
+  {
+    "id": "shortage:286595",
+    "reportId": 286595,
+    "type": "shortage",
+    "brandName": "COTAZYM ECS 8",
+    "status": "active_confirmed",
+    "din": "00502790",
+    "strength": "10800UNIT\r\n45000UNIT\r\n42000UNIT",
+    "expectedBackInStockDate": "2027-05-31T04:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-07T19:45:54.000Z",
+    "updateDate": "2026-12-07T19:45:54.000Z",
+    "postedDate": "2026-06-06T00:56:41.000Z"
   },
   {
     "id": "shortage:294297",
@@ -6706,20 +6720,6 @@
     "postedDate": "2026-04-22T18:36:58.000Z"
   },
   {
-    "id": "shortage:290046",
-    "reportId": 290046,
-    "type": "shortage",
-    "brandName": "MINT-VENLAFAXINE XR",
-    "status": "active_confirmed",
-    "din": "02522985",
-    "strength": "75MG",
-    "expectedBackInStockDate": "2027-01-31T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-10-27T22:15:52.000Z",
-    "updateDate": "2026-10-27T22:15:52.000Z",
-    "postedDate": "2026-07-28T21:59:05.000Z"
-  },
-  {
     "id": "shortage:290049",
     "reportId": 290049,
     "type": "shortage",
@@ -6732,6 +6732,20 @@
     "updatedDate": "2026-10-27T22:15:52.000Z",
     "updateDate": "2026-10-27T22:15:52.000Z",
     "postedDate": "2026-07-28T22:00:20.000Z"
+  },
+  {
+    "id": "shortage:290046",
+    "reportId": 290046,
+    "type": "shortage",
+    "brandName": "MINT-VENLAFAXINE XR",
+    "status": "active_confirmed",
+    "din": "02522985",
+    "strength": "75MG",
+    "expectedBackInStockDate": "2027-01-31T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-10-27T22:15:52.000Z",
+    "updateDate": "2026-10-27T22:15:52.000Z",
+    "postedDate": "2026-07-28T21:59:05.000Z"
   },
   {
     "id": "shortage:290043",
@@ -6858,20 +6872,6 @@
     "updatedDate": "2026-10-27T22:15:27.000Z",
     "updateDate": "2026-10-27T22:15:27.000Z",
     "postedDate": "2026-10-20T17:15:46.000Z"
-  },
-  {
-    "id": "shortage:282362",
-    "reportId": 282362,
-    "type": "shortage",
-    "brandName": "ERFA HYDROQUINONE",
-    "status": "active_confirmed",
-    "din": "02491702",
-    "strength": "4%",
-    "expectedBackInStockDate": "2026-10-15T04:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-10-27T22:15:25.000Z",
-    "updateDate": "2026-10-27T22:15:25.000Z",
-    "postedDate": "2026-04-08T01:49:25.000Z"
   },
   {
     "id": "shortage:285020",
