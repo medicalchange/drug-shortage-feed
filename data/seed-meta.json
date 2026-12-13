@@ -1,9 +1,14 @@
 {
-  "refreshedAt": "2026-12-12T23:35:42.790Z",
+  "refreshedAt": "2026-12-13T23:23:51.702Z",
   "count": 643,
   "addedDrugsCount": 0,
   "addedDrugs": [],
   "addedHistory": [
+    {
+      "refreshedAt": "2026-12-13T23:23:51.702Z",
+      "addedDrugsCount": 0,
+      "addedDrugs": []
+    },
     {
       "refreshedAt": "2026-12-12T23:35:42.790Z",
       "addedDrugsCount": 0,
@@ -481,19 +486,6 @@
       "refreshedAt": "2026-11-29T16:39:53.239Z",
       "addedDrugsCount": 0,
       "addedDrugs": []
-    },
-    {
-      "refreshedAt": "2026-11-28T16:32:17.963Z",
-      "addedDrugsCount": 1,
-      "addedDrugs": [
-        {
-          "drug": "KIRSTY",
-          "doses": [
-            "100UNIT"
-          ],
-          "expectedBackInStockDate": "2027-01-14T05:00:00.000Z"
-        }
-      ]
     }
   ]
 }
