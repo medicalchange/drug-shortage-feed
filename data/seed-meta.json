@@ -1,9 +1,134 @@
 {
-  "refreshedAt": "2026-12-13T23:23:51.702Z",
-  "count": 643,
-  "addedDrugsCount": 0,
-  "addedDrugs": [],
+  "refreshedAt": "2026-12-15T04:20:25.056Z",
+  "count": 639,
+  "addedDrugsCount": 8,
+  "addedDrugs": [
+    {
+      "drug": "AMOXICILLIN SODIUM AND POTASSIUM CLAVULANATE FOR INJECTION",
+      "doses": [
+        "2000MG",
+        "200MG"
+      ],
+      "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
+    },
+    {
+      "drug": "DACARBAZINE FOR INJECTION BP",
+      "doses": [
+        "600MG"
+      ],
+      "expectedBackInStockDate": "2028-12-31T05:00:00.000Z"
+    },
+    {
+      "drug": "IPRATROPIUM",
+      "doses": [
+        "250MCG"
+      ],
+      "expectedBackInStockDate": "2027-01-15T05:00:00.000Z"
+    },
+    {
+      "drug": "IRBESARTAN HCT",
+      "doses": [
+        "25MG",
+        "300MG"
+      ],
+      "expectedBackInStockDate": "2027-03-19T04:00:00.000Z"
+    },
+    {
+      "drug": "RISEDRONATE",
+      "doses": [
+        "35MG"
+      ],
+      "expectedBackInStockDate": "2026-12-25T05:00:00.000Z"
+    },
+    {
+      "drug": "SUTENT",
+      "doses": [
+        "12.5MG"
+      ],
+      "expectedBackInStockDate": "2027-03-31T04:00:00.000Z"
+    },
+    {
+      "drug": "TELMISARTAN HCT",
+      "doses": [
+        "25MG",
+        "80MG"
+      ],
+      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
+    },
+    {
+      "drug": "VISTITAN",
+      "doses": [
+        "0.03%"
+      ],
+      "expectedBackInStockDate": "2026-12-25T05:00:00.000Z"
+    }
+  ],
   "addedHistory": [
+    {
+      "refreshedAt": "2026-12-15T04:20:25.056Z",
+      "addedDrugsCount": 8,
+      "addedDrugs": [
+        {
+          "drug": "AMOXICILLIN SODIUM AND POTASSIUM CLAVULANATE FOR INJECTION",
+          "doses": [
+            "2000MG",
+            "200MG"
+          ],
+          "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
+        },
+        {
+          "drug": "DACARBAZINE FOR INJECTION BP",
+          "doses": [
+            "600MG"
+          ],
+          "expectedBackInStockDate": "2028-12-31T05:00:00.000Z"
+        },
+        {
+          "drug": "IPRATROPIUM",
+          "doses": [
+            "250MCG"
+          ],
+          "expectedBackInStockDate": "2027-01-15T05:00:00.000Z"
+        },
+        {
+          "drug": "IRBESARTAN HCT",
+          "doses": [
+            "25MG",
+            "300MG"
+          ],
+          "expectedBackInStockDate": "2027-03-19T04:00:00.000Z"
+        },
+        {
+          "drug": "RISEDRONATE",
+          "doses": [
+            "35MG"
+          ],
+          "expectedBackInStockDate": "2026-12-25T05:00:00.000Z"
+        },
+        {
+          "drug": "SUTENT",
+          "doses": [
+            "12.5MG"
+          ],
+          "expectedBackInStockDate": "2027-03-31T04:00:00.000Z"
+        },
+        {
+          "drug": "TELMISARTAN HCT",
+          "doses": [
+            "25MG",
+            "80MG"
+          ],
+          "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
+        },
+        {
+          "drug": "VISTITAN",
+          "doses": [
+            "0.03%"
+          ],
+          "expectedBackInStockDate": "2026-12-25T05:00:00.000Z"
+        }
+      ]
+    },
     {
       "refreshedAt": "2026-12-13T23:23:51.702Z",
       "addedDrugsCount": 0,
@@ -481,11 +606,6 @@
           "expectedBackInStockDate": "2026-12-04T05:00:00.000Z"
         }
       ]
-    },
-    {
-      "refreshedAt": "2026-11-29T16:39:53.239Z",
-      "addedDrugsCount": 0,
-      "addedDrugs": []
     }
   ]
 }
