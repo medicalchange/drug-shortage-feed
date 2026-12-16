@@ -1,5 +1,159 @@
 [
   {
+    "id": "shortage:300835",
+    "reportId": 300835,
+    "type": "shortage",
+    "brandName": "MINT-INDOMETHACIN",
+    "status": "active_confirmed",
+    "din": "02461811",
+    "strength": "25MG",
+    "expectedBackInStockDate": "2027-01-05T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-16T01:26:05.000Z",
+    "updateDate": "2026-12-16T01:26:05.000Z",
+    "postedDate": "2026-12-16T01:19:39.000Z"
+  },
+  {
+    "id": "shortage:300771",
+    "reportId": 300771,
+    "type": "shortage",
+    "brandName": "PMS-PROGESTERONE",
+    "status": "active_confirmed",
+    "din": "02476576",
+    "strength": "100MG",
+    "expectedBackInStockDate": "2027-01-06T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-15T23:25:59.000Z",
+    "updateDate": "2026-12-15T23:25:59.000Z",
+    "postedDate": "2026-12-14T23:36:08.000Z"
+  },
+  {
+    "id": "shortage:299408",
+    "reportId": 299408,
+    "type": "shortage",
+    "brandName": "PROHANCE",
+    "status": "active_confirmed",
+    "din": "02229056",
+    "strength": "279.3MG",
+    "expectedBackInStockDate": "2027-01-04T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-15T20:20:51.000Z",
+    "updateDate": "2026-12-15T20:20:51.000Z",
+    "postedDate": "2026-11-27T21:21:11.000Z"
+  },
+  {
+    "id": "shortage:300822",
+    "reportId": 300822,
+    "type": "shortage",
+    "brandName": "PROHANCE",
+    "status": "active_confirmed",
+    "din": "02229056",
+    "strength": "279.3MG",
+    "expectedBackInStockDate": "2027-01-27T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-15T20:19:28.000Z",
+    "updateDate": "2026-12-15T20:19:28.000Z",
+    "postedDate": "2026-12-15T20:18:47.000Z"
+  },
+  {
+    "id": "shortage:299403",
+    "reportId": 299403,
+    "type": "shortage",
+    "brandName": "PROHANCE",
+    "status": "active_confirmed",
+    "din": "02229056",
+    "strength": "279.3MG",
+    "expectedBackInStockDate": "2026-12-21T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-15T20:14:08.000Z",
+    "updateDate": "2026-12-15T20:14:08.000Z",
+    "postedDate": "2026-11-27T21:11:57.000Z"
+  },
+  {
+    "id": "shortage:298104",
+    "reportId": 298104,
+    "type": "shortage",
+    "brandName": "ISOVUE 200 INJECTION",
+    "status": "active_confirmed",
+    "din": "02229013",
+    "strength": "41%",
+    "expectedBackInStockDate": "2027-03-10T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-15T20:11:49.000Z",
+    "updateDate": "2026-12-15T20:11:49.000Z",
+    "postedDate": "2026-11-11T02:25:05.000Z"
+  },
+  {
+    "id": "shortage:195627",
+    "reportId": 195627,
+    "type": "shortage",
+    "brandName": "TEVA-PROGESTERONE",
+    "status": "active_confirmed",
+    "din": "02439913",
+    "strength": "100MG",
+    "expectedBackInStockDate": "2028-07-01T04:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-15T19:44:31.000Z",
+    "updateDate": "2026-12-15T19:44:31.000Z",
+    "postedDate": "2023-06-19T23:11:03.000Z"
+  },
+  {
+    "id": "shortage:195153",
+    "reportId": 195153,
+    "type": "shortage",
+    "brandName": "TEVA-PROGESTERONE",
+    "status": "active_confirmed",
+    "din": "02439913",
+    "strength": "100MG",
+    "expectedBackInStockDate": "2028-07-01T04:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-15T19:44:06.000Z",
+    "updateDate": "2026-12-15T19:44:06.000Z",
+    "postedDate": "2023-06-16T21:22:36.000Z"
+  },
+  {
+    "id": "shortage:300810",
+    "reportId": 300810,
+    "type": "shortage",
+    "brandName": "PDP-ISONIAZID",
+    "status": "active_confirmed",
+    "din": "00577804",
+    "strength": "300MG",
+    "expectedBackInStockDate": "2027-04-02T04:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-15T18:49:34.000Z",
+    "updateDate": "2026-12-15T18:49:34.000Z",
+    "postedDate": "2026-12-15T18:49:09.000Z"
+  },
+  {
+    "id": "shortage:299100",
+    "reportId": 299100,
+    "type": "shortage",
+    "brandName": "PDP-PYRAZINAMIDE",
+    "status": "active_confirmed",
+    "din": "00618810",
+    "strength": "500MG",
+    "expectedBackInStockDate": "2026-12-24T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-15T18:46:00.000Z",
+    "updateDate": "2026-12-15T18:46:00.000Z",
+    "postedDate": "2026-11-25T02:01:44.000Z"
+  },
+  {
+    "id": "shortage:300269",
+    "reportId": 300269,
+    "type": "shortage",
+    "brandName": "OCTASA",
+    "status": "active_confirmed",
+    "din": "02529610",
+    "strength": "1600MG",
+    "expectedBackInStockDate": "2027-01-30T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-15T11:00:07.000Z",
+    "updateDate": "2026-12-15T11:00:07.000Z",
+    "postedDate": "2026-12-09T13:53:42.000Z"
+  },
+  {
     "id": "shortage:300795",
     "reportId": 300795,
     "type": "shortage",
@@ -68,20 +222,6 @@
     "updatedDate": "2026-12-14T23:51:00.000Z",
     "updateDate": "2026-12-14T23:51:00.000Z",
     "postedDate": "2026-12-09T23:47:21.000Z"
-  },
-  {
-    "id": "shortage:300771",
-    "reportId": 300771,
-    "type": "shortage",
-    "brandName": "PMS-PROGESTERONE",
-    "status": "active_confirmed",
-    "din": "02476576",
-    "strength": "100MG",
-    "expectedBackInStockDate": "2027-02-15T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-14T23:37:10.000Z",
-    "updateDate": "2026-12-14T23:37:10.000Z",
-    "postedDate": "2026-12-14T23:36:08.000Z"
   },
   {
     "id": "shortage:298199",
@@ -2296,20 +2436,6 @@
     "postedDate": "2026-06-16T00:40:02.000Z"
   },
   {
-    "id": "shortage:286592",
-    "reportId": 286592,
-    "type": "shortage",
-    "brandName": "COTAZYM ECS 20",
-    "status": "active_confirmed",
-    "din": "00821373",
-    "strength": "25000UNIT\r\n100000UNIT\r\n100000UNIT",
-    "expectedBackInStockDate": "2027-05-31T04:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-07T19:45:54.000Z",
-    "updateDate": "2026-12-07T19:45:54.000Z",
-    "postedDate": "2026-06-06T00:53:40.000Z"
-  },
-  {
     "id": "shortage:286595",
     "reportId": 286595,
     "type": "shortage",
@@ -2322,6 +2448,20 @@
     "updatedDate": "2026-12-07T19:45:54.000Z",
     "updateDate": "2026-12-07T19:45:54.000Z",
     "postedDate": "2026-06-06T00:56:41.000Z"
+  },
+  {
+    "id": "shortage:286592",
+    "reportId": 286592,
+    "type": "shortage",
+    "brandName": "COTAZYM ECS 20",
+    "status": "active_confirmed",
+    "din": "00821373",
+    "strength": "25000UNIT\r\n100000UNIT\r\n100000UNIT",
+    "expectedBackInStockDate": "2027-05-31T04:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-07T19:45:54.000Z",
+    "updateDate": "2026-12-07T19:45:54.000Z",
+    "postedDate": "2026-06-06T00:53:40.000Z"
   },
   {
     "id": "shortage:294297",
@@ -2952,48 +3092,6 @@
     "updatedDate": "2026-12-02T11:00:08.000Z",
     "updateDate": "2026-12-02T11:00:08.000Z",
     "postedDate": "2026-10-20T18:41:16.000Z"
-  },
-  {
-    "id": "shortage:298104",
-    "reportId": 298104,
-    "type": "shortage",
-    "brandName": "ISOVUE 200 INJECTION",
-    "status": "active_confirmed",
-    "din": "02229013",
-    "strength": "41%",
-    "expectedBackInStockDate": "2027-03-31T04:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-02T01:08:20.000Z",
-    "updateDate": "2026-12-02T01:08:20.000Z",
-    "postedDate": "2026-11-11T02:25:05.000Z"
-  },
-  {
-    "id": "shortage:299403",
-    "reportId": 299403,
-    "type": "shortage",
-    "brandName": "PROHANCE",
-    "status": "active_confirmed",
-    "din": "02229056",
-    "strength": "279.3MG",
-    "expectedBackInStockDate": "2026-12-18T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-02T01:04:30.000Z",
-    "updateDate": "2026-12-02T01:04:30.000Z",
-    "postedDate": "2026-11-27T21:11:57.000Z"
-  },
-  {
-    "id": "shortage:299390",
-    "reportId": 299390,
-    "type": "shortage",
-    "brandName": "ISOVUE 300 INJECTION",
-    "status": "active_confirmed",
-    "din": "02229021",
-    "strength": "61%",
-    "expectedBackInStockDate": "2026-12-08T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-02T00:58:34.000Z",
-    "updateDate": "2026-12-02T00:58:34.000Z",
-    "postedDate": "2026-11-27T21:05:49.000Z"
   },
   {
     "id": "shortage:293470",
@@ -4410,20 +4508,6 @@
     "postedDate": "2026-11-10T00:23:16.000Z"
   },
   {
-    "id": "shortage:299100",
-    "reportId": 299100,
-    "type": "shortage",
-    "brandName": "PDP-PYRAZINAMIDE",
-    "status": "active_confirmed",
-    "din": "00618810",
-    "strength": "500MG",
-    "expectedBackInStockDate": "2026-12-02T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-25T02:02:09.000Z",
-    "updateDate": "2026-11-25T02:02:09.000Z",
-    "postedDate": "2026-11-25T02:01:44.000Z"
-  },
-  {
     "id": "shortage:264940",
     "reportId": 264940,
     "type": "shortage",
@@ -5024,20 +5108,6 @@
     "updatedDate": "2026-11-17T21:41:05.000Z",
     "updateDate": "2026-11-17T21:41:05.000Z",
     "postedDate": "2026-07-20T23:05:31.000Z"
-  },
-  {
-    "id": "shortage:298385",
-    "reportId": 298385,
-    "type": "shortage",
-    "brandName": "CLIMARA 75",
-    "status": "active_confirmed",
-    "din": "02247500",
-    "strength": "75MCG",
-    "expectedBackInStockDate": "2027-01-15T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-17T20:28:17.000Z",
-    "updateDate": "2026-11-17T20:28:17.000Z",
-    "postedDate": "2026-11-13T23:12:54.000Z"
   },
   {
     "id": "shortage:298388",
@@ -6706,20 +6776,6 @@
     "postedDate": "2026-04-22T18:36:58.000Z"
   },
   {
-    "id": "shortage:290046",
-    "reportId": 290046,
-    "type": "shortage",
-    "brandName": "MINT-VENLAFAXINE XR",
-    "status": "active_confirmed",
-    "din": "02522985",
-    "strength": "75MG",
-    "expectedBackInStockDate": "2027-01-31T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-10-27T22:15:52.000Z",
-    "updateDate": "2026-10-27T22:15:52.000Z",
-    "postedDate": "2026-07-28T21:59:05.000Z"
-  },
-  {
     "id": "shortage:290049",
     "reportId": 290049,
     "type": "shortage",
@@ -6732,6 +6788,20 @@
     "updatedDate": "2026-10-27T22:15:52.000Z",
     "updateDate": "2026-10-27T22:15:52.000Z",
     "postedDate": "2026-07-28T22:00:20.000Z"
+  },
+  {
+    "id": "shortage:290046",
+    "reportId": 290046,
+    "type": "shortage",
+    "brandName": "MINT-VENLAFAXINE XR",
+    "status": "active_confirmed",
+    "din": "02522985",
+    "strength": "75MG",
+    "expectedBackInStockDate": "2027-01-31T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-10-27T22:15:52.000Z",
+    "updateDate": "2026-10-27T22:15:52.000Z",
+    "postedDate": "2026-07-28T21:59:05.000Z"
   },
   {
     "id": "shortage:290043",
@@ -6748,20 +6818,6 @@
     "postedDate": "2026-07-28T21:57:08.000Z"
   },
   {
-    "id": "shortage:290040",
-    "reportId": 290040,
-    "type": "shortage",
-    "brandName": "MINT-MEMANTINE",
-    "status": "active_confirmed",
-    "din": "02531887",
-    "strength": "10MG",
-    "expectedBackInStockDate": "2027-01-31T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-10-27T22:15:50.000Z",
-    "updateDate": "2026-10-27T22:15:50.000Z",
-    "postedDate": "2026-07-28T21:53:29.000Z"
-  },
-  {
     "id": "shortage:290037",
     "reportId": 290037,
     "type": "shortage",
@@ -6774,6 +6830,20 @@
     "updatedDate": "2026-10-27T22:15:50.000Z",
     "updateDate": "2026-10-27T22:15:50.000Z",
     "postedDate": "2026-07-28T21:51:43.000Z"
+  },
+  {
+    "id": "shortage:290040",
+    "reportId": 290040,
+    "type": "shortage",
+    "brandName": "MINT-MEMANTINE",
+    "status": "active_confirmed",
+    "din": "02531887",
+    "strength": "10MG",
+    "expectedBackInStockDate": "2027-01-31T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-10-27T22:15:50.000Z",
+    "updateDate": "2026-10-27T22:15:50.000Z",
+    "postedDate": "2026-07-28T21:53:29.000Z"
   },
   {
     "id": "shortage:289967",
@@ -8748,34 +8818,6 @@
     "updatedDate": "2025-10-30T06:39:29.000Z",
     "updateDate": "2025-10-30T06:39:29.000Z",
     "postedDate": "2025-08-11T19:43:27.000Z"
-  },
-  {
-    "id": "shortage:195153",
-    "reportId": 195153,
-    "type": "shortage",
-    "brandName": "TEVA-PROGESTERONE",
-    "status": "active_confirmed",
-    "din": "02439913",
-    "strength": "100MG",
-    "expectedBackInStockDate": "2027-02-28T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2025-10-14T19:31:39.000Z",
-    "updateDate": "2025-10-14T19:31:39.000Z",
-    "postedDate": "2023-06-16T21:22:36.000Z"
-  },
-  {
-    "id": "shortage:195627",
-    "reportId": 195627,
-    "type": "shortage",
-    "brandName": "TEVA-PROGESTERONE",
-    "status": "active_confirmed",
-    "din": "02439913",
-    "strength": "100MG",
-    "expectedBackInStockDate": "2027-02-28T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2025-10-14T19:31:14.000Z",
-    "updateDate": "2025-10-14T19:31:14.000Z",
-    "postedDate": "2023-06-19T23:11:03.000Z"
   },
   {
     "id": "shortage:264845",
