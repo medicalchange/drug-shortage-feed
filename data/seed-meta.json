@@ -1,17 +1,30 @@
 {
-  "refreshedAt": "2026-12-16T03:23:10.817Z",
-  "count": 642,
+  "refreshedAt": "2026-12-16T18:35:39.518Z",
+  "count": 633,
   "addedDrugsCount": 1,
   "addedDrugs": [
     {
-      "drug": "ISONIAZID",
+      "drug": "IMOVANE",
       "doses": [
-        "300MG"
+        "7.5MG"
       ],
-      "expectedBackInStockDate": "2027-04-02T04:00:00.000Z"
+      "expectedBackInStockDate": "2027-06-30T04:00:00.000Z"
     }
   ],
   "addedHistory": [
+    {
+      "refreshedAt": "2026-12-16T18:35:39.518Z",
+      "addedDrugsCount": 1,
+      "addedDrugs": [
+        {
+          "drug": "IMOVANE",
+          "doses": [
+            "7.5MG"
+          ],
+          "expectedBackInStockDate": "2027-06-30T04:00:00.000Z"
+        }
+      ]
+    },
     {
       "refreshedAt": "2026-12-16T03:23:10.817Z",
       "addedDrugsCount": 1,
@@ -465,65 +478,6 @@
             "15MG"
           ],
           "expectedBackInStockDate": "2027-06-08T04:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "refreshedAt": "2026-12-02T05:17:25.602Z",
-      "addedDrugsCount": 7,
-      "addedDrugs": [
-        {
-          "drug": "CELEBREX",
-          "doses": [
-            "100MG"
-          ],
-          "expectedBackInStockDate": "2026-12-16T05:00:00.000Z"
-        },
-        {
-          "drug": "ISOVUE 200 INJECTION",
-          "doses": [
-            "41%"
-          ],
-          "expectedBackInStockDate": "2027-03-31T04:00:00.000Z"
-        },
-        {
-          "drug": "LORAZEPAM",
-          "doses": [
-            "0.5MG"
-          ],
-          "expectedBackInStockDate": "2026-12-08T05:00:00.000Z"
-        },
-        {
-          "drug": "LYRICA",
-          "doses": [
-            "150MG"
-          ],
-          "expectedBackInStockDate": "2027-01-26T05:00:00.000Z"
-        },
-        {
-          "drug": "MILEY 21",
-          "doses": [
-            "0.03MG",
-            "0.15MG"
-          ],
-          "expectedBackInStockDate": "2028-03-30T04:00:00.000Z"
-        },
-        {
-          "drug": "MILEY 28",
-          "doses": [
-            "0.03MG",
-            "0.15MG"
-          ],
-          "expectedBackInStockDate": "2028-03-30T04:00:00.000Z"
-        },
-        {
-          "drug": "PRIORIX-TETRA",
-          "doses": [
-            "1000CCID50",
-            "1995.2623PFU",
-            "25118.9CCID50"
-          ],
-          "expectedBackInStockDate": "2026-12-15T05:00:00.000Z"
         }
       ]
     }
