@@ -1,5 +1,103 @@
 [
   {
+    "id": "shortage:299063",
+    "reportId": 299063,
+    "type": "shortage",
+    "brandName": "JAMP PANTOPRAZOLE SODIUM",
+    "status": "active_confirmed",
+    "din": "02392623",
+    "strength": "40MG",
+    "expectedBackInStockDate": "2027-01-22T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-19T02:49:10.000Z",
+    "updateDate": "2026-12-19T02:49:10.000Z",
+    "postedDate": "2026-11-24T04:06:47.000Z"
+  },
+  {
+    "id": "shortage:298874",
+    "reportId": 298874,
+    "type": "shortage",
+    "brandName": "ICATIBANT INJECTION",
+    "status": "active_confirmed",
+    "din": "02547562",
+    "strength": "10MG",
+    "expectedBackInStockDate": "2027-01-22T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-19T02:47:09.000Z",
+    "updateDate": "2026-12-19T02:47:09.000Z",
+    "postedDate": "2026-11-19T21:58:37.000Z"
+  },
+  {
+    "id": "shortage:299840",
+    "reportId": 299840,
+    "type": "shortage",
+    "brandName": "ADVAIR 250 DISKUS",
+    "status": "active_confirmed",
+    "din": "02240836",
+    "strength": "50MCG\n250MCG",
+    "expectedBackInStockDate": "2026-12-23T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-18T21:13:05.000Z",
+    "updateDate": "2026-12-18T21:13:05.000Z",
+    "postedDate": "2026-12-03T08:04:44.000Z"
+  },
+  {
+    "id": "shortage:301387",
+    "reportId": 301387,
+    "type": "shortage",
+    "brandName": "TRIMETHOPRIM TABLETS",
+    "status": "active_confirmed",
+    "din": "02243116",
+    "strength": "100MG",
+    "expectedBackInStockDate": "2027-01-08T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-18T20:02:26.000Z",
+    "updateDate": "2026-12-18T20:02:26.000Z",
+    "postedDate": "2026-12-18T20:02:17.000Z"
+  },
+  {
+    "id": "shortage:300565",
+    "reportId": 300565,
+    "type": "shortage",
+    "brandName": "AVENTYL",
+    "status": "active_confirmed",
+    "din": "00015237",
+    "strength": "25MG",
+    "expectedBackInStockDate": "2027-01-15T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-18T19:49:57.000Z",
+    "updateDate": "2026-12-18T19:49:57.000Z",
+    "postedDate": "2026-12-12T00:28:33.000Z"
+  },
+  {
+    "id": "shortage:299324",
+    "reportId": 299324,
+    "type": "shortage",
+    "brandName": "AA-FENO-SUPER",
+    "status": "active_confirmed",
+    "din": "02246859",
+    "strength": "100MG",
+    "expectedBackInStockDate": "2027-02-19T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-18T19:48:50.000Z",
+    "updateDate": "2026-12-18T19:48:50.000Z",
+    "postedDate": "2026-11-27T19:55:09.000Z"
+  },
+  {
+    "id": "shortage:300843",
+    "reportId": 300843,
+    "type": "shortage",
+    "brandName": "IMOVANE",
+    "status": "active_confirmed",
+    "din": "01926799",
+    "strength": "7.5MG",
+    "expectedBackInStockDate": "2027-06-30T04:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-18T19:44:13.000Z",
+    "updateDate": "2026-12-18T19:44:13.000Z",
+    "postedDate": "2026-12-16T02:35:51.000Z"
+  },
+  {
     "id": "shortage:301376",
     "reportId": 301376,
     "type": "shortage",
@@ -1932,20 +2030,6 @@
     "postedDate": "2026-12-01T21:32:41.000Z"
   },
   {
-    "id": "shortage:300843",
-    "reportId": 300843,
-    "type": "shortage",
-    "brandName": "IMOVANE",
-    "status": "active_confirmed",
-    "din": "01926799",
-    "strength": "7.5MG",
-    "expectedBackInStockDate": "2027-06-30T04:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-16T11:00:05.000Z",
-    "updateDate": "2026-12-16T11:00:05.000Z",
-    "postedDate": "2026-12-16T02:35:51.000Z"
-  },
-  {
     "id": "shortage:300835",
     "reportId": 300835,
     "type": "shortage",
@@ -2618,20 +2702,6 @@
     "postedDate": "2026-11-24T04:12:29.000Z"
   },
   {
-    "id": "shortage:299063",
-    "reportId": 299063,
-    "type": "shortage",
-    "brandName": "JAMP PANTOPRAZOLE SODIUM",
-    "status": "active_confirmed",
-    "din": "02392623",
-    "strength": "40MG",
-    "expectedBackInStockDate": "2026-12-18T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-12T02:54:51.000Z",
-    "updateDate": "2026-12-12T02:54:51.000Z",
-    "postedDate": "2026-11-24T04:06:47.000Z"
-  },
-  {
     "id": "shortage:297510",
     "reportId": 297510,
     "type": "shortage",
@@ -2910,34 +2980,6 @@
     "updatedDate": "2026-12-12T00:33:11.000Z",
     "updateDate": "2026-12-12T00:33:11.000Z",
     "postedDate": "2026-12-12T00:33:04.000Z"
-  },
-  {
-    "id": "shortage:300565",
-    "reportId": 300565,
-    "type": "shortage",
-    "brandName": "AVENTYL",
-    "status": "active_confirmed",
-    "din": "00015237",
-    "strength": "25MG",
-    "expectedBackInStockDate": "2027-01-08T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-12T00:28:55.000Z",
-    "updateDate": "2026-12-12T00:28:55.000Z",
-    "postedDate": "2026-12-12T00:28:33.000Z"
-  },
-  {
-    "id": "shortage:299324",
-    "reportId": 299324,
-    "type": "shortage",
-    "brandName": "AA-FENO-SUPER",
-    "status": "active_confirmed",
-    "din": "02246859",
-    "strength": "100MG",
-    "expectedBackInStockDate": "2027-02-05T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-12T00:26:18.000Z",
-    "updateDate": "2026-12-12T00:26:18.000Z",
-    "postedDate": "2026-11-27T19:55:09.000Z"
   },
   {
     "id": "shortage:298243",
@@ -4424,20 +4466,6 @@
     "postedDate": "2026-12-01T10:11:10.000Z"
   },
   {
-    "id": "shortage:299840",
-    "reportId": 299840,
-    "type": "shortage",
-    "brandName": "ADVAIR 250 DISKUS",
-    "status": "active_confirmed",
-    "din": "02240836",
-    "strength": "50MCG\n250MCG",
-    "expectedBackInStockDate": "2026-12-18T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-03T08:05:54.000Z",
-    "updateDate": "2026-12-03T08:05:54.000Z",
-    "postedDate": "2026-12-03T08:04:44.000Z"
-  },
-  {
     "id": "shortage:299825",
     "reportId": 299825,
     "type": "shortage",
@@ -5922,20 +5950,6 @@
     "postedDate": "2026-11-18T23:26:06.000Z"
   },
   {
-    "id": "shortage:298874",
-    "reportId": 298874,
-    "type": "shortage",
-    "brandName": "ICATIBANT INJECTION",
-    "status": "active_confirmed",
-    "din": "02547562",
-    "strength": "10MG",
-    "expectedBackInStockDate": "2026-12-18T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-19T22:02:22.000Z",
-    "updateDate": "2026-11-19T22:02:22.000Z",
-    "postedDate": "2026-11-19T21:58:37.000Z"
-  },
-  {
     "id": "shortage:272781",
     "reportId": 272781,
     "type": "shortage",
@@ -7238,20 +7252,6 @@
     "postedDate": "2026-10-05T16:29:37.000Z"
   },
   {
-    "id": "shortage:296420",
-    "reportId": 296420,
-    "type": "shortage",
-    "brandName": "ACCEL-ONDANSETRON ODT",
-    "status": "active_confirmed",
-    "din": "02535327",
-    "strength": "8MG",
-    "expectedBackInStockDate": "2026-11-15T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-01T10:00:02.000Z",
-    "updateDate": "2026-11-01T10:00:02.000Z",
-    "postedDate": "2026-10-26T18:00:02.000Z"
-  },
-  {
     "id": "shortage:296417",
     "reportId": 296417,
     "type": "shortage",
@@ -7264,6 +7264,20 @@
     "updatedDate": "2026-11-01T10:00:02.000Z",
     "updateDate": "2026-11-01T10:00:02.000Z",
     "postedDate": "2026-10-26T17:58:16.000Z"
+  },
+  {
+    "id": "shortage:296420",
+    "reportId": 296420,
+    "type": "shortage",
+    "brandName": "ACCEL-ONDANSETRON ODT",
+    "status": "active_confirmed",
+    "din": "02535327",
+    "strength": "8MG",
+    "expectedBackInStockDate": "2026-11-15T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-11-01T10:00:02.000Z",
+    "updateDate": "2026-11-01T10:00:02.000Z",
+    "postedDate": "2026-10-26T18:00:02.000Z"
   },
   {
     "id": "shortage:294026",
@@ -7560,20 +7574,6 @@
     "postedDate": "2026-04-22T18:36:58.000Z"
   },
   {
-    "id": "shortage:290049",
-    "reportId": 290049,
-    "type": "shortage",
-    "brandName": "MINT-VENLAFAXINE XR",
-    "status": "active_confirmed",
-    "din": "02522993",
-    "strength": "150MG",
-    "expectedBackInStockDate": "2027-01-31T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-10-27T22:15:52.000Z",
-    "updateDate": "2026-10-27T22:15:52.000Z",
-    "postedDate": "2026-07-28T22:00:20.000Z"
-  },
-  {
     "id": "shortage:290046",
     "reportId": 290046,
     "type": "shortage",
@@ -7586,6 +7586,20 @@
     "updatedDate": "2026-10-27T22:15:52.000Z",
     "updateDate": "2026-10-27T22:15:52.000Z",
     "postedDate": "2026-07-28T21:59:05.000Z"
+  },
+  {
+    "id": "shortage:290049",
+    "reportId": 290049,
+    "type": "shortage",
+    "brandName": "MINT-VENLAFAXINE XR",
+    "status": "active_confirmed",
+    "din": "02522993",
+    "strength": "150MG",
+    "expectedBackInStockDate": "2027-01-31T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-10-27T22:15:52.000Z",
+    "updateDate": "2026-10-27T22:15:52.000Z",
+    "postedDate": "2026-07-28T22:00:20.000Z"
   },
   {
     "id": "shortage:290043",

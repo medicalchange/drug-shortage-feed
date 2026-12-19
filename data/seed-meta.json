@@ -1,110 +1,30 @@
 {
-  "refreshedAt": "2026-12-18T14:36:17.626Z",
-  "count": 682,
-  "addedDrugsCount": 14,
+  "refreshedAt": "2026-12-19T13:46:09.555Z",
+  "count": 683,
+  "addedDrugsCount": 1,
   "addedDrugs": [
     {
-      "drug": "AMOXI",
-      "doses": [
-        "500MG"
-      ],
-      "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
-    },
-    {
-      "drug": "CEFEPIME",
-      "doses": [
-        "2G"
-      ],
-      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
-    },
-    {
-      "drug": "DUTASTERIDE",
-      "doses": [
-        "0.5MG"
-      ],
-      "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
-    },
-    {
-      "drug": "FAMOTIDINE OMEGA  -(WITH PRESERVATIVE,BENZYL ALCOHOL)",
-      "doses": [
-        "10MG"
-      ],
-      "expectedBackInStockDate": "2027-03-20T04:00:00.000Z"
-    },
-    {
-      "drug": "GLICLAZIDE",
-      "doses": [
-        "80MG"
-      ],
-      "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
-    },
-    {
-      "drug": "GRANISETRON HYDROCHLORIDE INJECTION",
-      "doses": [
-        "1MG"
-      ],
-      "expectedBackInStockDate": "2027-01-31T05:00:00.000Z"
-    },
-    {
-      "drug": "INVEGA",
-      "doses": [
-        "9MG"
-      ],
-      "expectedBackInStockDate": "2027-10-18T04:00:00.000Z"
-    },
-    {
-      "drug": "LOTEMAX OINTMENT",
-      "doses": [
-        "0.5%"
-      ],
-      "expectedBackInStockDate": "2027-01-18T05:00:00.000Z"
-    },
-    {
-      "drug": "MAGNESIUM-45 0.5-4.5",
-      "doses": [
-        "20.5G"
-      ],
-      "expectedBackInStockDate": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "drug": "MYCOPHENOLATE MOFETIL FOR INJECTION, USP",
-      "doses": [
-        "500MG"
-      ],
-      "expectedBackInStockDate": "2027-02-26T05:00:00.000Z"
-    },
-    {
-      "drug": "OMEPRAZOLE",
-      "doses": [
-        "20MG"
-      ],
-      "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
-    },
-    {
-      "drug": "VITAMIN B1",
+      "drug": "TRIMETHOPRIM TABLETS",
       "doses": [
         "100MG"
-      ],
-      "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
-    },
-    {
-      "drug": "ZAMINE 21",
-      "doses": [
-        "0.03MG",
-        "3MG"
-      ],
-      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
-    },
-    {
-      "drug": "ZAMINE 28",
-      "doses": [
-        "0.03MG",
-        "3MG"
       ],
       "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
     }
   ],
   "addedHistory": [
+    {
+      "refreshedAt": "2026-12-19T13:46:09.555Z",
+      "addedDrugsCount": 1,
+      "addedDrugs": [
+        {
+          "drug": "TRIMETHOPRIM TABLETS",
+          "doses": [
+            "100MG"
+          ],
+          "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
+        }
+      ]
+    },
     {
       "refreshedAt": "2026-12-18T14:36:17.626Z",
       "addedDrugsCount": 14,
@@ -793,11 +713,6 @@
     },
     {
       "refreshedAt": "2026-12-06T16:45:10.909Z",
-      "addedDrugsCount": 0,
-      "addedDrugs": []
-    },
-    {
-      "refreshedAt": "2026-12-05T16:44:32.076Z",
       "addedDrugsCount": 0,
       "addedDrugs": []
     }
