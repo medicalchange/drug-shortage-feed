@@ -1,5 +1,19 @@
 [
   {
+    "id": "shortage:294908",
+    "reportId": 294908,
+    "type": "shortage",
+    "brandName": "GEMCITABINE INJECTION",
+    "status": "active_confirmed",
+    "din": "02402831",
+    "strength": "38MG",
+    "expectedBackInStockDate": "2028-12-31T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-20T11:00:05.000Z",
+    "updateDate": "2026-12-20T11:00:05.000Z",
+    "postedDate": "2026-10-01T23:28:15.000Z"
+  },
+  {
     "id": "shortage:299063",
     "reportId": 299063,
     "type": "shortage",
