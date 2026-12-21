@@ -1,10 +1,45 @@
 {
-  "count": 427,
-  "refreshedAt": "2026-12-20T13:59:41.062Z",
+  "count": 424,
+  "refreshedAt": "2026-12-21T17:28:16.285Z",
   "source": "github-static-seed",
-  "addedDrugsCount": 0,
-  "addedDrugs": [],
+  "addedDrugsCount": 2,
+  "addedDrugs": [
+    {
+      "drug": "ERELZI",
+      "doses": [
+        "25MG"
+      ],
+      "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
+    },
+    {
+      "drug": "PROCAINAMIDE HYDROCHLORIDE INJECTION USP",
+      "doses": [
+        "100MG"
+      ],
+      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
+    }
+  ],
   "addedHistory": [
+    {
+      "refreshedAt": "2026-12-21T17:28:16.285Z",
+      "addedDrugsCount": 2,
+      "addedDrugs": [
+        {
+          "drug": "ERELZI",
+          "doses": [
+            "25MG"
+          ],
+          "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
+        },
+        {
+          "drug": "PROCAINAMIDE HYDROCHLORIDE INJECTION USP",
+          "doses": [
+            "100MG"
+          ],
+          "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
+        }
+      ]
+    },
     {
       "refreshedAt": "2026-12-20T13:59:41.062Z",
       "addedDrugsCount": 0,
@@ -643,71 +678,6 @@
           "expectedBackInStockDate": "2027-02-12T05:00:00.000Z"
         }
       ]
-    },
-    {
-      "refreshedAt": "2026-12-07T21:16:37.665Z",
-      "addedDrugsCount": 8,
-      "addedDrugs": [
-        {
-          "drug": "ALFACALCIDOL",
-          "doses": [
-            "0.25MCG"
-          ],
-          "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
-        },
-        {
-          "drug": "CEENU",
-          "doses": [
-            "40MG"
-          ],
-          "expectedBackInStockDate": "2027-07-15T04:00:00.000Z"
-        },
-        {
-          "drug": "CREON MINIMICROSPHERES 35",
-          "doses": [
-            "2240UNIT",
-            "35000UNIT",
-            "35700UNIT"
-          ],
-          "expectedBackInStockDate": "2027-02-09T05:00:00.000Z"
-        },
-        {
-          "drug": "DILANTIN",
-          "doses": [
-            "100MG"
-          ],
-          "expectedBackInStockDate": "2027-02-09T05:00:00.000Z"
-        },
-        {
-          "drug": "FENTANYL PATCH",
-          "doses": [
-            "100MCG"
-          ],
-          "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
-        },
-        {
-          "drug": "LOSARTAN HCT",
-          "doses": [
-            "12.5MG",
-            "50MG"
-          ],
-          "expectedBackInStockDate": "2026-12-11T05:00:00.000Z"
-        },
-        {
-          "drug": "MIDAZOLAM INJECTION",
-          "doses": [
-            "1MG"
-          ],
-          "expectedBackInStockDate": "2026-12-11T05:00:00.000Z"
-        },
-        {
-          "drug": "RESTASIS MULTIDOSE",
-          "doses": [
-            "0.05%"
-          ],
-          "expectedBackInStockDate": "2027-01-13T05:00:00.000Z"
-        }
-      ]
     }
   ],
   "results": [
@@ -721,10 +691,9 @@
     {
       "drug": "ABIRATERONE",
       "doses": [
-        "250MG",
         "500MG"
       ],
-      "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-25T05:00:00.000Z"
     },
     {
       "drug": "ACCEL-ONDANSETRON ODT",
@@ -846,9 +815,10 @@
     {
       "drug": "AMLODIPINE",
       "doses": [
+        "10MG",
         "5MG"
       ],
-      "expectedBackInStockDate": "2027-01-15T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
     },
     {
       "drug": "AMLODIPINE-ATORVASTATIN",
@@ -1169,7 +1139,7 @@
         "4MG",
         "8MG"
       ],
-      "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
     },
     {
       "drug": "CANDESARTAN PLUS",
@@ -1615,7 +1585,7 @@
         "240MG",
         "300MG"
       ],
-      "expectedBackInStockDate": "2026-12-15T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-30T05:00:00.000Z"
     },
     {
       "drug": "DILTIAZEM HYDROCHLORIDE INJECTION",
@@ -1760,7 +1730,7 @@
       "doses": [
         "200MG"
       ],
-      "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
     },
     {
       "drug": "ENZALUTAMIDE",
@@ -1782,6 +1752,13 @@
         "25MG"
       ],
       "expectedBackInStockDate": "2026-12-30T05:00:00.000Z"
+    },
+    {
+      "drug": "ERELZI",
+      "doses": [
+        "25MG"
+      ],
+      "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
     },
     {
       "drug": "ERFA HYDROQUINONE",
@@ -1852,13 +1829,6 @@
       "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
     },
     {
-      "drug": "ESTRADOT 75",
-      "doses": [
-        "75MCG"
-      ],
-      "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
-    },
-    {
       "drug": "EUGIA-ROCURONIUM BROMIDE INJECTION",
       "doses": [
         "10MG"
@@ -1914,20 +1884,6 @@
         "100MG"
       ],
       "expectedBackInStockDate": "2027-02-19T05:00:00.000Z"
-    },
-    {
-      "drug": "FENTANYL CITRATE INJECTION SDZ",
-      "doses": [
-        "50MCG"
-      ],
-      "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "drug": "FENTANYL PATCH",
-      "doses": [
-        "100MCG"
-      ],
-      "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
     },
     {
       "drug": "FENTORA",
@@ -2156,10 +2112,12 @@
     {
       "drug": "IRBESARTAN HCT",
       "doses": [
+        "12.5MG",
+        "150MG",
         "25MG",
         "300MG"
       ],
-      "expectedBackInStockDate": "2027-03-19T04:00:00.000Z"
+      "expectedBackInStockDate": "2027-02-19T05:00:00.000Z"
     },
     {
       "drug": "IRBESARTAN-HCTZ",
@@ -2243,14 +2201,6 @@
         "5MG"
       ],
       "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
-    },
-    {
-      "drug": "LATANOPROST-TIMOLOL",
-      "doses": [
-        "50MCG",
-        "5MG"
-      ],
-      "expectedBackInStockDate": "2026-12-01T05:00:00.000Z"
     },
     {
       "drug": "LATANOPROST/TIMOLOL",
@@ -2436,10 +2386,9 @@
     {
       "drug": "METFORMIN FC",
       "doses": [
-        "500MG",
-        "850MG"
+        "500MG"
       ],
-      "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
     },
     {
       "drug": "METHOTREXATE INJECTION",
@@ -3023,7 +2972,7 @@
         "240MG",
         "300MG"
       ],
-      "expectedBackInStockDate": "2026-12-15T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-05-01T04:00:00.000Z"
     },
     {
       "drug": "PRO-GABAPENTIN",
@@ -3032,6 +2981,13 @@
         "800MG"
       ],
       "expectedBackInStockDate": "2027-01-27T05:00:00.000Z"
+    },
+    {
+      "drug": "PROCAINAMIDE HYDROCHLORIDE INJECTION USP",
+      "doses": [
+        "100MG"
+      ],
+      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
     },
     {
       "drug": "PROCTOFOAM HC",
@@ -3052,7 +3008,7 @@
       "doses": [
         "279.3MG"
       ],
-      "expectedBackInStockDate": "2026-12-21T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-23T05:00:00.000Z"
     },
     {
       "drug": "PROPOFOL INJECTION",
@@ -3166,7 +3122,7 @@
       "doses": [
         "35MG"
       ],
-      "expectedBackInStockDate": "2026-12-25T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
     },
     {
       "drug": "RISPERIDONE",
@@ -3231,7 +3187,7 @@
       "doses": [
         "10MG"
       ],
-      "expectedBackInStockDate": "2026-12-25T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-03-15T04:00:00.000Z"
     },
     {
       "drug": "ROPINIROLE",
@@ -3656,13 +3612,6 @@
       "expectedBackInStockDate": "2027-02-10T05:00:00.000Z"
     },
     {
-      "drug": "TRANDOLAPRIL",
-      "doses": [
-        "2MG"
-      ],
-      "expectedBackInStockDate": "2027-01-15T05:00:00.000Z"
-    },
-    {
       "drug": "TRANEXAMIC ACID INJECTION",
       "doses": [
         "100MG"
@@ -3810,7 +3759,7 @@
       "doses": [
         "0.03%"
       ],
-      "expectedBackInStockDate": "2026-12-25T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
     },
     {
       "drug": "VISUDYNE",
