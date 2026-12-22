@@ -1,25 +1,59 @@
 {
-  "count": 424,
-  "refreshedAt": "2026-12-21T17:28:16.285Z",
+  "count": 426,
+  "refreshedAt": "2026-12-22T15:29:07.545Z",
   "source": "github-static-seed",
-  "addedDrugsCount": 2,
+  "addedDrugsCount": 3,
   "addedDrugs": [
     {
-      "drug": "ERELZI",
+      "drug": "EMLA PATCH",
       "doses": [
-        "25MG"
+        "2.5%"
       ],
-      "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-31T05:00:00.000Z"
     },
     {
-      "drug": "PROCAINAMIDE HYDROCHLORIDE INJECTION USP",
+      "drug": "MINIMS TETRACAINE HYDROCHLORIDE",
       "doses": [
-        "100MG"
+        "1%"
       ],
-      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-15T05:00:00.000Z"
+    },
+    {
+      "drug": "OMNISCAN",
+      "doses": [
+        "287MG"
+      ],
+      "expectedBackInStockDate": "2027-02-08T05:00:00.000Z"
     }
   ],
   "addedHistory": [
+    {
+      "refreshedAt": "2026-12-22T15:29:07.545Z",
+      "addedDrugsCount": 3,
+      "addedDrugs": [
+        {
+          "drug": "EMLA PATCH",
+          "doses": [
+            "2.5%"
+          ],
+          "expectedBackInStockDate": "2026-12-31T05:00:00.000Z"
+        },
+        {
+          "drug": "MINIMS TETRACAINE HYDROCHLORIDE",
+          "doses": [
+            "1%"
+          ],
+          "expectedBackInStockDate": "2027-01-15T05:00:00.000Z"
+        },
+        {
+          "drug": "OMNISCAN",
+          "doses": [
+            "287MG"
+          ],
+          "expectedBackInStockDate": "2027-02-08T05:00:00.000Z"
+        }
+      ]
+    },
     {
       "refreshedAt": "2026-12-21T17:28:16.285Z",
       "addedDrugsCount": 2,
@@ -649,33 +683,6 @@
             "10MG"
           ],
           "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "refreshedAt": "2026-12-08T19:57:33.514Z",
-      "addedDrugsCount": 3,
-      "addedDrugs": [
-        {
-          "drug": "IRBESARTAN",
-          "doses": [
-            "150MG"
-          ],
-          "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
-        },
-        {
-          "drug": "TEMODAL",
-          "doses": [
-            "100MG"
-          ],
-          "expectedBackInStockDate": "2026-12-16T05:00:00.000Z"
-        },
-        {
-          "drug": "VITAMIN B12",
-          "doses": [
-            "1000MCG"
-          ],
-          "expectedBackInStockDate": "2027-02-12T05:00:00.000Z"
         }
       ]
     }
@@ -1514,10 +1521,9 @@
     {
       "drug": "DEXILANT",
       "doses": [
-        "30MG",
         "60MG"
       ],
-      "expectedBackInStockDate": "2026-12-22T05:00:00.000Z"
+      "expectedBackInStockDate": "2026-12-28T05:00:00.000Z"
     },
     {
       "drug": "DEXMEDETOMIDINE HYDROCHLORIDE FOR INJECTION, USP",
@@ -1717,6 +1723,13 @@
         "44MG"
       ],
       "expectedBackInStockDate": "2027-02-12T05:00:00.000Z"
+    },
+    {
+      "drug": "EMLA PATCH",
+      "doses": [
+        "2.5%"
+      ],
+      "expectedBackInStockDate": "2026-12-31T05:00:00.000Z"
     },
     {
       "drug": "ENALAPRIL",
@@ -2421,6 +2434,13 @@
       "expectedBackInStockDate": "2028-03-30T04:00:00.000Z"
     },
     {
+      "drug": "MINIMS TETRACAINE HYDROCHLORIDE",
+      "doses": [
+        "1%"
+      ],
+      "expectedBackInStockDate": "2027-01-15T05:00:00.000Z"
+    },
+    {
       "drug": "MIOCHOL-E",
       "doses": [
         "20MG"
@@ -2695,6 +2715,13 @@
       "expectedBackInStockDate": "2027-01-06T05:00:00.000Z"
     },
     {
+      "drug": "OMNISCAN",
+      "doses": [
+        "287MG"
+      ],
+      "expectedBackInStockDate": "2027-02-08T05:00:00.000Z"
+    },
+    {
       "drug": "ONDANSETRON",
       "doses": [
         "4MG",
@@ -2866,13 +2893,6 @@
       "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
     },
     {
-      "drug": "PRAVASTATIN",
-      "doses": [
-        "40MG"
-      ],
-      "expectedBackInStockDate": "2026-12-25T05:00:00.000Z"
-    },
-    {
       "drug": "PRAZO",
       "doses": [
         "1MG",
@@ -3038,7 +3058,7 @@
       "doses": [
         "500MG"
       ],
-      "expectedBackInStockDate": "2026-12-24T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-21T05:00:00.000Z"
     },
     {
       "drug": "QUETIAPINE XR",
@@ -3180,7 +3200,7 @@
         "10MG",
         "5MG"
       ],
-      "expectedBackInStockDate": "2027-10-12T04:00:00.000Z"
+      "expectedBackInStockDate": "2027-02-12T05:00:00.000Z"
     },
     {
       "drug": "ROCURONIUM BROMIDE INJECTION",
@@ -3202,7 +3222,7 @@
       "doses": [
         "1MG"
       ],
-      "expectedBackInStockDate": "2026-12-12T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-02-28T05:00:00.000Z"
     },
     {
       "drug": "SAXAGLIPTIN",
@@ -3248,7 +3268,7 @@
       "doses": [
         "10MG"
       ],
-      "expectedBackInStockDate": "2026-12-23T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
     },
     {
       "drug": "SITAGLIPTIN MALATE / METFORMIN",
@@ -3801,7 +3821,7 @@
       "doses": [
         "5MG"
       ],
-      "expectedBackInStockDate": "2026-12-12T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-04T05:00:00.000Z"
     },
     {
       "drug": "XALACOM",

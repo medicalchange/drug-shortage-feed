@@ -1,5 +1,145 @@
 [
   {
+    "id": "shortage:298879",
+    "reportId": 298879,
+    "type": "shortage",
+    "brandName": "WAKIX",
+    "status": "active_confirmed",
+    "din": "02516241",
+    "strength": "5MG",
+    "expectedBackInStockDate": "2027-01-04T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-22T19:22:59.000Z",
+    "updateDate": "2026-12-22T19:22:59.000Z",
+    "postedDate": "2026-11-19T23:17:49.000Z"
+  },
+  {
+    "id": "shortage:293572",
+    "reportId": 293572,
+    "type": "shortage",
+    "brandName": "SANDOMIGRAN DS",
+    "status": "active_confirmed",
+    "din": "00511552",
+    "strength": "1MG",
+    "expectedBackInStockDate": "2027-02-28T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-22T19:18:06.000Z",
+    "updateDate": "2026-12-22T19:18:06.000Z",
+    "postedDate": "2026-09-17T22:30:27.000Z"
+  },
+  {
+    "id": "shortage:205711",
+    "reportId": 205711,
+    "type": "shortage",
+    "brandName": "SANDOMIGRAN DS",
+    "status": "active_confirmed",
+    "din": "00511552",
+    "strength": "1MG",
+    "expectedBackInStockDate": "2027-02-28T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-22T19:15:44.000Z",
+    "updateDate": "2026-12-22T19:15:44.000Z",
+    "postedDate": "2023-10-02T21:39:44.000Z"
+  },
+  {
+    "id": "shortage:300467",
+    "reportId": 300467,
+    "type": "shortage",
+    "brandName": "SINGULAIR",
+    "status": "active_confirmed",
+    "din": "02238217",
+    "strength": "10MG",
+    "expectedBackInStockDate": "2027-01-08T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-22T02:45:44.000Z",
+    "updateDate": "2026-12-22T02:45:44.000Z",
+    "postedDate": "2026-12-11T20:43:12.000Z"
+  },
+  {
+    "id": "shortage:301485",
+    "reportId": 301485,
+    "type": "shortage",
+    "brandName": "EMLA PATCH",
+    "status": "active_confirmed",
+    "din": "02057794",
+    "strength": "2.5%\n2.5%",
+    "expectedBackInStockDate": "2026-12-31T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-22T02:13:57.000Z",
+    "updateDate": "2026-12-22T02:13:57.000Z",
+    "postedDate": "2026-12-22T02:13:17.000Z"
+  },
+  {
+    "id": "shortage:299100",
+    "reportId": 299100,
+    "type": "shortage",
+    "brandName": "PDP-PYRAZINAMIDE",
+    "status": "active_confirmed",
+    "din": "00618810",
+    "strength": "500MG",
+    "expectedBackInStockDate": "2027-01-21T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-21T23:51:01.000Z",
+    "updateDate": "2026-12-21T23:51:01.000Z",
+    "postedDate": "2026-11-25T02:01:44.000Z"
+  },
+  {
+    "id": "shortage:301478",
+    "reportId": 301478,
+    "type": "shortage",
+    "brandName": "RIZATRIPTAN ODT",
+    "status": "active_confirmed",
+    "din": "02442906",
+    "strength": "5MG",
+    "expectedBackInStockDate": "2027-02-12T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-21T23:34:31.000Z",
+    "updateDate": "2026-12-21T23:34:31.000Z",
+    "postedDate": "2026-12-21T23:34:24.000Z"
+  },
+  {
+    "id": "shortage:301473",
+    "reportId": 301473,
+    "type": "shortage",
+    "brandName": "PREGABALIN",
+    "status": "active_confirmed",
+    "din": "02405598",
+    "strength": "300MG",
+    "expectedBackInStockDate": "2027-04-09T04:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-21T23:31:58.000Z",
+    "updateDate": "2026-12-21T23:31:58.000Z",
+    "postedDate": "2026-12-21T23:31:50.000Z"
+  },
+  {
+    "id": "shortage:299298",
+    "reportId": 299298,
+    "type": "shortage",
+    "brandName": "OMNISCAN",
+    "status": "active_confirmed",
+    "din": "02172771",
+    "strength": "287MG",
+    "expectedBackInStockDate": "2027-02-08T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-21T23:06:40.000Z",
+    "updateDate": "2026-12-21T23:06:40.000Z",
+    "postedDate": "2026-11-27T02:21:45.000Z"
+  },
+  {
+    "id": "shortage:301465",
+    "reportId": 301465,
+    "type": "shortage",
+    "brandName": "MINIMS TETRACAINE HYDROCHLORIDE",
+    "status": "active_confirmed",
+    "din": "02148544",
+    "strength": "1%",
+    "expectedBackInStockDate": "2027-01-15T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-21T22:54:42.000Z",
+    "updateDate": "2026-12-21T22:54:42.000Z",
+    "postedDate": "2026-12-21T22:54:28.000Z"
+  },
+  {
     "id": "shortage:301462",
     "reportId": 301462,
     "type": "shortage",
@@ -2422,20 +2562,6 @@
     "postedDate": "2026-12-15T18:49:09.000Z"
   },
   {
-    "id": "shortage:299100",
-    "reportId": 299100,
-    "type": "shortage",
-    "brandName": "PDP-PYRAZINAMIDE",
-    "status": "active_confirmed",
-    "din": "00618810",
-    "strength": "500MG",
-    "expectedBackInStockDate": "2026-12-24T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-15T18:46:00.000Z",
-    "updateDate": "2026-12-15T18:46:00.000Z",
-    "postedDate": "2026-11-25T02:01:44.000Z"
-  },
-  {
     "id": "shortage:300269",
     "reportId": 300269,
     "type": "shortage",
@@ -3500,20 +3626,6 @@
     "postedDate": "2026-12-11T21:17:49.000Z"
   },
   {
-    "id": "shortage:300467",
-    "reportId": 300467,
-    "type": "shortage",
-    "brandName": "SINGULAIR",
-    "status": "active_confirmed",
-    "din": "02238217",
-    "strength": "10MG",
-    "expectedBackInStockDate": "2026-12-23T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-11T20:44:07.000Z",
-    "updateDate": "2026-12-11T20:44:07.000Z",
-    "postedDate": "2026-12-11T20:43:12.000Z"
-  },
-  {
     "id": "shortage:295441",
     "reportId": 295441,
     "type": "shortage",
@@ -4116,20 +4228,6 @@
     "postedDate": "2026-12-07T23:32:05.000Z"
   },
   {
-    "id": "shortage:300108",
-    "reportId": 300108,
-    "type": "shortage",
-    "brandName": "PRAVASTATIN",
-    "status": "active_confirmed",
-    "din": "02356562",
-    "strength": "40MG",
-    "expectedBackInStockDate": "2026-12-25T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-07T22:36:05.000Z",
-    "updateDate": "2026-12-07T22:36:05.000Z",
-    "postedDate": "2026-12-07T22:35:57.000Z"
-  },
-  {
     "id": "shortage:287221",
     "reportId": 287221,
     "type": "shortage",
@@ -4144,20 +4242,6 @@
     "postedDate": "2026-06-16T00:40:02.000Z"
   },
   {
-    "id": "shortage:286595",
-    "reportId": 286595,
-    "type": "shortage",
-    "brandName": "COTAZYM ECS 8",
-    "status": "active_confirmed",
-    "din": "00502790",
-    "strength": "10800UNIT\r\n45000UNIT\r\n42000UNIT",
-    "expectedBackInStockDate": "2027-05-31T04:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-07T19:45:54.000Z",
-    "updateDate": "2026-12-07T19:45:54.000Z",
-    "postedDate": "2026-06-06T00:56:41.000Z"
-  },
-  {
     "id": "shortage:286592",
     "reportId": 286592,
     "type": "shortage",
@@ -4170,6 +4254,20 @@
     "updatedDate": "2026-12-07T19:45:54.000Z",
     "updateDate": "2026-12-07T19:45:54.000Z",
     "postedDate": "2026-06-06T00:53:40.000Z"
+  },
+  {
+    "id": "shortage:286595",
+    "reportId": 286595,
+    "type": "shortage",
+    "brandName": "COTAZYM ECS 8",
+    "status": "active_confirmed",
+    "din": "00502790",
+    "strength": "10800UNIT\r\n45000UNIT\r\n42000UNIT",
+    "expectedBackInStockDate": "2027-05-31T04:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-07T19:45:54.000Z",
+    "updateDate": "2026-12-07T19:45:54.000Z",
+    "postedDate": "2026-06-06T00:56:41.000Z"
   },
   {
     "id": "shortage:294297",
@@ -4576,20 +4674,6 @@
     "updatedDate": "2026-12-03T21:50:02.000Z",
     "updateDate": "2026-12-03T21:50:02.000Z",
     "postedDate": "2026-12-03T21:49:47.000Z"
-  },
-  {
-    "id": "shortage:299614",
-    "reportId": 299614,
-    "type": "shortage",
-    "brandName": "DEXILANT",
-    "status": "active_confirmed",
-    "din": "02354950",
-    "strength": "30MG",
-    "expectedBackInStockDate": "2026-12-22T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-03T18:54:09.000Z",
-    "updateDate": "2026-12-03T18:54:09.000Z",
-    "postedDate": "2026-12-01T10:11:10.000Z"
   },
   {
     "id": "shortage:299825",
@@ -6004,20 +6088,6 @@
     "updatedDate": "2026-11-20T11:00:05.000Z",
     "updateDate": "2026-11-20T11:00:05.000Z",
     "postedDate": "2026-10-31T01:48:21.000Z"
-  },
-  {
-    "id": "shortage:298879",
-    "reportId": 298879,
-    "type": "shortage",
-    "brandName": "WAKIX",
-    "status": "active_confirmed",
-    "din": "02516241",
-    "strength": "5MG",
-    "expectedBackInStockDate": "2026-12-12T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-19T23:18:16.000Z",
-    "updateDate": "2026-11-19T23:18:16.000Z",
-    "postedDate": "2026-11-19T23:17:49.000Z"
   },
   {
     "id": "shortage:298836",
@@ -7756,20 +7826,6 @@
     "postedDate": "2026-09-03T00:09:36.000Z"
   },
   {
-    "id": "shortage:296044",
-    "reportId": 296044,
-    "type": "shortage",
-    "brandName": "FINACEA",
-    "status": "active_confirmed",
-    "din": "02270811",
-    "strength": "15%",
-    "expectedBackInStockDate": "2027-01-15T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-10-27T22:15:28.000Z",
-    "updateDate": "2026-10-27T22:15:28.000Z",
-    "postedDate": "2026-10-19T17:43:31.000Z"
-  },
-  {
     "id": "shortage:295205",
     "reportId": 295205,
     "type": "shortage",
@@ -7782,6 +7838,20 @@
     "updatedDate": "2026-10-27T22:15:28.000Z",
     "updateDate": "2026-10-27T22:15:28.000Z",
     "postedDate": "2026-10-05T18:18:06.000Z"
+  },
+  {
+    "id": "shortage:296044",
+    "reportId": 296044,
+    "type": "shortage",
+    "brandName": "FINACEA",
+    "status": "active_confirmed",
+    "din": "02270811",
+    "strength": "15%",
+    "expectedBackInStockDate": "2027-01-15T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-10-27T22:15:28.000Z",
+    "updateDate": "2026-10-27T22:15:28.000Z",
+    "postedDate": "2026-10-19T17:43:31.000Z"
   },
   {
     "id": "shortage:296115",
@@ -8762,34 +8832,6 @@
     "updatedDate": "2026-09-18T21:50:55.000Z",
     "updateDate": "2026-09-18T21:50:55.000Z",
     "postedDate": "2026-09-18T21:50:31.000Z"
-  },
-  {
-    "id": "shortage:205711",
-    "reportId": 205711,
-    "type": "shortage",
-    "brandName": "SANDOMIGRAN DS",
-    "status": "active_confirmed",
-    "din": "00511552",
-    "strength": "1MG",
-    "expectedBackInStockDate": "2026-12-12T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-09-17T22:37:58.000Z",
-    "updateDate": "2026-09-17T22:37:58.000Z",
-    "postedDate": "2023-10-02T21:39:44.000Z"
-  },
-  {
-    "id": "shortage:293572",
-    "reportId": 293572,
-    "type": "shortage",
-    "brandName": "SANDOMIGRAN DS",
-    "status": "active_confirmed",
-    "din": "00511552",
-    "strength": "1MG",
-    "expectedBackInStockDate": "2026-12-12T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-09-17T22:33:16.000Z",
-    "updateDate": "2026-09-17T22:33:16.000Z",
-    "postedDate": "2026-09-17T22:30:27.000Z"
   },
   {
     "id": "shortage:293538",
