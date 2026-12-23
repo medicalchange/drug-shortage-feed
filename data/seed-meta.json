@@ -1,31 +1,116 @@
 {
-  "refreshedAt": "2026-12-22T15:29:07.545Z",
-  "count": 685,
-  "addedDrugsCount": 3,
+  "refreshedAt": "2026-12-23T15:26:06.643Z",
+  "count": 692,
+  "addedDrugsCount": 7,
   "addedDrugs": [
     {
-      "drug": "EMLA PATCH",
+      "drug": "APIXABAN",
       "doses": [
-        "2.5%"
+        "2.5MG"
       ],
-      "expectedBackInStockDate": "2026-12-31T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-03-01T05:00:00.000Z"
     },
     {
-      "drug": "MINIMS TETRACAINE HYDROCHLORIDE",
+      "drug": "CALCIPOTRIOL / BETAMETHASONE GEL",
       "doses": [
-        "1%"
+        "0.5MG",
+        "50MCG"
       ],
       "expectedBackInStockDate": "2027-01-15T05:00:00.000Z"
     },
     {
-      "drug": "OMNISCAN",
+      "drug": "CLOBETASOL OINTMENT USP, 0.05%",
       "doses": [
-        "287MG"
+        "0.05%"
       ],
-      "expectedBackInStockDate": "2027-02-08T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
+    },
+    {
+      "drug": "CLOMIPRAMINE",
+      "doses": [
+        "50MG"
+      ],
+      "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
+    },
+    {
+      "drug": "DOXEPIN",
+      "doses": [
+        "3MG"
+      ],
+      "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
+    },
+    {
+      "drug": "FINGOLIMOD",
+      "doses": [
+        "0.5MG"
+      ],
+      "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
+    },
+    {
+      "drug": "METHAZOLAMIDE",
+      "doses": [
+        "50MG"
+      ],
+      "expectedBackInStockDate": "2027-02-12T05:00:00.000Z"
     }
   ],
   "addedHistory": [
+    {
+      "refreshedAt": "2026-12-23T15:26:06.643Z",
+      "addedDrugsCount": 7,
+      "addedDrugs": [
+        {
+          "drug": "APIXABAN",
+          "doses": [
+            "2.5MG"
+          ],
+          "expectedBackInStockDate": "2027-03-01T05:00:00.000Z"
+        },
+        {
+          "drug": "CALCIPOTRIOL / BETAMETHASONE GEL",
+          "doses": [
+            "0.5MG",
+            "50MCG"
+          ],
+          "expectedBackInStockDate": "2027-01-15T05:00:00.000Z"
+        },
+        {
+          "drug": "CLOBETASOL OINTMENT USP, 0.05%",
+          "doses": [
+            "0.05%"
+          ],
+          "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
+        },
+        {
+          "drug": "CLOMIPRAMINE",
+          "doses": [
+            "50MG"
+          ],
+          "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
+        },
+        {
+          "drug": "DOXEPIN",
+          "doses": [
+            "3MG"
+          ],
+          "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
+        },
+        {
+          "drug": "FINGOLIMOD",
+          "doses": [
+            "0.5MG"
+          ],
+          "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
+        },
+        {
+          "drug": "METHAZOLAMIDE",
+          "doses": [
+            "50MG"
+          ],
+          "expectedBackInStockDate": "2027-02-12T05:00:00.000Z"
+        }
+      ]
+    },
     {
       "refreshedAt": "2026-12-22T15:29:07.545Z",
       "addedDrugsCount": 3,
@@ -662,26 +747,6 @@
             "240MG"
           ],
           "expectedBackInStockDate": "2027-01-04T05:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "refreshedAt": "2026-12-09T22:59:36.876Z",
-      "addedDrugsCount": 2,
-      "addedDrugs": [
-        {
-          "drug": "CHOLETEC",
-          "doses": [
-            "45MG"
-          ],
-          "expectedBackInStockDate": "2027-02-22T05:00:00.000Z"
-        },
-        {
-          "drug": "VIMPAT",
-          "doses": [
-            "10MG"
-          ],
-          "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
         }
       ]
     }
