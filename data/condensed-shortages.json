@@ -1,67 +1,15 @@
 {
   "count": 425,
-  "refreshedAt": "2026-12-24T15:19:36.665Z",
+  "refreshedAt": "2026-12-25T15:24:15.382Z",
   "source": "github-static-seed",
-  "addedDrugsCount": 7,
-  "addedDrugs": [
-    {
-      "drug": "DOXY",
-      "doses": [
-        "100MG"
-      ],
-      "expectedBackInStockDate": "2027-01-29T05:00:00.000Z"
-    },
-    {
-      "drug": "LISDEXAMFETAMINE CHEWABLE TABLETS",
-      "doses": [
-        "10MG",
-        "20MG",
-        "30MG"
-      ],
-      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
-    },
-    {
-      "drug": "MICAFUNGIN SODIUM FOR INJECTION",
-      "doses": [
-        "50MG"
-      ],
-      "expectedBackInStockDate": "2027-01-31T05:00:00.000Z"
-    },
-    {
-      "drug": "OXYCODONE CR",
-      "doses": [
-        "80.0MG"
-      ],
-      "expectedBackInStockDate": "2027-02-19T05:00:00.000Z"
-    },
-    {
-      "drug": "PERAMPANEL",
-      "doses": [
-        "12MG",
-        "2MG",
-        "4MG"
-      ],
-      "expectedBackInStockDate": "2027-01-08T05:00:00.000Z"
-    },
-    {
-      "drug": "RAMIPRIL HCTZ",
-      "doses": [
-        "10MG",
-        "12.5MG",
-        "25MG",
-        "5MG"
-      ],
-      "expectedBackInStockDate": "2027-02-05T05:00:00.000Z"
-    },
-    {
-      "drug": "TESTOSTERONE CYPIONATE INJECTION",
-      "doses": [
-        "100MG"
-      ],
-      "expectedBackInStockDate": "2027-02-26T05:00:00.000Z"
-    }
-  ],
+  "addedDrugsCount": 0,
+  "addedDrugs": [],
   "addedHistory": [
+    {
+      "refreshedAt": "2026-12-25T15:24:15.382Z",
+      "addedDrugsCount": 0,
+      "addedDrugs": []
+    },
     {
       "refreshedAt": "2026-12-24T15:19:36.665Z",
       "addedDrugsCount": 7,
@@ -692,77 +640,6 @@
       "refreshedAt": "2026-12-12T23:35:42.790Z",
       "addedDrugsCount": 0,
       "addedDrugs": []
-    },
-    {
-      "refreshedAt": "2026-12-12T01:02:17.741Z",
-      "addedDrugsCount": 9,
-      "addedDrugs": [
-        {
-          "drug": "ACETAMINOPHEN TABLETS USP 325 MG",
-          "doses": [
-            "325MG"
-          ],
-          "expectedBackInStockDate": "2027-02-26T05:00:00.000Z"
-        },
-        {
-          "drug": "ALENDRONATE/VITAMIN D3",
-          "doses": [
-            "2800UNIT",
-            "70MG"
-          ],
-          "expectedBackInStockDate": "2027-03-05T05:00:00.000Z"
-        },
-        {
-          "drug": "AMLODIPINE-ATORVASTATIN",
-          "doses": [
-            "10MG"
-          ],
-          "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
-        },
-        {
-          "drug": "EUGIA-ROCURONIUM BROMIDE INJECTION",
-          "doses": [
-            "10MG"
-          ],
-          "expectedBackInStockDate": "2026-12-18T05:00:00.000Z"
-        },
-        {
-          "drug": "IMITREX",
-          "doses": [
-            "5MG"
-          ],
-          "expectedBackInStockDate": "2027-01-15T05:00:00.000Z"
-        },
-        {
-          "drug": "MELOXICAM",
-          "doses": [
-            "1.5G"
-          ],
-          "expectedBackInStockDate": "2027-03-19T04:00:00.000Z"
-        },
-        {
-          "drug": "SINGULAIR",
-          "doses": [
-            "10MG"
-          ],
-          "expectedBackInStockDate": "2026-12-23T05:00:00.000Z"
-        },
-        {
-          "drug": "SITAGLIPTIN/METFORMIN XR",
-          "doses": [
-            "1000MG",
-            "100MG"
-          ],
-          "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
-        },
-        {
-          "drug": "TELMISARTAN",
-          "doses": [
-            "40MG"
-          ],
-          "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
-        }
-      ]
     }
   ],
   "results": [
