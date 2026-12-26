@@ -1,9 +1,14 @@
 {
-  "refreshedAt": "2026-12-25T15:24:15.382Z",
+  "refreshedAt": "2026-12-26T14:37:25.831Z",
   "count": 709,
   "addedDrugsCount": 0,
   "addedDrugs": [],
   "addedHistory": [
+    {
+      "refreshedAt": "2026-12-26T14:37:25.831Z",
+      "addedDrugsCount": 0,
+      "addedDrugs": []
+    },
     {
       "refreshedAt": "2026-12-25T15:24:15.382Z",
       "addedDrugsCount": 0,
@@ -632,11 +637,6 @@
     },
     {
       "refreshedAt": "2026-12-13T23:23:51.702Z",
-      "addedDrugsCount": 0,
-      "addedDrugs": []
-    },
-    {
-      "refreshedAt": "2026-12-12T23:35:42.790Z",
       "addedDrugsCount": 0,
       "addedDrugs": []
     }
