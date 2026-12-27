@@ -1,10 +1,15 @@
 {
   "count": 425,
-  "refreshedAt": "2026-12-26T14:37:25.831Z",
+  "refreshedAt": "2026-12-27T14:59:22.535Z",
   "source": "github-static-seed",
   "addedDrugsCount": 0,
   "addedDrugs": [],
   "addedHistory": [
+    {
+      "refreshedAt": "2026-12-27T14:59:22.535Z",
+      "addedDrugsCount": 0,
+      "addedDrugs": []
+    },
     {
       "refreshedAt": "2026-12-26T14:37:25.831Z",
       "addedDrugsCount": 0,
@@ -635,11 +640,6 @@
           "expectedBackInStockDate": "2026-12-25T05:00:00.000Z"
         }
       ]
-    },
-    {
-      "refreshedAt": "2026-12-13T23:23:51.702Z",
-      "addedDrugsCount": 0,
-      "addedDrugs": []
     }
   ],
   "results": [
