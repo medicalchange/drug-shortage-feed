@@ -1,10 +1,31 @@
 {
-  "count": 425,
-  "refreshedAt": "2026-12-28T18:24:29.198Z",
+  "count": 426,
+  "refreshedAt": "2026-12-29T16:08:31.328Z",
   "source": "github-static-seed",
-  "addedDrugsCount": 0,
-  "addedDrugs": [],
+  "addedDrugsCount": 1,
+  "addedDrugs": [
+    {
+      "drug": "BENZTROPINE",
+      "doses": [
+        "1MG"
+      ],
+      "expectedBackInStockDate": "2027-01-14T05:00:00.000Z"
+    }
+  ],
   "addedHistory": [
+    {
+      "refreshedAt": "2026-12-29T16:08:31.328Z",
+      "addedDrugsCount": 1,
+      "addedDrugs": [
+        {
+          "drug": "BENZTROPINE",
+          "doses": [
+            "1MG"
+          ],
+          "expectedBackInStockDate": "2027-01-14T05:00:00.000Z"
+        }
+      ]
+    },
     {
       "refreshedAt": "2026-12-28T18:24:29.198Z",
       "addedDrugsCount": 0,
@@ -567,19 +588,6 @@
           "expectedBackInStockDate": "2027-06-30T04:00:00.000Z"
         }
       ]
-    },
-    {
-      "refreshedAt": "2026-12-16T03:23:10.817Z",
-      "addedDrugsCount": 1,
-      "addedDrugs": [
-        {
-          "drug": "ISONIAZID",
-          "doses": [
-            "300MG"
-          ],
-          "expectedBackInStockDate": "2027-04-02T04:00:00.000Z"
-        }
-      ]
     }
   ],
   "results": [
@@ -874,6 +882,13 @@
         "5%"
       ],
       "expectedBackInStockDate": "2027-01-22T05:00:00.000Z"
+    },
+    {
+      "drug": "BENZTROPINE",
+      "doses": [
+        "1MG"
+      ],
+      "expectedBackInStockDate": "2027-01-14T05:00:00.000Z"
     },
     {
       "drug": "BENZTROPINE OMEGA",
@@ -2564,7 +2579,7 @@
       "doses": [
         "40MG"
       ],
-      "expectedBackInStockDate": "2026-12-30T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-30T05:00:00.000Z"
     },
     {
       "drug": "OLMESARTAN HCTZ",
@@ -2963,7 +2978,7 @@
       "doses": [
         "500MG"
       ],
-      "expectedBackInStockDate": "2027-01-21T05:00:00.000Z"
+      "expectedBackInStockDate": "2027-01-27T05:00:00.000Z"
     },
     {
       "drug": "QUETIAPINE XR",

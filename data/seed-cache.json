@@ -1,5 +1,89 @@
 [
   {
+    "id": "shortage:301086",
+    "reportId": 301086,
+    "type": "shortage",
+    "brandName": "TEVA-CLOBETASOL",
+    "status": "active_confirmed",
+    "din": "01910280",
+    "strength": "0.05%",
+    "expectedBackInStockDate": "2026-12-30T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-29T21:07:33.000Z",
+    "updateDate": "2026-12-29T21:07:33.000Z",
+    "postedDate": "2026-12-17T03:05:41.000Z"
+  },
+  {
+    "id": "shortage:297032",
+    "reportId": 297032,
+    "type": "shortage",
+    "brandName": "GLN-OLMESARTAN",
+    "status": "active_confirmed",
+    "din": "02469820",
+    "strength": "40MG",
+    "expectedBackInStockDate": "2027-01-30T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-29T20:21:57.000Z",
+    "updateDate": "2026-12-29T20:21:57.000Z",
+    "postedDate": "2026-10-29T18:03:33.000Z"
+  },
+  {
+    "id": "shortage:301268",
+    "reportId": 301268,
+    "type": "shortage",
+    "brandName": "VITAMIN B1",
+    "status": "active_confirmed",
+    "din": "00816078",
+    "strength": "100MG",
+    "expectedBackInStockDate": "2027-01-29T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-29T19:43:36.000Z",
+    "updateDate": "2026-12-29T19:43:36.000Z",
+    "postedDate": "2026-12-18T01:14:23.000Z"
+  },
+  {
+    "id": "shortage:289721",
+    "reportId": 289721,
+    "type": "shortage",
+    "brandName": "THIAMIJECT INJECTION - LIQ IM IV 100MG/ML",
+    "status": "active_confirmed",
+    "din": "02193221",
+    "strength": "100MG",
+    "expectedBackInStockDate": "2027-01-31T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-29T19:42:50.000Z",
+    "updateDate": "2026-12-29T19:42:50.000Z",
+    "postedDate": "2026-07-22T23:36:44.000Z"
+  },
+  {
+    "id": "shortage:301827",
+    "reportId": 301827,
+    "type": "shortage",
+    "brandName": "PDP-BENZTROPINE",
+    "status": "active_confirmed",
+    "din": "00706531",
+    "strength": "1MG",
+    "expectedBackInStockDate": "2027-01-14T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-29T18:53:43.000Z",
+    "updateDate": "2026-12-29T18:53:43.000Z",
+    "postedDate": "2026-12-29T18:53:27.000Z"
+  },
+  {
+    "id": "shortage:299100",
+    "reportId": 299100,
+    "type": "shortage",
+    "brandName": "PDP-PYRAZINAMIDE",
+    "status": "active_confirmed",
+    "din": "00618810",
+    "strength": "500MG",
+    "expectedBackInStockDate": "2027-01-27T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-29T18:51:07.000Z",
+    "updateDate": "2026-12-29T18:51:07.000Z",
+    "postedDate": "2026-11-25T02:01:44.000Z"
+  },
+  {
     "id": "shortage:298664",
     "reportId": 298664,
     "type": "shortage",
@@ -1162,20 +1246,6 @@
     "postedDate": "2026-12-22T02:13:17.000Z"
   },
   {
-    "id": "shortage:299100",
-    "reportId": 299100,
-    "type": "shortage",
-    "brandName": "PDP-PYRAZINAMIDE",
-    "status": "active_confirmed",
-    "din": "00618810",
-    "strength": "500MG",
-    "expectedBackInStockDate": "2027-01-21T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-21T23:51:01.000Z",
-    "updateDate": "2026-12-21T23:51:01.000Z",
-    "postedDate": "2026-11-25T02:01:44.000Z"
-  },
-  {
     "id": "shortage:301478",
     "reportId": 301478,
     "type": "shortage",
@@ -1890,20 +1960,6 @@
     "postedDate": "2026-12-11T00:41:22.000Z"
   },
   {
-    "id": "shortage:301268",
-    "reportId": 301268,
-    "type": "shortage",
-    "brandName": "VITAMIN B1",
-    "status": "active_confirmed",
-    "din": "00816078",
-    "strength": "100MG",
-    "expectedBackInStockDate": "2027-01-29T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-18T01:15:44.000Z",
-    "updateDate": "2026-12-18T01:15:44.000Z",
-    "postedDate": "2026-12-18T01:14:23.000Z"
-  },
-  {
     "id": "shortage:292509",
     "reportId": 292509,
     "type": "shortage",
@@ -2616,20 +2672,6 @@
     "updatedDate": "2026-12-17T03:06:31.000Z",
     "updateDate": "2026-12-17T03:06:31.000Z",
     "postedDate": "2026-12-17T03:06:19.000Z"
-  },
-  {
-    "id": "shortage:301086",
-    "reportId": 301086,
-    "type": "shortage",
-    "brandName": "TEVA-CLOBETASOL",
-    "status": "active_confirmed",
-    "din": "01910280",
-    "strength": "0.05%",
-    "expectedBackInStockDate": "2026-12-30T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-17T03:05:50.000Z",
-    "updateDate": "2026-12-17T03:05:50.000Z",
-    "postedDate": "2026-12-17T03:05:41.000Z"
   },
   {
     "id": "shortage:301080",
@@ -5250,20 +5292,6 @@
     "postedDate": "2026-07-08T21:25:58.000Z"
   },
   {
-    "id": "shortage:297032",
-    "reportId": 297032,
-    "type": "shortage",
-    "brandName": "GLN-OLMESARTAN",
-    "status": "active_confirmed",
-    "din": "02469820",
-    "strength": "40MG",
-    "expectedBackInStockDate": "2026-12-30T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-03T21:51:31.000Z",
-    "updateDate": "2026-12-03T21:51:31.000Z",
-    "postedDate": "2026-10-29T18:03:33.000Z"
-  },
-  {
     "id": "shortage:297029",
     "reportId": 297029,
     "type": "shortage",
@@ -6186,20 +6214,6 @@
     "updatedDate": "2026-11-25T21:29:30.000Z",
     "updateDate": "2026-11-25T21:29:30.000Z",
     "postedDate": "2025-08-12T21:18:42.000Z"
-  },
-  {
-    "id": "shortage:289721",
-    "reportId": 289721,
-    "type": "shortage",
-    "brandName": "THIAMIJECT INJECTION - LIQ IM IV 100MG/ML",
-    "status": "active_confirmed",
-    "din": "02193221",
-    "strength": "100MG",
-    "expectedBackInStockDate": "2027-01-31T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-25T20:10:05.000Z",
-    "updateDate": "2026-11-25T20:10:05.000Z",
-    "postedDate": "2026-07-22T23:36:44.000Z"
   },
   {
     "id": "shortage:289705",
@@ -7854,20 +7868,6 @@
     "postedDate": "2026-10-05T16:29:37.000Z"
   },
   {
-    "id": "shortage:296417",
-    "reportId": 296417,
-    "type": "shortage",
-    "brandName": "ACCEL-ONDANSETRON ODT",
-    "status": "active_confirmed",
-    "din": "02535319",
-    "strength": "4MG",
-    "expectedBackInStockDate": "2026-11-15T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-11-01T10:00:02.000Z",
-    "updateDate": "2026-11-01T10:00:02.000Z",
-    "postedDate": "2026-10-26T17:58:16.000Z"
-  },
-  {
     "id": "shortage:296420",
     "reportId": 296420,
     "type": "shortage",
@@ -7880,6 +7880,20 @@
     "updatedDate": "2026-11-01T10:00:02.000Z",
     "updateDate": "2026-11-01T10:00:02.000Z",
     "postedDate": "2026-10-26T18:00:02.000Z"
+  },
+  {
+    "id": "shortage:296417",
+    "reportId": 296417,
+    "type": "shortage",
+    "brandName": "ACCEL-ONDANSETRON ODT",
+    "status": "active_confirmed",
+    "din": "02535319",
+    "strength": "4MG",
+    "expectedBackInStockDate": "2026-11-15T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-11-01T10:00:02.000Z",
+    "updateDate": "2026-11-01T10:00:02.000Z",
+    "postedDate": "2026-10-26T17:58:16.000Z"
   },
   {
     "id": "shortage:294026",

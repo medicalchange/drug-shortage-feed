@@ -1,9 +1,30 @@
 {
-  "refreshedAt": "2026-12-28T18:24:29.198Z",
-  "count": 709,
-  "addedDrugsCount": 0,
-  "addedDrugs": [],
+  "refreshedAt": "2026-12-29T16:08:31.328Z",
+  "count": 710,
+  "addedDrugsCount": 1,
+  "addedDrugs": [
+    {
+      "drug": "BENZTROPINE",
+      "doses": [
+        "1MG"
+      ],
+      "expectedBackInStockDate": "2027-01-14T05:00:00.000Z"
+    }
+  ],
   "addedHistory": [
+    {
+      "refreshedAt": "2026-12-29T16:08:31.328Z",
+      "addedDrugsCount": 1,
+      "addedDrugs": [
+        {
+          "drug": "BENZTROPINE",
+          "doses": [
+            "1MG"
+          ],
+          "expectedBackInStockDate": "2027-01-14T05:00:00.000Z"
+        }
+      ]
+    },
     {
       "refreshedAt": "2026-12-28T18:24:29.198Z",
       "addedDrugsCount": 0,
@@ -564,19 +585,6 @@
             "7.5MG"
           ],
           "expectedBackInStockDate": "2027-06-30T04:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "refreshedAt": "2026-12-16T03:23:10.817Z",
-      "addedDrugsCount": 1,
-      "addedDrugs": [
-        {
-          "drug": "ISONIAZID",
-          "doses": [
-            "300MG"
-          ],
-          "expectedBackInStockDate": "2027-04-02T04:00:00.000Z"
         }
       ]
     }
