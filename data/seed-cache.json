@@ -1,5 +1,75 @@
 [
   {
+    "id": "shortage:301941",
+    "reportId": 301941,
+    "type": "shortage",
+    "brandName": "E-Z SCRUB 747 4%",
+    "status": "active_confirmed",
+    "din": "01939947",
+    "strength": "4%",
+    "expectedBackInStockDate": "2027-03-01T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-31T18:53:50.000Z",
+    "updateDate": "2026-12-31T18:53:50.000Z",
+    "postedDate": "2026-12-31T18:53:17.000Z"
+  },
+  {
+    "id": "shortage:301938",
+    "reportId": 301938,
+    "type": "shortage",
+    "brandName": "ACH-APIXABAN",
+    "status": "active_confirmed",
+    "din": "02487721",
+    "strength": "5MG",
+    "expectedBackInStockDate": "2027-01-08T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-31T18:17:21.000Z",
+    "updateDate": "2026-12-31T18:17:21.000Z",
+    "postedDate": "2026-12-31T18:17:12.000Z"
+  },
+  {
+    "id": "shortage:301935",
+    "reportId": 301935,
+    "type": "shortage",
+    "brandName": "ACH-ESCITALOPRAM",
+    "status": "active_confirmed",
+    "din": "02434652",
+    "strength": "10MG",
+    "expectedBackInStockDate": "2027-01-15T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-31T18:15:40.000Z",
+    "updateDate": "2026-12-31T18:15:40.000Z",
+    "postedDate": "2026-12-31T18:14:23.000Z"
+  },
+  {
+    "id": "shortage:294516",
+    "reportId": 294516,
+    "type": "shortage",
+    "brandName": "ETOPOSIDE INJECTION",
+    "status": "active_confirmed",
+    "din": "02080036",
+    "strength": "20MG",
+    "expectedBackInStockDate": "2027-01-10T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-31T11:00:05.000Z",
+    "updateDate": "2026-12-31T11:00:05.000Z",
+    "postedDate": "2026-09-25T23:39:20.000Z"
+  },
+  {
+    "id": "shortage:301920",
+    "reportId": 301920,
+    "type": "shortage",
+    "brandName": "OMNIPAQUE 350",
+    "status": "active_confirmed",
+    "din": "02172755",
+    "strength": "755MG",
+    "expectedBackInStockDate": "2027-01-06T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-31T00:15:46.000Z",
+    "updateDate": "2026-12-31T00:15:46.000Z",
+    "postedDate": "2026-12-31T00:13:16.000Z"
+  },
+  {
     "id": "shortage:301904",
     "reportId": 301904,
     "type": "shortage",
@@ -392,20 +462,6 @@
     "postedDate": "2026-11-25T02:01:44.000Z"
   },
   {
-    "id": "shortage:298664",
-    "reportId": 298664,
-    "type": "shortage",
-    "brandName": "MYLAN-SUMATRIPTAN",
-    "status": "active_confirmed",
-    "din": "02268906",
-    "strength": "25MG",
-    "expectedBackInStockDate": "2027-09-07T04:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-24T11:00:06.000Z",
-    "updateDate": "2026-12-24T11:00:06.000Z",
-    "postedDate": "2026-11-17T21:49:34.000Z"
-  },
-  {
     "id": "shortage:301255",
     "reportId": 301255,
     "type": "shortage",
@@ -418,6 +474,20 @@
     "updatedDate": "2026-12-24T11:00:06.000Z",
     "updateDate": "2026-12-24T11:00:06.000Z",
     "postedDate": "2026-12-17T21:47:25.000Z"
+  },
+  {
+    "id": "shortage:298664",
+    "reportId": 298664,
+    "type": "shortage",
+    "brandName": "MYLAN-SUMATRIPTAN",
+    "status": "active_confirmed",
+    "din": "02268906",
+    "strength": "25MG",
+    "expectedBackInStockDate": "2027-09-07T04:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-24T11:00:06.000Z",
+    "updateDate": "2026-12-24T11:00:06.000Z",
+    "postedDate": "2026-11-17T21:49:34.000Z"
   },
   {
     "id": "shortage:301818",
@@ -4942,20 +5012,6 @@
     "postedDate": "2026-06-16T00:40:02.000Z"
   },
   {
-    "id": "shortage:286592",
-    "reportId": 286592,
-    "type": "shortage",
-    "brandName": "COTAZYM ECS 20",
-    "status": "active_confirmed",
-    "din": "00821373",
-    "strength": "25000UNIT\r\n100000UNIT\r\n100000UNIT",
-    "expectedBackInStockDate": "2027-05-31T04:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-07T19:45:54.000Z",
-    "updateDate": "2026-12-07T19:45:54.000Z",
-    "postedDate": "2026-06-06T00:53:40.000Z"
-  },
-  {
     "id": "shortage:286595",
     "reportId": 286595,
     "type": "shortage",
@@ -4968,6 +5024,20 @@
     "updatedDate": "2026-12-07T19:45:54.000Z",
     "updateDate": "2026-12-07T19:45:54.000Z",
     "postedDate": "2026-06-06T00:56:41.000Z"
+  },
+  {
+    "id": "shortage:286592",
+    "reportId": 286592,
+    "type": "shortage",
+    "brandName": "COTAZYM ECS 20",
+    "status": "active_confirmed",
+    "din": "00821373",
+    "strength": "25000UNIT\r\n100000UNIT\r\n100000UNIT",
+    "expectedBackInStockDate": "2027-05-31T04:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-07T19:45:54.000Z",
+    "updateDate": "2026-12-07T19:45:54.000Z",
+    "postedDate": "2026-06-06T00:53:40.000Z"
   },
   {
     "id": "shortage:294297",
