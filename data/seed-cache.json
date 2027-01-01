@@ -1,5 +1,75 @@
 [
   {
+    "id": "shortage:301798",
+    "reportId": 301798,
+    "type": "shortage",
+    "brandName": "TARO-SIMVASTATIN",
+    "status": "active_confirmed",
+    "din": "02329131",
+    "strength": "5MG",
+    "expectedBackInStockDate": "2027-01-29T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2027-01-01T11:00:10.000Z",
+    "updateDate": "2027-01-01T11:00:10.000Z",
+    "postedDate": "2026-12-24T01:56:16.000Z"
+  },
+  {
+    "id": "shortage:301815",
+    "reportId": 301815,
+    "type": "shortage",
+    "brandName": "TARO-TICAGRELOR",
+    "status": "active_confirmed",
+    "din": "02492571",
+    "strength": "60MG",
+    "expectedBackInStockDate": "2027-02-26T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2027-01-01T11:00:10.000Z",
+    "updateDate": "2027-01-01T11:00:10.000Z",
+    "postedDate": "2026-12-24T02:10:05.000Z"
+  },
+  {
+    "id": "shortage:301687",
+    "reportId": 301687,
+    "type": "shortage",
+    "brandName": "TARO-CARBAMAZEPINE",
+    "status": "active_confirmed",
+    "din": "02367394",
+    "strength": "100MG",
+    "expectedBackInStockDate": "2027-02-26T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2027-01-01T11:00:09.000Z",
+    "updateDate": "2027-01-01T11:00:09.000Z",
+    "postedDate": "2026-12-23T19:00:11.000Z"
+  },
+  {
+    "id": "shortage:301806",
+    "reportId": 301806,
+    "type": "shortage",
+    "brandName": "TARO-SIMVASTATIN",
+    "status": "active_confirmed",
+    "din": "02329182",
+    "strength": "80MG",
+    "expectedBackInStockDate": "2027-01-29T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2027-01-01T11:00:09.000Z",
+    "updateDate": "2027-01-01T11:00:09.000Z",
+    "postedDate": "2026-12-24T02:00:28.000Z"
+  },
+  {
+    "id": "shortage:301795",
+    "reportId": 301795,
+    "type": "shortage",
+    "brandName": "SPC-ROPINIROLE",
+    "status": "active_confirmed",
+    "din": "02314061",
+    "strength": "2MG",
+    "expectedBackInStockDate": "2027-03-26T04:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2027-01-01T11:00:08.000Z",
+    "updateDate": "2027-01-01T11:00:08.000Z",
+    "postedDate": "2026-12-24T01:45:07.000Z"
+  },
+  {
     "id": "shortage:301941",
     "reportId": 301941,
     "type": "shortage",
@@ -462,20 +532,6 @@
     "postedDate": "2026-11-25T02:01:44.000Z"
   },
   {
-    "id": "shortage:301255",
-    "reportId": 301255,
-    "type": "shortage",
-    "brandName": "MICAFUNGIN SODIUM FOR INJECTION",
-    "status": "active_confirmed",
-    "din": "02547228",
-    "strength": "50MG",
-    "expectedBackInStockDate": "2027-01-31T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-24T11:00:06.000Z",
-    "updateDate": "2026-12-24T11:00:06.000Z",
-    "postedDate": "2026-12-17T21:47:25.000Z"
-  },
-  {
     "id": "shortage:298664",
     "reportId": 298664,
     "type": "shortage",
@@ -488,6 +544,20 @@
     "updatedDate": "2026-12-24T11:00:06.000Z",
     "updateDate": "2026-12-24T11:00:06.000Z",
     "postedDate": "2026-11-17T21:49:34.000Z"
+  },
+  {
+    "id": "shortage:301255",
+    "reportId": 301255,
+    "type": "shortage",
+    "brandName": "MICAFUNGIN SODIUM FOR INJECTION",
+    "status": "active_confirmed",
+    "din": "02547228",
+    "strength": "50MG",
+    "expectedBackInStockDate": "2027-01-31T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-12-24T11:00:06.000Z",
+    "updateDate": "2026-12-24T11:00:06.000Z",
+    "postedDate": "2026-12-17T21:47:25.000Z"
   },
   {
     "id": "shortage:301818",
@@ -4606,20 +4676,6 @@
     "postedDate": "2026-12-03T21:45:23.000Z"
   },
   {
-    "id": "shortage:299571",
-    "reportId": 299571,
-    "type": "shortage",
-    "brandName": "QUINSAIR",
-    "status": "active_confirmed",
-    "din": "02442302",
-    "strength": "240MG",
-    "expectedBackInStockDate": "2027-01-04T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-12-10T21:36:53.000Z",
-    "updateDate": "2026-12-10T21:36:53.000Z",
-    "postedDate": "2026-11-30T21:42:01.000Z"
-  },
-  {
     "id": "shortage:299241",
     "reportId": 299241,
     "type": "shortage",
@@ -8274,20 +8330,6 @@
     "postedDate": "2026-09-03T00:09:36.000Z"
   },
   {
-    "id": "shortage:296044",
-    "reportId": 296044,
-    "type": "shortage",
-    "brandName": "FINACEA",
-    "status": "active_confirmed",
-    "din": "02270811",
-    "strength": "15%",
-    "expectedBackInStockDate": "2027-01-15T05:00:00.000Z",
-    "resolved": false,
-    "updatedDate": "2026-10-27T22:15:28.000Z",
-    "updateDate": "2026-10-27T22:15:28.000Z",
-    "postedDate": "2026-10-19T17:43:31.000Z"
-  },
-  {
     "id": "shortage:295205",
     "reportId": 295205,
     "type": "shortage",
@@ -8300,6 +8342,20 @@
     "updatedDate": "2026-10-27T22:15:28.000Z",
     "updateDate": "2026-10-27T22:15:28.000Z",
     "postedDate": "2026-10-05T18:18:06.000Z"
+  },
+  {
+    "id": "shortage:296044",
+    "reportId": 296044,
+    "type": "shortage",
+    "brandName": "FINACEA",
+    "status": "active_confirmed",
+    "din": "02270811",
+    "strength": "15%",
+    "expectedBackInStockDate": "2027-01-15T05:00:00.000Z",
+    "resolved": false,
+    "updatedDate": "2026-10-27T22:15:28.000Z",
+    "updateDate": "2026-10-27T22:15:28.000Z",
+    "postedDate": "2026-10-19T17:43:31.000Z"
   },
   {
     "id": "shortage:296115",
